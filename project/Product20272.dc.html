@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Peel da - Onre Young Clinic Cheonan</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Cormorant+Garamond:wght@600&amp;family=Noto+Sans+KR:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B1A17;--ink2:#4A463F;--mute:#5E5A52;--ivory:#FAF7F2;--sand:#F1EBE1;--line:#E2D9CA;--gold:#7A5A30}
+body{margin:0;font-family:"Be Vietnam Pro","Noto Sans KR",system-ui,sans-serif;color:var(--ink);background:var(--ivory);font-size:16px;line-height:1.7}
+*{box-sizing:border-box}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.sec{padding:clamp(48px,7vw,96px) 0}
+.sand{background:var(--sand)}
+.split{display:flex;flex-wrap:wrap;gap:40px 72px;align-items:flex-start}
+.split>*{flex:1 1 380px;min-width:0}
+.eyebrow{margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.h1,.h2{margin:0;font-family:"Cormorant Garamond","Be Vietnam Pro",serif;font-weight:600;color:var(--ink)}
+.h1{font-size:clamp(44px,6.4vw,76px);line-height:1.02;letter-spacing:-.01em}
+.h2{font-size:clamp(26px,3vw,34px);line-height:1.15}
+.lead{margin:0;font-size:clamp(17px,1.7vw,20px);line-height:1.65;color:var(--ink2)}
+.ko{margin:0;font-family:"Noto Sans KR","Be Vietnam Pro",sans-serif;font-size:13px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 30px;border:1px solid var(--ink);border-radius:2px;font:500 15px/1.2 "Be Vietnam Pro",sans-serif;letter-spacing:.03em;text-decoration:none;cursor:pointer}
+.btn-dark{background:var(--ink);color:var(--ivory)}
+.btn-dark:hover{background:#3A352E}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--ivory)}
+.btn-light{background:var(--ivory);border-color:var(--ivory);color:var(--ink)}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;background:#EBE3D6;box-shadow:inset 0 0 0 1px #D8CDBB;color:var(--mute);font-size:13px;letter-spacing:.04em}
+.crumb{display:flex;flex-wrap:wrap;gap:6px 10px;margin:0 0 28px;font-size:14px;color:var(--mute)}
+.crumb a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.crumb a:hover{text-decoration:underline}
+.opt{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.opt:first-child{border-top:1px solid var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:12px 64px;padding:40px 0;border-top:1px solid var(--line)}
+.row>h2{flex:0 0 220px}
+.row>div{flex:1 1 420px;min-width:0}
+.row p{margin:0;color:var(--ink2)}
+.list{margin:0;padding:0;list-style:none}
+.list li{position:relative;padding:10px 0 10px 22px;border-bottom:1px solid var(--line);color:var(--ink2)}
+.list li:before{content:"";position:absolute;left:0;top:21px;width:8px;height:1px;background:var(--gold)}
+.steps{display:grid;gap:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));counter-reset:s}
+.step{padding:20px 20px 20px 0;border-top:1px solid var(--ink)}
+.step b{display:block;font-family:"Cormorant Garamond",serif;font-size:34px;font-weight:600;line-height:1;color:#B89B6A}
+.step span{display:block;margin-top:8px;font-weight:500}
+.facts{display:grid;gap:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr))}
+.fact{padding:18px 16px 18px 0;border-top:1px solid var(--ink)}
+.fact span{display:block;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.fact b{display:block;margin-top:4px;font-size:18px;font-weight:600}
+.faqbtn{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:16px 0;min-height:56px;font:500 17px/1.4 "Be Vietnam Pro",sans-serif;color:var(--ink);cursor:pointer}
+.faqbtn i{font-style:normal;font-size:24px;color:var(--gold)}
+.note{margin:0 0 4px;padding:14px 18px;background:var(--sand);border-left:2px solid var(--gold);font-size:15px;color:var(--ink2)}
+.dark{background:var(--ink);color:var(--ivory)}
+.stk{position:sticky;bottom:0;height:0;z-index:30}
+.mbar{position:absolute;left:0;right:0;bottom:0;display:flex;background:var(--ink)}
+.mbar a{flex:1 1 0;display:flex;align-items:center;justify-content:center;min-height:56px;color:var(--ivory);font-size:15px;font-weight:500;text-decoration:none;border-right:1px solid #3A352E}
+.mbar a.pri{flex:1.4 1 0;background:var(--gold);border-right:0}
+.fab{display:none;position:absolute;right:24px;bottom:24px}
+@media(min-width:760px){.mbar{display:none}.fab{display:block}}
+</style>
+</helmet>
+<div style="width:100%;background:#FAF7F2;color:#1B1A17">
+
+<dc-import name="Header" active="products" hint-size="100%,77px"></dc-import>
+
+<main>
+
+<section class="sec" style="padding-top:clamp(24px,4vw,48px)">
+<div class="wrap">
+<nav class="crumb" aria-label="Đường dẫn"><a href="/Products.dc.html">Thủ thuật</a><span aria-hidden="true">/</span><span>Peel da</span></nav>
+<div class="split">
+<img src="/_blob/f723b4807480185a9411373c0f02df7c" alt="Peel da" width="768" height="768" style="display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#EBE3D6">
+<div>
+<p class="eyebrow">Chăm sóc da</p>
+<h1 class="h1">Peel da</h1>
+<p class="ko" style="margin:8px 0 20px">필링</p>
+<p style="margin:0 0 4px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#7A5A30">Giá</p>
+<p style="margin:0 0 20px;font-size:28px;font-weight:600">Từ 80,000 won <span style="font-size:14px;font-weight:400;color:#5E5A52">(chưa gồm VAT)</span></p>
+<div style="margin-bottom:32px">
+<div class="opt"><span>Black Peel đơn lẻ 1 lần<br><small style="color:#5E5A52">Black Peel - trung hòa - Cryo - mặt nạ Sebo - LED</small></span><b style="white-space:nowrap">88,000 won</b></div>
+<div class="opt"><span>Hydrogen Toning 1 lần</span><b style="white-space:nowrap">80,000 won</b></div>
+<div class="opt"><span>Aqua Peel + Hydrogen Toning 1 lần</span><b style="white-space:nowrap">90,000 won</b></div>
+<div class="opt"><span>Aqua Peel + Hydrogen Toning 3 lần</span><b style="white-space:nowrap">250,000 won</b></div>
+<div class="opt"><span>Aqua Peel + Hydrogen Toning 5 lần</span><b style="white-space:nowrap">400,000 won</b></div>
+<div class="opt"><span>Plapeel + Hydrogen Toning 1 lần</span><b style="white-space:nowrap">150,000 won</b></div>
+<div class="opt"><span>Plapeel + Hydrogen Toning 5 lần</span><b style="white-space:nowrap">500,000 won</b></div>
+<div class="opt"><span>Plapeel + Hydrogen Toning 10 lần</span><b style="white-space:nowrap">900,000 won</b></div>
+<div class="opt"><span>Plapeel + tái tạo (Sono) 1 lần</span><b style="white-space:nowrap">100,000 won</b></div>
+<div class="opt"><span>Plapeel + tái tạo (Sono) 5 lần</span><b style="white-space:nowrap">450,000 won</b></div>
+<div class="opt"><span>Iontophoresis + Hydrogen Toning 1 lần</span><b style="white-space:nowrap">100,000 won</b></div>
+<div class="opt"><span>Iontophoresis + Hydrogen Toning 5 lần</span><b style="white-space:nowrap">450,000 won</b></div>
+<div class="opt"><span>Aladdin Peel (gồm nặn mụn) 1 lần</span><b style="white-space:nowrap">110,000 won</b></div>
+<div class="opt"><span>Aladdin Peel (gồm nặn mụn) 3 lần</span><b style="white-space:nowrap">275,000 won</b></div>
+<div class="opt"><span>Body Aladdin Peel (lưng hoặc ngực) 1 lần</span><b style="white-space:nowrap">200,000 won</b></div>
+<div class="opt"><span>Body Aladdin Peel (lưng hoặc ngực) 3 lần</span><b style="white-space:nowrap">400,000 won</b></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a class="btn btn-dark" href="/Contact.dc.html">Đặt lịch thủ thuật</a>
+<a class="btn btn-line" href="/Contact.dc.html">Tư vấn</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding-bottom:clamp(40px,6vw,80px)">
+<div class="wrap">
+<div class="facts"><div class="fact"><span>Thời gian</span><b>30 – 40 phút</b></div><div class="fact"><span>Chu kỳ</span><b>1 – 2 tuần</b></div><div class="fact"><span>Hồi phục</span><b>1 – 2 ngày</b></div></div>
+</div>
+</section>
+
+<section style="padding:clamp(24px,4vw,48px) 0 clamp(56px,8vw,104px)">
+<div class="wrap">
+
+<div class="row">
+<h2 class="h2">Tóm tắt thủ thuật<br><span class="ko">시술요약</span></h2>
+<div><p style="margin:0 0 12px">Là thủ thuật hòa tan chất thải của da như bã nhờn cũ, tế bào chết và cấp ẩm, có hiệu quả loại bỏ ve nang lông, điều chỉnh cân bằng dầu nước, loại bỏ mụn đầu đen/trắng và cải thiện mụn. Onre Young thực hiện nhiều thủ thuật peel như Black Peel, Hydrogen Toning, Aqua Peel, Plapeel.</p></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Nguyên lý<br><span class="ko">시술원리</span></h2>
+<div><p style="margin:0 0 12px">Nguyên lý là loại bỏ lớp bề mặt da để thúc đẩy tăng trưởng tế bào mới. Khi lớp sừng, tức da chết, bong ra, tạp chất trên bề mặt giảm đi, da trong sạch và mềm mại hơn. Ngoài ra sợi collagen ở lớp bì được kích thích giúp da đàn hồi, nếp nhăn nhỏ giảm phần nào, bạn có thể thấy cải thiện như thu nhỏ lỗ chân lông và kết cấu da.</p></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Đặc điểm<br><span class="ko">시술특징</span></h2>
+<div><ul class="list">
+<li>Hiệu quả cả với mụn lưng diện rộng, mụn ngực, da sần gà.</li>
+<li>Có thể điều trị đồng thời lỗ chân lông, sẹo, nếp nhăn sâu, mụn và bệnh sắc tố.</li>
+<li>Dùng sản phẩm peel từ thành phần tự nhiên nên gần như không có tác dụng phụ hóa học.</li>
+<li>Các hạt nhỏ tạo vết thương vi mô vô hình, hồi phục khi lành.</li>
+<li>Da mới mọc làm làn da sạch và mịn hơn, cải thiện kết cấu da.</li>
+</ul></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Phù hợp với<br><span class="ko">추천대상</span></h2>
+<div><ul class="list">
+<li>Người muốn cải thiện nếp nhăn nhỏ</li>
+<li>Người muốn dưỡng ẩm xuất sắc</li>
+<li>Người muốn ngăn ngừa lão hóa da</li>
+<li>Người muốn tẩy tế bào chết không kích ứng</li>
+<li>Người bị tắc lỗ chân lông, bã nhờn khó thoát</li>
+</ul></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Quy trình<br><span class="ko">시술과정</span></h2>
+<div><div class="steps"><div class="step"><b>01</b><span>Tư vấn</span></div><div class="step"><b>02</b><span>Làm sạch</span></div><div class="step"><b>03</b><span>Thực hiện peel</span></div><div class="step"><b>04</b><span>Hoàn tất chăm sóc làm dịu</span></div></div></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Hiệu quả<br><span class="ko">시술효과</span></h2>
+<div><p style="margin:0 0 12px">Peel là thủ thuật dùng hóa chất hoặc laser bóc một phần da để kích thích tạo biểu bì mới và kích thích tạo sợi collagen ở lớp bì, từ đó tạo làn da mới. Peel có nhiều hiệu quả như tẩy tế bào chết, cải thiện kết cấu da, cải thiện tăng sắc tố và làm dịu mụn.</p></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Câu hỏi thường gặp<br><span class="ko">FAQ</span></h2>
+<div><div style="border-top:1px solid var(--line)">
+<sc-for list="{{ faqs }}" as="f" hint-placeholder-count="1">
+<div>
+<button class="faqbtn" type="button" aria-expanded="{{ f.isOpen }}" onClick="{{ f.toggle }}"><span>{{ f.q }}</span><i aria-hidden="true">{{ f.mark }}</i></button>
+<sc-if value="{{ f.isOpen }}" hint-placeholder-val="{{ false }}">
+<p style="padding:14px 0 20px;border-bottom:1px solid var(--line);white-space:pre-line">{{ f.a }}</p>
+</sc-if>
+</div>
+</sc-for>
+</div></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Lưu ý sau thủ thuật<br><span class="ko">주의사항</span></h2>
+<div><ul class="list">
+<li>Sau thủ thuật 2 – 3 ngày nên tránh phòng tắm hơi, xông hơi.</li>
+<li>Để giảm kích thích, nên rửa mặt nhẹ và dùng sữa rửa mặt dịu nhẹ.</li>
+<li>Da có thể tạm thời đỏ nhưng sẽ dần biến mất theo thời gian.</li>
+<li>Da có thể tạm thời nhạy cảm nên cần dưỡng ẩm đầy đủ và chăm sóc tái tạo.</li>
+<li>Tránh để da tiếp xúc ánh nắng trực tiếp và bắt buộc dùng kem chống nắng.</li>
+<li>Nếu vẫn còn đỏ sau một thời gian, hãy đến phòng khám sớm.</li>
+<li>Trong quá trình tái tạo có thể hơi ngứa; khi da bong, không dùng tay bóc hoặc gãi.</li>
+</ul></div>
+</div>
+
+</div>
+</section>
+
+<section class="sec dark" style="padding:clamp(56px,8vw,96px) 0">
+<div class="wrap" style="text-align:center">
+<h2 class="h2" style="color:#FAF7F2;max-width:20ch;margin:0 auto 28px;font-size:clamp(30px,4vw,46px)">Bạn muốn biết Peel da có phù hợp với làn da của mình không?</h2>
+<div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center">
+<a class="btn btn-light" href="/Contact.dc.html">Đặt lịch thủ thuật</a>
+<a class="btn btn-line" style="color:#FAF7F2;border-color:#FAF7F2" href="tel:010-6226-4998">Gọi 010-6226-4998</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<dc-import name="Footer" hint-size="100%,520px"></dc-import>
+
+<div class="stk">
+<div class="mbar" role="group" aria-label="Liên hệ nhanh"><a href="tel:010-6226-4998">Gọi</a><a href="https://open.kakao.com/o/speq0lZi" target="_blank" rel="noopener">KakaoTalk</a><a href="https://zaloapp.com/qr/p/18e7cqn6owoo4" target="_blank" rel="noopener">Zalo</a><a class="pri" href="/Contact.dc.html">Đặt lịch</a></div>
+<div class="fab"><a class="btn btn-dark" href="/Contact.dc.html">Đặt lịch khám</a></div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":3400}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { faq: -1 };
+  }
+  renderVals() {
+    const qa = [["N\u00ean th\u1ef1c hi\u1ec7n bao nhi\u00eau l\u1ea7n \u0111\u1ec3 c\u00f3 hi\u1ec7u qu\u1ea3 t\u1ed1t?", "Ch\u1ec9 sau 1 l\u1ea7n b\u1ea1n \u0111\u00e3 c\u00f3 th\u1ec3 c\u1ea3m nh\u1eadn da s\u1ea1ch v\u00e0 th\u00f4ng tho\u00e1ng."]];
+    return {
+      faqs: qa.map((x, i) => {
+        const isOpen = this.state.faq === i;
+        return { q: x[0], a: x[1], isOpen: isOpen, mark: isOpen ? "\u2212" : "+", toggle: () => this.setState({ faq: isOpen ? -1 : i }) };
+      })
+    };
+  }
+}
+</script>
+</body>
+</html>

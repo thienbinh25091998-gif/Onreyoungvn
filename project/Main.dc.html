@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Trang chủ - Onre Young Clinic Cheonan</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Cormorant+Garamond:wght@600&amp;family=Noto+Sans+KR:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B1A17;--ink2:#4A463F;--mute:#5E5A52;--ivory:#FAF7F2;--sand:#F1EBE1;--line:#E2D9CA;--gold:#7A5A30}
+body{margin:0;font-family:"Be Vietnam Pro","Noto Sans KR",system-ui,sans-serif;color:var(--ink);background:var(--ivory);font-size:16px;line-height:1.7}
+*{box-sizing:border-box}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.sec{padding:clamp(56px,8vw,104px) 0}
+.sand{background:var(--sand)}
+.split{display:flex;flex-wrap:wrap;gap:48px 64px;align-items:center}
+.split>*{flex:1 1 420px;min-width:0}
+.eyebrow{margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.h1,.h2{margin:0;font-family:"Cormorant Garamond","Be Vietnam Pro",serif;font-weight:600;color:var(--ink)}
+.h1{font-size:clamp(46px,8vw,92px);line-height:1;letter-spacing:-.01em}
+.h2{font-size:clamp(32px,4.6vw,54px);line-height:1.08}
+.h3{margin:0;font-size:18px;font-weight:600;line-height:1.35}
+.lead{margin:0;font-size:clamp(17px,1.7vw,20px);line-height:1.65;color:var(--ink2);max-width:58ch}
+.ko{margin:0;font-family:"Noto Sans KR","Be Vietnam Pro",sans-serif;font-size:13px;color:var(--mute)}
+.lbl{display:block;margin-bottom:2px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 30px;border:1px solid var(--ink);border-radius:2px;font:500 15px/1.2 "Be Vietnam Pro",sans-serif;letter-spacing:.03em;text-decoration:none;cursor:pointer}
+.btn-sm{min-height:44px;padding:8px 18px;font-size:14px}
+.btn-dark{background:var(--ink);color:var(--ivory)}
+.btn-dark:hover{background:#3A352E}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--ivory)}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;background:#EBE3D6;box-shadow:inset 0 0 0 1px #D8CDBB;color:var(--mute);font-size:13px;letter-spacing:.04em}
+.card{background:#fff;border:1px solid var(--line);border-radius:2px}
+.g4{display:grid;gap:32px 24px;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
+.stk{position:sticky;bottom:0;height:0;z-index:30}
+.mbar{position:absolute;left:0;right:0;bottom:0;display:flex;background:var(--ink)}
+.mbar a{flex:1 1 0;display:flex;align-items:center;justify-content:center;min-height:56px;color:var(--ivory);font-size:15px;font-weight:500;text-decoration:none;border-right:1px solid #3A352E}
+.mbar a.pri{flex:1.4 1 0;background:var(--gold);border-right:0}
+.fab{display:none;position:absolute;right:24px;bottom:24px}
+.serif{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:38px;line-height:1.1;color:var(--ink)}
+.sq{width:48px;height:48px;border:1px solid var(--ink);border-radius:2px;background:transparent;color:var(--ink);font-size:22px;line-height:1;cursor:pointer}
+.sq:hover{background:var(--ink);color:var(--ivory)}
+.info{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.info-in{display:flex;flex-wrap:wrap}
+.info-i{flex:1 1 280px;padding:24px 0}
+.info-i+.info-i{border-top:1px solid var(--line)}
+.info-i p{margin:0}
+@media(min-width:760px){.mbar{display:none}.fab{display:block}.info-i{padding:28px 32px}.info-i:first-child{padding-left:0}.info-i+.info-i{border-top:0;border-left:1px solid var(--line)}}
+</style>
+</helmet>
+<div style="width:100%;background:#FAF7F2;color:#1B1A17">
+
+<dc-import name="Header" active="home" hint-size="100%,77px"></dc-import>
+
+<main>
+
+<section class="sec" style="padding-top:clamp(40px,6vw,88px);padding-bottom:clamp(48px,7vw,96px)">
+<div class="wrap split">
+<div>
+<p class="eyebrow">Phòng khám Onre Young · Cheonan</p>
+<h1 class="h1">ON Re:Young</h1>
+<p class="lead" style="margin:24px 0 36px;font-size:clamp(20px,2.2vw,26px)">Khởi đầu mới hướng tới tuổi trẻ</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a class="btn btn-dark" href="/Introduce.dc.html">Xem giới thiệu phòng khám</a>
+<a class="btn btn-line" href="/Contact.dc.html">Đặt lịch tư vấn</a>
+</div>
+</div>
+<div>
+<a href="{{ slide.href }}" aria-label="Xem chi tiết {{ slide.name }}" style="display:block"><img src="{{ slide.img }}" alt="{{ slide.name }}" style="display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#EBE3D6"></a>
+<div style="display:flex;align-items:center;gap:16px;margin-top:16px">
+<button class="sq" type="button" aria-label="Banner trước" onClick="{{ prev }}">‹</button>
+<span style="font-size:14px;letter-spacing:.1em;color:#5E5A52">{{ slide.n }} / 4</span>
+<button class="sq" type="button" aria-label="Banner sau" onClick="{{ next }}">›</button>
+</div>
+</div>
+</div>
+</section>
+
+<section class="info" aria-label="Thông tin nhanh">
+<div class="wrap info-in">
+<div class="info-i"><span class="lbl">Giờ khám</span><p>Ngày thường 10:00 – 20:00</p><p>Thứ Bảy, Chủ nhật 10:00 – 16:00 · Không nghỉ trưa</p></div>
+<div class="info-i"><span class="lbl">Địa chỉ</span><p>충남 천안시 서북구 불당21로 67-18</p><p>연세메디컬스퀘어, tầng 6</p></div>
+<div class="info-i"><span class="lbl">Điện thoại</span><p><a href="tel:010-6226-4998" style="font-weight:500;text-decoration:none">010-6226-4998</a></p><p>Có chỗ đỗ xe, gọi để biết chi tiết</p></div>
+</div>
+</section>
+
+<section class="sec">
+<div class="wrap">
+<div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:48px">
+<div style="max-width:640px">
+<p class="eyebrow">Nổi bật</p>
+<h2 class="h2">Phòng khám Onre Young – chi nhánh Cheonan</h2>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a class="btn btn-dark" href="/Products.dc.html">Xem thủ thuật</a>
+<a class="btn btn-line" href="/Events.dc.html">Xem tất cả gói ưu đãi</a>
+</div>
+</div>
+<div class="g4">
+<sc-for list="{{ featured }}" as="f" hint-placeholder-count="4">
+<a href="{{ f.href }}" style="display:block;text-decoration:none;color:inherit">
+<img src="{{ f.img }}" alt="{{ f.name }}" style="display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:#EBE3D6">
+<p class="h3" style="margin:18px 0 2px">{{ f.name }}</p>
+<p class="ko">{{ f.ko }}</p>
+</a>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section class="sec sand">
+<div class="wrap">
+<div style="max-width:640px;margin-bottom:48px">
+<p class="eyebrow">Công nghệ</p>
+<h2 class="h2">Thiết bị và thủ thuật</h2>
+</div>
+<div class="g4" style="gap:20px">
+<sc-for list="{{ equipment }}" as="e" hint-placeholder-count="6">
+<a class="card" href="{{ e.href }}" style="display:block;padding:12px 12px 20px;text-decoration:none;color:inherit">
+<img src="{{ e.img }}" alt="{{ e.name }}" style="display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#EBE3D6">
+<p class="h3" style="margin:16px 8px 2px">{{ e.name }}</p>
+<p class="ko" style="margin:0 8px">{{ e.ko }}</p>
+</a>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section class="sec">
+<div class="wrap">
+<div style="max-width:640px;margin-bottom:48px">
+<p class="eyebrow">Vị trí</p>
+<h2 class="h2">Đường đến phòng khám</h2>
+</div>
+<div class="split" style="align-items:stretch">
+<div style="min-height:380px;display:flex"><iframe title="Bản đồ vị trí Phòng khám Onre Young" src="https://www.google.com/maps?q=%EC%97%B0%EC%84%B8%EB%A9%94%EB%94%94%EC%BB%AC%EC%8A%A4%ED%80%98%EC%96%B4%20%EB%AF%BC%EC%98%81%20%EC%A3%BC%EC%B0%A8%EC%9E%A5&z=17&hl=vi&output=embed" width="100%" height="380" style="display:block;width:100%;min-height:380px;height:100%;border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+<div style="display:flex;flex-direction:column;gap:20px;justify-content:center">
+<div><span class="lbl">Địa chỉ viện</span><p style="margin:0">충남 천안시 서북구 불당21로 67-18</p><p style="margin:6px 0 0"><b>Toà nhà:</b> 연세메디컬스퀘어, tầng 6</p><p style="margin:6px 0 0"><b>Tên viện:</b> 온리영의원</p></div>
+<div><span class="lbl">Bãi đỗ xe</span><p style="margin:0">Bãi đỗ xe: 연세메디컬스퀘어 민영 주차장 (bãi đỗ tư nhân của tòa nhà). Các nút bản đồ bên dưới dẫn tới bãi đỗ xe này. Gọi điện để biết hướng dẫn chi tiết.</p></div>
+<div><span class="lbl">Điện thoại</span><p style="margin:0"><a href="tel:010-6226-4998" style="font-weight:500">010-6226-4998</a></p></div>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<a class="btn btn-line btn-sm" href="https://map.naver.com/v5/search/%EC%97%B0%EC%84%B8%EB%A9%94%EB%94%94%EC%BB%AC%EC%8A%A4%ED%80%98%EC%96%B4%20%EB%AF%BC%EC%98%81%20%EC%A3%BC%EC%B0%A8%EC%9E%A5" target="_blank" rel="noopener">Naver Map</a>
+<a class="btn btn-line btn-sm" href="https://map.kakao.com/link/search/%EC%97%B0%EC%84%B8%EB%A9%94%EB%94%94%EC%BB%AC%EC%8A%A4%ED%80%98%EC%96%B4%20%EC%A3%BC%EC%B0%A8%EC%9E%A5" target="_blank" rel="noopener">Kakao Map</a>
+<a class="btn btn-line btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%97%B0%EC%84%B8%EB%A9%94%EB%94%94%EC%BB%AC%EC%8A%A4%ED%80%98%EC%96%B4%20%EB%AF%BC%EC%98%81%20%EC%A3%BC%EC%B0%A8%EC%9E%A5" target="_blank" rel="noopener">Google Maps</a>
+<a class="btn btn-line btn-sm" href="tmap://search?name=%EC%97%B0%EC%84%B8%EB%A9%94%EB%94%94%EC%BB%AC%EC%8A%A4%ED%80%98%EC%96%B4%20%EB%AF%BC%EC%98%81%20%EC%A3%BC%EC%B0%A8%EC%9E%A5">T map (điện thoại)</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+
+<dc-import name="Footer" hint-size="100%,520px"></dc-import>
+
+<div class="stk">
+<div class="mbar" role="group" aria-label="Liên hệ nhanh"><a href="tel:010-6226-4998">Gọi</a><a href="https://open.kakao.com/o/speq0lZi" target="_blank" rel="noopener">KakaoTalk</a><a href="https://zaloapp.com/qr/p/18e7cqn6owoo4" target="_blank" rel="noopener">Zalo</a><a class="pri" href="/Contact.dc.html">Đặt lịch</a></div>
+<div class="fab"><a class="btn btn-dark" href="/Contact.dc.html">Đặt lịch khám</a></div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":3000}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { slide: 0 };
+  }
+  renderVals() {
+    const slides = [
+      { name: "Shrink Universe", img: "/_blob/c2f49ff6148ab67b1a44c34de3378cb7", href: "/Product20169.dc.html" },
+      { name: "Coolsoniq", img: "/_blob/e860f6be43930f8d738a7a3c6a97a544", href: "/Product41206.dc.html" },
+      { name: "Onda Lifting", img: "/_blob/62ec65fa5bd134f245e6b33153e378ce", href: "/Product21700.dc.html" },
+      { name: "Ulthera Prime", img: "/_blob/3e12a5c042a2c9e6591fc9847d4cac8f", href: "/ProductUlthera.dc.html" }
+    ];
+    const n = slides.length;
+    const cur = this.state.slide;
+    return {
+      slide: { name: slides[cur].name, img: slides[cur].img, href: slides[cur].href, n: cur + 1 },
+      prev: () => this.setState({ slide: (cur + n - 1) % n }),
+      next: () => this.setState({ slide: (cur + 1) % n }),
+      featured: [
+        { name: "Ulthera Prime", ko: "울쎄라피 프라임", img: "/_blob/5f26167e1922bd5141337d5ac0c0fddf", href: "/ProductUlthera.dc.html" },
+        { name: "Onda Lifting", ko: "온다리프팅", img: "/_blob/fc2aa88984e316d69ec72ab388819b55", href: "/Product21700.dc.html" },
+        { name: "Coolsoniq", ko: "쿨소닉", img: "/_blob/0ec42d453a58fe6c9c15154c61227238", href: "/Product41206.dc.html" },
+        { name: "Shrink Universe", ko: "슈링크 유니버스", img: "/_blob/9d85dfb173ec7cfe6cea190fb87606ad", href: "/Product20169.dc.html" }
+      ],
+      equipment: [
+        { name: "Shrink Universe", ko: "슈링크 유니버스", img: "/_blob/9d85dfb173ec7cfe6cea190fb87606ad", href: "/Product20169.dc.html" },
+        { name: "Potenza", ko: "포텐자", img: "/_blob/b1d9d35ea8619fe3bb26df5e512b6fbe", href: "/Product20262.dc.html" },
+        { name: "Inmode", ko: "인모드", img: "/_blob/0591f8e0700d4aa37207ae29afca0403", href: "/Product20241.dc.html" },
+        { name: "Pico Toning", ko: "피코토닝", img: "/_blob/4516d4ec55f54984211e3a7116deba87", href: "/Product20260.dc.html" },
+        { name: "O2Derm", ko: "오투덤", img: "/_blob/90c35cb9fafe20d214fcd94425aab474", href: "/Product20273.dc.html" },
+        { name: "LDM", ko: "LDM", img: "/_blob/2668224f104f02305179d7df02eaf883", href: "/Product20275.dc.html" }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

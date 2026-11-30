@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Giới thiệu - Onre Young Clinic Cheonan</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Cormorant+Garamond:wght@600&amp;family=Noto+Sans+KR:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B1A17;--ink2:#4A463F;--mute:#5E5A52;--ivory:#FAF7F2;--sand:#F1EBE1;--line:#E2D9CA;--gold:#7A5A30}
+body{margin:0;font-family:"Be Vietnam Pro","Noto Sans KR",system-ui,sans-serif;color:var(--ink);background:var(--ivory);font-size:16px;line-height:1.7}
+*{box-sizing:border-box}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.sec{padding:clamp(56px,8vw,104px) 0}
+.sand{background:var(--sand)}
+.split{display:flex;flex-wrap:wrap;gap:48px 72px;align-items:center}
+.split>*{flex:1 1 380px;min-width:0}
+.eyebrow{margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.h1,.h2{margin:0;font-family:"Cormorant Garamond","Be Vietnam Pro",serif;font-weight:600;color:var(--ink)}
+.h1{font-size:clamp(40px,6.4vw,76px);line-height:1.04;letter-spacing:-.01em}
+.h2{font-size:clamp(32px,4.6vw,54px);line-height:1.08}
+.lead{margin:0;font-size:clamp(17px,1.7vw,20px);line-height:1.65;color:var(--ink2);max-width:58ch}
+.ko{margin:0;font-family:"Noto Sans KR","Be Vietnam Pro",sans-serif;font-size:13px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 30px;border:1px solid var(--ink);border-radius:2px;font:500 15px/1.2 "Be Vietnam Pro",sans-serif;letter-spacing:.03em;text-decoration:none;cursor:pointer}
+.btn-dark{background:var(--ink);color:var(--ivory)}
+.btn-dark:hover{background:#3A352E}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--ivory)}
+.btn-light{background:var(--ivory);border-color:var(--ivory);color:var(--ink)}
+.btn-light:hover{background:#fff}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;background:#EBE3D6;box-shadow:inset 0 0 0 1px #D8CDBB;color:var(--mute);font-size:13px;letter-spacing:.04em}
+.stk{position:sticky;bottom:0;height:0;z-index:30}
+.mbar{position:absolute;left:0;right:0;bottom:0;display:flex;background:var(--ink)}
+.mbar a{flex:1 1 0;display:flex;align-items:center;justify-content:center;min-height:56px;color:var(--ivory);font-size:15px;font-weight:500;text-decoration:none;border-right:1px solid #3A352E}
+.mbar a.pri{flex:1.4 1 0;background:var(--gold);border-right:0}
+.fab{display:none;position:absolute;right:24px;bottom:24px}
+.num{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:64px;line-height:1;color:#B89B6A;margin:0 0 8px}
+.pr{padding:clamp(40px,5vw,72px) 0;border-top:1px solid var(--line)}
+.dark{background:var(--ink);color:var(--ivory)}
+.photo{position:relative;max-width:460px}
+.photo img{display:block;width:100%;height:auto;aspect-ratio:5/6;object-fit:cover;object-position:center 12%;position:relative;z-index:1}
+.photo:before{content:"";position:absolute;left:-16px;top:16px;right:16px;bottom:-16px;border:1px solid #B89B6A}
+.cr{margin:0;padding:0;list-style:none}
+.cr li{padding:10px 0;border-bottom:1px solid var(--line);color:var(--ink2)}
+@media(min-width:760px){.mbar{display:none}.fab{display:block}}
+</style>
+</helmet>
+<div style="width:100%;background:#FAF7F2;color:#1B1A17">
+
+<dc-import name="Header" active="intro" hint-size="100%,77px"></dc-import>
+
+<main>
+
+<section class="sec" style="padding-bottom:clamp(40px,6vw,72px)">
+<div class="wrap">
+<p class="eyebrow">Giới thiệu phòng khám</p>
+<h1 class="h1" style="max-width:15ch">Phòng khám Onre Young – chi nhánh Cheonan</h1>
+<img src="/_blob/5d07417b915ca4239a3a8dc019aa9723" alt="Sảnh tiếp đón Phòng khám Onre Young Cheonan" style="display:block;width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;object-position:center 55%;margin-top:clamp(32px,5vw,56px);background:#EBE3D6">
+</div>
+</section>
+
+<section style="padding-bottom:clamp(40px,6vw,88px)">
+<div class="wrap">
+<sc-for list="{{ principles }}" as="p" hint-placeholder-count="4">
+<div class="pr">
+<div class="split" style="{{ p.dir }}">
+<img src="{{ p.img }}" alt="{{ p.ko }}" style="display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:2px">
+<div>
+<p class="num">{{ p.num }}</p>
+<h2 class="h2" style="font-size:clamp(30px,4vw,44px);margin-bottom:6px">{{ p.t }}</h2>
+<p class="ko" style="margin-bottom:16px">{{ p.ko }}</p>
+<p class="lead">{{ p.b }}</p>
+</div>
+</div>
+</div>
+</sc-for>
+</div>
+</section>
+
+<section class="sec sand">
+<div class="wrap">
+<div style="text-align:center;max-width:720px;margin:0 auto clamp(40px,6vw,72px)">
+<p class="eyebrow">Đội ngũ y bác sĩ</p>
+<h2 class="h2">Giới thiệu đội ngũ y bác sĩ</h2>
+<p class="lead" style="margin:16px auto 0">Vị bác sĩ riêng mà bạn có thể tin tưởng giao phó gương mặt mình: Onre Young</p>
+</div>
+<div class="split" style="justify-content:center">
+<div style="display:flex;justify-content:center;padding:0 16px 16px 0">
+<div class="photo"><img src="/_blob/d57669c4b6940ac6591309e2a8acbb8a" alt="Viện trưởng Jeon Eun-su"></div>
+</div>
+<div style="max-width:520px">
+<p class="eyebrow">Viện trưởng</p>
+<h3 class="h2" style="font-size:clamp(34px,4.4vw,48px);margin-bottom:28px">전은수 Jeon Eun-su</h3>
+<ul class="cr" style="margin-bottom:28px">
+<li>Tốt nghiệp Đại học Quốc gia Seoul</li>
+<li>Bác sĩ nội trú tại Bệnh viện Đại học Kyung Hee</li>
+<li>Bác sĩ nội trú tại Bệnh viện Cảnh sát Quốc gia</li>
+</ul>
+<ul class="cr" style="margin-bottom:36px">
+<li>Hiện tại) Giám đốc chuyên môn, Phòng khám Onre Young</li>
+<li>Trước đây) Giám đốc chuyên môn, Phòng khám Vands chi nhánh Cheonan</li>
+<li>Trước đây) Giám đốc chuyên môn, Phòng khám Vands chi nhánh Hongdae</li>
+<li>Trước đây) Phó giám đốc, Phòng khám Beauty Lounge chi nhánh Gangnam</li>
+<li>Trước đây) Phó giám đốc, Phòng khám Abijou chi nhánh Sinchon</li>
+</ul>
+<a class="btn btn-dark" href="/Staff.dc.html">Tìm hiểu thêm</a>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec dark">
+<div class="wrap" style="text-align:center">
+<h2 class="h2" style="color:#FAF7F2;max-width:18ch;margin:0 auto 28px">Bắt đầu bằng một buổi tư vấn</h2>
+<a class="btn btn-light" href="/Contact.dc.html">Đặt lịch tư vấn</a>
+</div>
+</section>
+
+</main>
+
+<dc-import name="Footer" hint-size="100%,520px"></dc-import>
+
+<div class="stk">
+<div class="mbar" role="group" aria-label="Liên hệ nhanh"><a href="tel:010-6226-4998">Gọi</a><a href="https://open.kakao.com/o/speq0lZi" target="_blank" rel="noopener">KakaoTalk</a><a href="https://zaloapp.com/qr/p/18e7cqn6owoo4" target="_blank" rel="noopener">Zalo</a><a class="pri" href="/Contact.dc.html">Đặt lịch</a></div>
+<div class="fab"><a class="btn btn-dark" href="/Contact.dc.html">Đặt lịch khám</a></div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2900}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const rows = [
+      { t: "Tiếp cận từ gốc", ko: "근원적 접근", b: "Giải quyết vấn đề gốc rễ của làn da, không chỉ những triệu chứng nhìn thấy bên ngoài." },
+      { t: "Tiếp cận toàn diện", ko: "전체적 접근", b: "Tìm kiếm vẻ đẹp hài hòa, phù hợp với riêng từng khách hàng." },
+      { t: "Tiếp cận lấy người bệnh làm trung tâm", ko: "전인적 접근", b: "Giảm thiểu tối đa sự bất tiện cho khách hàng trong suốt quá trình điều trị." },
+      { t: "Tiếp cận hướng tới tương lai", ko: "미래적 접근", b: "Mang lại vẻ đẹp có thể duy trì lâu dài." }
+    ];
+    return {
+      principles: rows.map((r, i) => ({
+        n: String(i + 1),
+        img: ["/_blob/13d9ad5fb961de30c0aeabffaf4ac039","/_blob/a0f7bd4f04d1e2cda3755e8091941345","/_blob/19865e6c7ed3ce6ad12ff229af9769b3","/_blob/64369bbde9059e93943f6380f84dd1a2"][i],
+        num: "0" + (i + 1),
+        t: r.t, ko: r.ko, b: r.b,
+        dir: i % 2 === 1 ? "flex-direction:row-reverse;" : "flex-direction:row;"
+      }))
+    };
+  }
+}
+</script>
+</body>
+</html>

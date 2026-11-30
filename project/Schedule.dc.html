@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Giờ khám - Onre Young Clinic Cheonan</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Cormorant+Garamond:wght@600&amp;family=Noto+Sans+KR:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B1A17;--ink2:#4A463F;--mute:#5E5A52;--ivory:#FAF7F2;--sand:#F1EBE1;--line:#E2D9CA;--gold:#7A5A30}
+body{margin:0;font-family:"Be Vietnam Pro","Noto Sans KR",system-ui,sans-serif;color:var(--ink);background:var(--ivory);font-size:16px;line-height:1.7}
+*{box-sizing:border-box}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.sec{padding:clamp(56px,8vw,104px) 0}
+.sand{background:var(--sand)}
+.split{display:flex;flex-wrap:wrap;gap:48px 64px;align-items:flex-start}
+.split>*{flex:1 1 380px;min-width:0}
+.eyebrow{margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.h1,.h2{margin:0;font-family:"Cormorant Garamond","Be Vietnam Pro",serif;font-weight:600;color:var(--ink)}
+.h1{font-size:clamp(40px,6.4vw,76px);line-height:1.04;letter-spacing:-.01em}
+.h2{font-size:clamp(30px,4vw,44px);line-height:1.1}
+.h3{margin:0;font-size:18px;font-weight:600;line-height:1.35}
+.ko{margin:0;font-family:"Noto Sans KR","Be Vietnam Pro",sans-serif;font-size:13px;color:var(--mute)}
+.lbl{display:block;margin-bottom:2px;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 30px;border:1px solid var(--ink);border-radius:2px;font:500 15px/1.2 "Be Vietnam Pro",sans-serif;letter-spacing:.03em;text-decoration:none;cursor:pointer}
+.btn-sm{min-height:44px;padding:8px 18px;font-size:14px}
+.btn-dark{background:var(--ink);color:var(--ivory)}
+.btn-dark:hover{background:#3A352E}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--ivory)}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;background:#EBE3D6;box-shadow:inset 0 0 0 1px #D8CDBB;color:var(--mute);font-size:13px;letter-spacing:.04em}
+.card{background:#fff;border:1px solid var(--line);border-radius:2px}
+.stk{position:sticky;bottom:0;height:0;z-index:30}
+.mbar{position:absolute;left:0;right:0;bottom:0;display:flex;background:var(--ink)}
+.mbar a{flex:1 1 0;display:flex;align-items:center;justify-content:center;min-height:56px;color:var(--ivory);font-size:15px;font-weight:500;text-decoration:none;border-right:1px solid #3A352E}
+.mbar a.pri{flex:1.4 1 0;background:var(--gold);border-right:0}
+.fab{display:none;position:absolute;right:24px;bottom:24px}
+.hrs{border-top:1px solid var(--ink)}
+.hrs div{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.hrs span:first-child{font-weight:500}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.cal-h{text-align:center;font-size:12px;font-weight:600;letter-spacing:.08em;color:var(--mute);padding-bottom:6px}
+.cal-d{min-height:52px;padding:6px 2px;text-align:center;font-size:15px}
+.bus{margin:0 0 24px;padding:0;list-style:none}
+.bus li{padding:8px 0;border-bottom:1px solid var(--line);color:var(--ink2);font-size:15px}
+@media(min-width:760px){.mbar{display:none}.fab{display:block}}
+</style>
+</helmet>
+<div style="width:100%;background:#FAF7F2;color:#1B1A17">
+
+<dc-import name="Header" active="schedule" hint-size="100%,77px"></dc-import>
+
+<main>
+
+<section class="sec" style="padding-bottom:clamp(32px,5vw,56px)">
+<div class="wrap">
+<p class="eyebrow">Giới thiệu</p>
+<h1 class="h1">Giờ khám</h1>
+</div>
+</section>
+
+<section style="padding-bottom:clamp(56px,8vw,104px)">
+<div class="wrap split">
+<div>
+<h2 class="h2" style="margin-bottom:24px">Giờ làm việc</h2>
+<div class="hrs">
+<sc-for list="{{ hours }}" as="h" hint-placeholder-count="4">
+<div><span>{{ h.day }}</span><span>{{ h.time }}</span></div>
+</sc-for>
+</div>
+<p style="margin:20px 0 0;color:#4A463F">Phòng khám làm việc mỗi ngày, không nghỉ trưa. Nghỉ vào các ngày lễ (thông dịch viên làm việc từ 11:00).</p>
+</div>
+<div>
+<h2 class="h2" style="margin-bottom:24px">Lịch tháng 12/2026</h2>
+<div class="card" style="padding:20px">
+<div class="cal">
+<span class="cal-h">CN</span><span class="cal-h">T2</span><span class="cal-h">T3</span><span class="cal-h">T4</span><span class="cal-h">T5</span><span class="cal-h">T6</span><span class="cal-h">T7</span>
+<sc-for list="{{ cells }}" as="c" hint-placeholder-count="30">
+<div class="cal-d" style="{{ c.extra }}"><div>{{ c.day }}</div><div style="font-size:11px;font-weight:600;line-height:1.2">{{ c.note }}</div></div>
+</sc-for>
+</div>
+<p style="margin:16px 0 0;font-size:14px;color:#5E5A52"><b>Viện nghỉ (phòng khám nghỉ):</b> 3, 10, 13, 17, 24, 25 (Giáng sinh), 27 và 31/12.</p>
+<p style="margin:6px 0 0;font-size:14px;color:#5E5A52"><b>Phiên dịch nghỉ:</b> 7/12, phòng khám vẫn mở cửa nhưng không có phiên dịch.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="sec sand">
+<div class="wrap">
+<h2 class="h2" style="margin-bottom:40px">Đường đến phòng khám</h2>
+<div class="split" style="align-items:stretch">
+<div style="display:flex;flex-direction:column;gap:20px">
+<div><span class="lbl">Địa chỉ viện</span><p style="margin:0">충남 천안시 서북구 불당21로 67-18</p><p style="margin:6px 0 0"><b>Toà nhà:</b> 연세메디컬스퀘어, tầng 6</p><p style="margin:6px 0 0"><b>Tên viện:</b> 온리영의원</p></div>
+<div><span class="lbl">Bãi đỗ xe</span><p style="margin:0">Bãi đỗ xe: 연세메디컬스퀘어 민영 주차장 (bãi đỗ tư nhân của tòa nhà). Các nút bản đồ bên dưới dẫn tới bãi đỗ xe này. Gọi điện để biết hướng dẫn chi tiết.</p></div>
+<div style="display:flex;flex-wrap:wrap;gap:10px">
+<a class="btn btn-line btn-sm" href="https://map.naver.com/v5/search/%EC%97%B0%EC%84%B8%EB%A9%94%EB%94%94%EC%BB%AC%EC%8A%A4%ED%80%98%EC%96%B4%20%EB%AF%BC%EC%98%81%20%EC%A3%BC%EC%B0%A8%EC%9E%A5" target="_blank" rel="noopener">Naver Map</a>
+<a class="btn btn-line btn-sm" href="https://map.kakao.com/link/search/%EC%97%B0%EC%84%B8%EB%A9%94%EB%94%94%EC%BB%AC%EC%8A%A4%ED%80%98%EC%96%B4%20%EC%A3%BC%EC%B0%A8%EC%9E%A5" target="_blank" rel="noopener">Kakao Map</a>
+<a class="btn btn-line btn-sm" href="https://www.google.com/maps/search/?api=1&amp;query=%EC%97%B0%EC%84%B8%EB%A9%94%EB%94%94%EC%BB%AC%EC%8A%A4%ED%80%98%EC%96%B4%20%EB%AF%BC%EC%98%81%20%EC%A3%BC%EC%B0%A8%EC%9E%A5" target="_blank" rel="noopener">Google Maps</a>
+<a class="btn btn-line btn-sm" href="tmap://search?name=%EC%97%B0%EC%84%B8%EB%A9%94%EB%94%94%EC%BB%AC%EC%8A%A4%ED%80%98%EC%96%B4%20%EB%AF%BC%EC%98%81%20%EC%A3%BC%EC%B0%A8%EC%9E%A5">T map (điện thoại)</a>
+</div>
+<iframe title="Bản đồ vị trí Phòng khám Onre Young" src="https://www.google.com/maps?q=%EC%97%B0%EC%84%B8%EB%A9%94%EB%94%94%EC%BB%AC%EC%8A%A4%ED%80%98%EC%96%B4%20%EB%AF%BC%EC%98%81%20%EC%A3%BC%EC%B0%A8%EC%9E%A5&z=17&hl=vi&output=embed" width="100%" height="300" style="display:block;width:100%;min-height:300px;height:100%;border:0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+</div>
+<div>
+<h3 class="h3" style="margin-bottom:12px;font-family:'Noto Sans KR','Be Vietnam Pro',sans-serif">버스로 오시는 길</h3>
+<span class="lbl" style="font-family:'Noto Sans KR','Be Vietnam Pro',sans-serif;letter-spacing:0;text-transform:none">시청앞사거리</span>
+<ul class="bus" style="font-family:'Noto Sans KR','Be Vietnam Pro',sans-serif">
+<li>[일반] 21 (백석농공단지 - 청당벽산아파트)</li>
+<li>[일반] 3 (고속터미널 - 종합터미널)</li>
+<li>[일반] 90 (천안아산역 - 종합터미널)</li>
+</ul>
+<span class="lbl" style="font-family:'Noto Sans KR','Be Vietnam Pro',sans-serif;letter-spacing:0;text-transform:none">불당상업지구입구</span>
+<ul class="bus" style="font-family:'Noto Sans KR','Be Vietnam Pro',sans-serif">
+<li>[간선] 990 (고속터미널 - 모종네오루체 A)</li>
+<li>[일반] 10 (천안시청 - 천안교육지원청) (심야)</li>
+<li>[일반] 21 (백석농공단지 - 청당벽산아파트)</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+
+<dc-import name="Footer" hint-size="100%,520px"></dc-import>
+
+<div class="stk">
+<div class="mbar" role="group" aria-label="Liên hệ nhanh"><a href="tel:010-6226-4998">Gọi</a><a href="https://open.kakao.com/o/speq0lZi" target="_blank" rel="noopener">KakaoTalk</a><a href="https://zaloapp.com/qr/p/18e7cqn6owoo4" target="_blank" rel="noopener">Zalo</a><a class="pri" href="/Contact.dc.html">Đặt lịch</a></div>
+<div class="fab"><a class="btn btn-dark" href="/Contact.dc.html">Đặt lịch khám</a></div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2200}}'>
+class Component extends DCLogic {
+  renderVals() {
+    // Tháng 12/2026 bắt đầu vào Thứ Ba, có 31 ngày
+    const closedDays = { 3: "Nghỉ", 10: "Nghỉ", 13: "Nghỉ", 17: "Nghỉ", 24: "Nghỉ", 25: "Nghỉ · Giáng sinh", 27: "Nghỉ", 31: "Nghỉ" };
+    const cells = [];
+    for (let b = 0; b < 2; b++) cells.push({ day: "", note: "", extra: "" });
+    for (let d = 1; d <= 31; d++) {
+      const closed = closedDays[d];
+      const interp = d === 7;
+      cells.push({
+        day: String(d),
+        note: closed ? closed : interp ? "Không phiên dịch" : "",
+        extra: closed ? "background:#1B1A17;color:#FAF7F2;" : interp ? "background:#F6DDD8;color:#1B1A17;" : "background:#FAF7F2;color:#1B1A17;"
+      });
+    }
+    return {
+      hours: [
+        { day: "Ngày thường", time: "10:00 – 20:00" },
+        { day: "Thứ Bảy", time: "10:00 – 16:00" },
+        { day: "Chủ nhật", time: "10:00 – 16:00" },
+        { day: "Nghỉ trưa", time: "Không nghỉ" }
+      ],
+      cells: cells
+    };
+  }
+}
+</script>
+</body>
+</html>

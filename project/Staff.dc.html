@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Đội ngũ y bác sĩ - Onre Young Clinic Cheonan</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Cormorant+Garamond:wght@600&amp;family=Noto+Sans+KR:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B1A17;--ink2:#4A463F;--mute:#5E5A52;--ivory:#FAF7F2;--sand:#F1EBE1;--line:#E2D9CA;--gold:#7A5A30}
+body{margin:0;font-family:"Be Vietnam Pro","Noto Sans KR",system-ui,sans-serif;color:var(--ink);background:var(--ivory);font-size:16px;line-height:1.7}
+*{box-sizing:border-box}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.sec{padding:clamp(56px,8vw,104px) 0}
+.split{display:flex;flex-wrap:wrap;gap:48px 72px;align-items:flex-start}
+.split>*{flex:1 1 380px;min-width:0}
+.eyebrow{margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.h1,.h2{margin:0;font-family:"Cormorant Garamond","Be Vietnam Pro",serif;font-weight:600;color:var(--ink)}
+.h1{font-size:clamp(40px,6.4vw,76px);line-height:1.04;letter-spacing:-.01em}
+.h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1}
+.ko{margin:0;font-family:"Noto Sans KR","Be Vietnam Pro",sans-serif;font-size:13px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 30px;border:1px solid var(--ink);border-radius:2px;font:500 15px/1.2 "Be Vietnam Pro",sans-serif;letter-spacing:.03em;text-decoration:none;cursor:pointer}
+.btn-dark{background:var(--ink);color:var(--ivory)}
+.btn-dark:hover{background:#3A352E}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--ivory)}
+.stk{position:sticky;bottom:0;height:0;z-index:30}
+.mbar{position:absolute;left:0;right:0;bottom:0;display:flex;background:var(--ink)}
+.mbar a{flex:1 1 0;display:flex;align-items:center;justify-content:center;min-height:56px;color:var(--ivory);font-size:15px;font-weight:500;text-decoration:none;border-right:1px solid #3A352E}
+.mbar a.pri{flex:1.4 1 0;background:var(--gold);border-right:0}
+.fab{display:none;position:absolute;right:24px;bottom:24px}
+.photo{position:relative;max-width:480px}
+.photo img{display:block;width:100%;height:auto;position:relative;z-index:1}
+.photo:before{content:"";position:absolute;left:-16px;top:16px;right:16px;bottom:-16px;border:1px solid #B89B6A}
+.rows{margin:0 0 40px;padding:0;list-style:none;border-top:1px solid var(--line)}
+.rows li{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:2px 24px;padding:14px 0;border-bottom:1px solid var(--line)}
+.rows .vi{font-weight:500}
+.tag{display:inline-block;min-width:84px;margin-right:12px;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
+@media(min-width:760px){.mbar{display:none}.fab{display:block}}
+</style>
+</helmet>
+<div style="width:100%;background:#FAF7F2;color:#1B1A17">
+
+<dc-import name="Header" active="staff" hint-size="100%,77px"></dc-import>
+
+<main>
+
+<section class="sec" style="padding-bottom:clamp(32px,5vw,56px)">
+<div class="wrap">
+<p class="eyebrow">Giới thiệu</p>
+<h1 class="h1" style="max-width:16ch">Đội ngũ y bác sĩ</h1>
+</div>
+</section>
+
+<section style="padding:0 0 clamp(64px,9vw,120px)">
+<div class="wrap split">
+<div style="display:flex;justify-content:center;padding:0 16px 16px 0">
+<div class="photo"><img src="/_blob/d57669c4b6940ac6591309e2a8acbb8a" alt="Viện trưởng Jeon Eun-su"></div>
+</div>
+<div style="max-width:560px">
+<p class="eyebrow">Viện trưởng (대표원장)</p>
+<h2 class="h2" style="font-size:clamp(36px,5vw,56px);margin-bottom:6px">Jeon Eun-su</h2>
+<p class="ko" style="margin-bottom:36px">전은수</p>
+
+<h3 class="eyebrow" style="margin-bottom:12px">Học vấn và chứng chỉ</h3>
+<ul class="rows">
+<sc-for list="{{ creds }}" as="c" hint-placeholder-count="9">
+<li><span class="vi">{{ c.vi }}</span><span class="ko">{{ c.ko }}</span></li>
+</sc-for>
+</ul>
+
+<h3 class="eyebrow" style="margin-bottom:12px">Quá trình công tác</h3>
+<ul class="rows">
+<sc-for list="{{ career }}" as="c" hint-placeholder-count="5">
+<li><span><span class="tag">{{ c.when }}</span><span class="vi">{{ c.vi }}</span></span><span class="ko">{{ c.ko }}</span></li>
+</sc-for>
+</ul>
+
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a class="btn btn-dark" href="/Contact.dc.html">Đặt lịch tư vấn</a>
+<a class="btn btn-line" href="/Schedule.dc.html">Xem giờ khám</a>
+</div>
+</div>
+</div>
+</section>
+
+</main>
+
+<dc-import name="Footer" hint-size="100%,520px"></dc-import>
+
+<div class="stk">
+<div class="mbar" role="group" aria-label="Liên hệ nhanh"><a href="tel:010-6226-4998">Gọi</a><a href="https://open.kakao.com/o/speq0lZi" target="_blank" rel="noopener">KakaoTalk</a><a href="https://zaloapp.com/qr/p/18e7cqn6owoo4" target="_blank" rel="noopener">Zalo</a><a class="pri" href="/Contact.dc.html">Đặt lịch</a></div>
+<div class="fab"><a class="btn btn-dark" href="/Contact.dc.html">Đặt lịch khám</a></div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1800}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      creds: [
+        { vi: "Tốt nghiệp Đại học Quốc gia Seoul", ko: "서울대학교 졸업" },
+        { vi: "Bác sĩ nội trú tại Bệnh viện Đại học Kyung Hee", ko: "경희의료원 수련의" },
+        { vi: "Bác sĩ nội trú tại Bệnh viện Cảnh sát Quốc gia", ko: "국립경찰병원 전공의" },
+        { vi: "Bác sĩ chuyên khoa Y học gia đình", ko: "가정의학과 전문의" },
+        { vi: "Ủy viên thường trực Hội Phẫu thuật Thẩm mỹ Hàn Quốc", ko: "대한 미용외과 학회 상임위원" },
+        { vi: "Hội viên chính thức Hội Laser Da và Tóc Hàn Quốc", ko: "대한 레이저 피부 모발 학회 정회원" },
+        { vi: "Hội viên chính thức Hội Laser Thẩm mỹ Tạo hình Hàn Quốc", ko: "대한 미용 성형 레이저 학회 정회원" },
+        { vi: "Hội viên chính thức Hội Filler Hàn Quốc", ko: "대한 필러 학회 정회원" },
+        { vi: "Hội viên chính thức Hội Thẩm mỹ Điều trị Béo phì Hàn Quốc", ko: "대한 비만미용 학회 정회원" }
+      ],
+      career: [
+        { when: "Hiện tại", vi: "Giám đốc chuyên môn, Phòng khám Onre Young", ko: "現) 온리영의원 대표원장" },
+        { when: "Trước đây", vi: "Giám đốc chuyên môn, Phòng khám Vands chi nhánh Cheonan", ko: "前) 밴스의원 천안점 대표원장" },
+        { when: "Trước đây", vi: "Giám đốc chuyên môn, Phòng khám Vands chi nhánh Hongdae", ko: "前) 밴스의원 홍대점 대표원장" },
+        { when: "Trước đây", vi: "Phó giám đốc, Phòng khám Beauty Lounge chi nhánh Gangnam", ko: "前) 뷰티라운지의원 강남점 부원장" },
+        { when: "Trước đây", vi: "Phó giám đốc, Phòng khám Abijou chi nhánh Sinchon", ko: "前) 아비쥬의원 신천점 부원장" }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

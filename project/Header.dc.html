@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Thanh menu</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Cormorant+Garamond:wght@600&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.hd{background:#FAF7F2;border-bottom:1px solid #E2D9CA;font-family:"Be Vietnam Pro",system-ui,sans-serif;color:#1B1A17}
+.hd-in{max-width:1160px;margin:0 auto;padding:0 24px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 28px;min-height:76px}
+.hd-logo{display:flex;align-items:center;gap:12px;text-decoration:none;color:#1B1A17;min-height:44px}
+.hd-logo b{display:block;font-family:"Cormorant Garamond",serif;font-size:27px;font-weight:600;line-height:1;letter-spacing:.01em}
+.hd-logo small{display:block;margin-top:3px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#5E5A52}
+.hd-nav{display:none;order:3;flex-basis:100%;flex-direction:column;padding:8px 0 16px;border-top:1px solid #E2D9CA}
+.hd-nav.open{display:flex}
+.hd-nav a{display:flex;align-items:center;min-height:48px;font-size:16px;text-decoration:none;color:#1B1A17;border-bottom:1px solid #EFE8DB}
+.hd-nav a.on{color:#7A5A30;font-weight:600}
+.hd-right{display:flex;align-items:center;gap:10px}
+.hd-book{display:inline-flex;align-items:center;min-height:44px;padding:8px 22px;background:#1B1A17;color:#FAF7F2;font-size:14px;font-weight:500;letter-spacing:.03em;text-decoration:none;border-radius:2px}
+.hd-book:hover{background:#3A352E}
+.hd-burger{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border:1px solid #1B1A17;background:transparent;border-radius:2px;cursor:pointer}
+a:focus-visible,button:focus-visible{outline:2px solid #7A5A30;outline-offset:3px}
+@media(min-width:1020px){
+.hd-nav{display:flex;order:0;flex-basis:auto;flex-direction:row;gap:24px;padding:0;border-top:0}
+.hd-nav a{min-height:44px;font-size:14px;border-bottom:2px solid transparent;margin-top:2px}
+.hd-nav a:hover{border-bottom-color:#B89B6A}
+.hd-nav a.on{border-bottom-color:#7A5A30}
+.hd-burger{display:none}
+}
+</style>
+</helmet>
+<header class="hd">
+<div class="hd-in">
+<a class="hd-logo" href="/Main.dc.html">
+<svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="16" fill="none" stroke="#7A5A30" stroke-width="1.5"/><circle cx="17" cy="17" r="8" fill="none" stroke="#1B1A17" stroke-width="1.5"/><circle cx="17" cy="17" r="2.5" fill="#7A5A30"/></svg>
+<span><b>Onre Young</b><small>Phòng khám Cheonan</small></span>
+</a>
+<nav class="hd-nav {{ navCls }}" aria-label="Menu chính">
+<sc-for list="{{ items }}" as="n" hint-placeholder-count="7">
+<a class="{{ n.cls }}" href="{{ n.href }}">{{ n.label }}</a>
+</sc-for>
+</nav>
+<div class="hd-right">
+<a class="hd-book" href="/Contact.dc.html">Đặt lịch</a>
+<button class="hd-burger" type="button" aria-label="Mở hoặc đóng menu" aria-expanded="{{ open }}" onClick="{{ toggle }}">
+<svg width="20" height="14" viewBox="0 0 20 14" aria-hidden="true"><path d="M0 1h20M0 7h20M0 13h20" stroke="#1B1A17" stroke-width="1.5"/></svg>
+</button>
+</div>
+</div>
+</header>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"active":{"editor":null,"default":"home"},"$preview":{"width":1280,"height":80}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { open: false };
+  }
+  renderVals() {
+    const active = this.props.active ?? "home";
+    const open = this.state.open;
+    const list = [
+      ["intro", "Giới thiệu", "/Introduce.dc.html"],
+      ["staff", "Đội ngũ y bác sĩ", "/Staff.dc.html"],
+      ["schedule", "Giờ khám", "/Schedule.dc.html"],
+      ["products", "Thủ thuật", "/Products.dc.html"],
+      ["events", "Sự kiện", "/Events.dc.html"],
+      ["contact", "Chăm sóc khách hàng", "/Contact.dc.html"],
+      ["notice", "Thông báo", "/Notice.dc.html"]
+    ];
+    return {
+      open: open,
+      navCls: open ? "open" : "",
+      toggle: () => this.setState({ open: !open }),
+      items: list.map((r) => ({ label: r[1], href: r[2], cls: active === r[0] ? "on" : "" }))
+    };
+  }
+}
+</script>
+</body>
+</html>

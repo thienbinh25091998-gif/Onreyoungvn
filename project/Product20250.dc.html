@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Tiêm Water-glow - Onre Young Clinic Cheonan</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Cormorant+Garamond:wght@600&amp;family=Noto+Sans+KR:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B1A17;--ink2:#4A463F;--mute:#5E5A52;--ivory:#FAF7F2;--sand:#F1EBE1;--line:#E2D9CA;--gold:#7A5A30}
+body{margin:0;font-family:"Be Vietnam Pro","Noto Sans KR",system-ui,sans-serif;color:var(--ink);background:var(--ivory);font-size:16px;line-height:1.7}
+*{box-sizing:border-box}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.sec{padding:clamp(48px,7vw,96px) 0}
+.sand{background:var(--sand)}
+.split{display:flex;flex-wrap:wrap;gap:40px 72px;align-items:flex-start}
+.split>*{flex:1 1 380px;min-width:0}
+.eyebrow{margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.h1,.h2{margin:0;font-family:"Cormorant Garamond","Be Vietnam Pro",serif;font-weight:600;color:var(--ink)}
+.h1{font-size:clamp(44px,6.4vw,76px);line-height:1.02;letter-spacing:-.01em}
+.h2{font-size:clamp(26px,3vw,34px);line-height:1.15}
+.lead{margin:0;font-size:clamp(17px,1.7vw,20px);line-height:1.65;color:var(--ink2)}
+.ko{margin:0;font-family:"Noto Sans KR","Be Vietnam Pro",sans-serif;font-size:13px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 30px;border:1px solid var(--ink);border-radius:2px;font:500 15px/1.2 "Be Vietnam Pro",sans-serif;letter-spacing:.03em;text-decoration:none;cursor:pointer}
+.btn-dark{background:var(--ink);color:var(--ivory)}
+.btn-dark:hover{background:#3A352E}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--ivory)}
+.btn-light{background:var(--ivory);border-color:var(--ivory);color:var(--ink)}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;background:#EBE3D6;box-shadow:inset 0 0 0 1px #D8CDBB;color:var(--mute);font-size:13px;letter-spacing:.04em}
+.crumb{display:flex;flex-wrap:wrap;gap:6px 10px;margin:0 0 28px;font-size:14px;color:var(--mute)}
+.crumb a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.crumb a:hover{text-decoration:underline}
+.opt{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.opt:first-child{border-top:1px solid var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:12px 64px;padding:40px 0;border-top:1px solid var(--line)}
+.row>h2{flex:0 0 220px}
+.row>div{flex:1 1 420px;min-width:0}
+.row p{margin:0;color:var(--ink2)}
+.list{margin:0;padding:0;list-style:none}
+.list li{position:relative;padding:10px 0 10px 22px;border-bottom:1px solid var(--line);color:var(--ink2)}
+.list li:before{content:"";position:absolute;left:0;top:21px;width:8px;height:1px;background:var(--gold)}
+.steps{display:grid;gap:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));counter-reset:s}
+.step{padding:20px 20px 20px 0;border-top:1px solid var(--ink)}
+.step b{display:block;font-family:"Cormorant Garamond",serif;font-size:34px;font-weight:600;line-height:1;color:#B89B6A}
+.step span{display:block;margin-top:8px;font-weight:500}
+.facts{display:grid;gap:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr))}
+.fact{padding:18px 16px 18px 0;border-top:1px solid var(--ink)}
+.fact span{display:block;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.fact b{display:block;margin-top:4px;font-size:18px;font-weight:600}
+.faqbtn{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:16px 0;min-height:56px;font:500 17px/1.4 "Be Vietnam Pro",sans-serif;color:var(--ink);cursor:pointer}
+.faqbtn i{font-style:normal;font-size:24px;color:var(--gold)}
+.note{margin:0 0 4px;padding:14px 18px;background:var(--sand);border-left:2px solid var(--gold);font-size:15px;color:var(--ink2)}
+.dark{background:var(--ink);color:var(--ivory)}
+.stk{position:sticky;bottom:0;height:0;z-index:30}
+.mbar{position:absolute;left:0;right:0;bottom:0;display:flex;background:var(--ink)}
+.mbar a{flex:1 1 0;display:flex;align-items:center;justify-content:center;min-height:56px;color:var(--ivory);font-size:15px;font-weight:500;text-decoration:none;border-right:1px solid #3A352E}
+.mbar a.pri{flex:1.4 1 0;background:var(--gold);border-right:0}
+.fab{display:none;position:absolute;right:24px;bottom:24px}
+@media(min-width:760px){.mbar{display:none}.fab{display:block}}
+</style>
+</helmet>
+<div style="width:100%;background:#FAF7F2;color:#1B1A17">
+
+<dc-import name="Header" active="products" hint-size="100%,77px"></dc-import>
+
+<main>
+
+<section class="sec" style="padding-top:clamp(24px,4vw,48px)">
+<div class="wrap">
+<nav class="crumb" aria-label="Đường dẫn"><a href="/Products.dc.html">Thủ thuật</a><span aria-hidden="true">/</span><span>Tiêm Water-glow</span></nav>
+<div class="split">
+<img src="/_blob/5359b1ebd8cb3938a11a6faf9585fea5" alt="Tiêm Water-glow" width="768" height="768" style="display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#EBE3D6">
+<div>
+<p class="eyebrow">Skin booster</p>
+<h1 class="h1">Tiêm Water-glow</h1>
+<p class="ko" style="margin:8px 0 20px">물광주사</p>
+<p style="margin:0 0 4px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#7A5A30">Giá</p>
+<p style="margin:0 0 20px;font-size:28px;font-weight:600">Từ 69,000 won <span style="font-size:14px;font-weight:400;color:#5E5A52">(chưa gồm VAT)</span></p>
+<div style="margin-bottom:32px">
+<div class="opt"><span>Water-glow 2,5cc<br><small style="color:#5E5A52">Tặng mặt nạ giấy</small></span><b style="white-space:nowrap">69,000 won</b></div>
+<div class="opt"><span>Water-glow 2,5cc + Dermashine 1 lần<br><small style="color:#5E5A52">Gồm tiền tip, tặng mặt nạ giấy</small></span><b style="white-space:nowrap">89,000 won</b></div>
+<div class="opt"><span>Water-glow 2,5cc + Dermashine 3 lần<br><small style="color:#5E5A52">Gồm tiền tip, tặng mặt nạ giấy</small></span><b style="white-space:nowrap">250,000 won</b></div>
+<div class="opt"><span>Hi-Jew + PDRN 3cc, 1 lần<br><small style="color:#5E5A52">Gồm chăm sóc sau</small></span><b style="white-space:nowrap">100,000 won</b></div>
+<div class="opt"><span>Hi-Jew + PDRN 3cc, 3+1 lần<br><small style="color:#5E5A52">Gồm chăm sóc sau</small></span><b style="white-space:nowrap">300,000 won</b></div>
+<div class="opt"><span>Hi-Jew + PDRN 3cc, 5+1 lần<br><small style="color:#5E5A52">Gồm chăm sóc sau</small></span><b style="white-space:nowrap">550,000 won</b></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a class="btn btn-dark" href="/Contact.dc.html">Đặt lịch thủ thuật</a>
+<a class="btn btn-line" href="/Contact.dc.html">Tư vấn</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding-bottom:clamp(40px,6vw,80px)">
+<div class="wrap">
+<div class="facts"><div class="fact"><span>Thời gian</span><b>30 phút</b></div><div class="fact"><span>Chu kỳ</span><b>1 tháng</b></div><div class="fact"><span>Hồi phục</span><b>Trong ngày</b></div></div>
+</div>
+</section>
+
+<section style="padding:clamp(24px,4vw,48px) 0 clamp(56px,8vw,104px)">
+<div class="wrap">
+
+<div class="row">
+<h2 class="h2">Tóm tắt thủ thuật<br><span class="ko">시술요약</span></h2>
+<div><p style="margin:0 0 12px">Tiêm Water-glow là thủ thuật tiêm đều các chất hiệu quả cho độ đàn hồi, nếp nhăn, làm trắng... vào lớp bì ở độ sâu khoảng 1mm, giúp nâng cơ tự nhiên, không lộ rõ và duy trì làn da ẩm mượt. Bổ sung hyaluronic acid, chất quan trọng đối với làn da trẻ trung, giúp tăng độ đàn hồi, đồng thời tăng độ ẩm để da ẩm mượt, tươi tắn, bóng như thủy tinh (water-glow).</p></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Nguyên lý<br><span class="ko">시술원리</span></h2>
+<div><p style="margin:0 0 12px">Khi lão hóa, lượng hyaluronic acid (HA) trong da giảm khiến da khô, xỉn và kém đàn hồi. Hyaluronic acid là thành phần tồn tại nhiều trong da, thúc đẩy các phân tử nước kết tụ. Dùng thiết bị chuyên dụng để tiêm trực tiếp HA vào da, cấp nước cho da khô xỉn và tăng độ rạng rỡ của da.</p></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Đặc điểm<br><span class="ko">시술특징</span></h2>
+<div><ul class="list">
+<li>Tiêm đều và chính xác hoạt chất tới tận lớp bì của da.</li>
+<li>Hỗ trợ tái tạo tế bào để cải thiện cùng lúc các vấn đề da do lão hóa.</li>
+<li>Là thủ thuật dùng thành phần tự nhiên an toàn với cơ thể nên gần như không có nguy cơ tác dụng phụ.</li>
+<li>Tiêm hyaluronic acid giữ nước cao để cấp ẩm, đồng thời tạo collagen và elastin.</li>
+</ul></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Phù hợp với<br><span class="ko">추천대상</span></h2>
+<div><ul class="list">
+<li>Người muốn ngăn ngừa lão hóa da</li>
+<li>Người băn khoăn về mụn đầu trắng nhỏ</li>
+<li>Người da khô nên lớp trang điểm không bám</li>
+<li>Người da thô ráp, thiếu ẩm</li>
+<li>Người muốn cải thiện đơn giản nếp nhăn nhỏ và nếp nhăn sâu</li>
+<li>Người muốn lấy lại cân bằng dầu nước của da</li>
+<li>Người muốn làn da ẩm mượt, căng mọng, không căng khô bên trong</li>
+<li>Người băn khoăn về nếp nhăn và kém đàn hồi do khô da</li>
+</ul></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Quy trình<br><span class="ko">시술과정</span></h2>
+<div><div class="steps"><div class="step"><b>01</b><span>Tư vấn</span></div><div class="step"><b>02</b><span>Thoa kem tê</span></div><div class="step"><b>03</b><span>Thực hiện tiêm Water-glow</span></div><div class="step"><b>04</b><span>Hoàn tất</span></div></div></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Hiệu quả<br><span class="ko">시술효과</span></h2>
+<div><p style="margin:0 0 12px">Hyaluronic acid tiêm bằng Water-glow tác động trực tiếp tới lớp da sâu, tăng lượng nước trong da để giữ ẩm, giúp tăng độ đàn hồi và cải thiện nếp nhăn nhỏ. Ngoài ra thông qua hoạt hóa nguyên bào sợi trong lớp bì, thúc đẩy tạo collagen, elastin và chính hyaluronic acid để da ẩm mượt, tươi tắn như kính.</p></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Câu hỏi thường gặp<br><span class="ko">FAQ</span></h2>
+<div><div style="border-top:1px solid var(--line)">
+<sc-for list="{{ faqs }}" as="f" hint-placeholder-count="3">
+<div>
+<button class="faqbtn" type="button" aria-expanded="{{ f.isOpen }}" onClick="{{ f.toggle }}"><span>{{ f.q }}</span><i aria-hidden="true">{{ f.mark }}</i></button>
+<sc-if value="{{ f.isOpen }}" hint-placeholder-val="{{ false }}">
+<p style="padding:14px 0 20px;border-bottom:1px solid var(--line);white-space:pre-line">{{ f.a }}</p>
+</sc-if>
+</div>
+</sc-for>
+</div></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Lưu ý sau thủ thuật<br><span class="ko">주의사항</span></h2>
+<div><ul class="list">
+<li>Trong 3 – 7 ngày sau thủ thuật nên tránh tập luyện mạnh, rượu bia, xông hơi và phòng tắm hơi.</li>
+<li>Da có thể tạm thời nhức nhẹ, sưng nhẹ, bầm hoặc đỏ.</li>
+<li>Từ ngày thực hiện có thể rửa mặt, nhưng tránh dùng sản phẩm peel hoặc scrub.</li>
+<li>Dùng kem dưỡng ẩm và kem tái tạo thường xuyên, khi ra ngoài nhất định phải thoa kem chống nắng.</li>
+</ul></div>
+</div>
+
+</div>
+</section>
+
+<section class="sec dark" style="padding:clamp(56px,8vw,96px) 0">
+<div class="wrap" style="text-align:center">
+<h2 class="h2" style="color:#FAF7F2;max-width:20ch;margin:0 auto 28px;font-size:clamp(30px,4vw,46px)">Bạn muốn biết Tiêm Water-glow có phù hợp với làn da của mình không?</h2>
+<div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center">
+<a class="btn btn-light" href="/Contact.dc.html">Đặt lịch thủ thuật</a>
+<a class="btn btn-line" style="color:#FAF7F2;border-color:#FAF7F2" href="tel:010-6226-4998">Gọi 010-6226-4998</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<dc-import name="Footer" hint-size="100%,520px"></dc-import>
+
+<div class="stk">
+<div class="mbar" role="group" aria-label="Liên hệ nhanh"><a href="tel:010-6226-4998">Gọi</a><a href="https://open.kakao.com/o/speq0lZi" target="_blank" rel="noopener">KakaoTalk</a><a href="https://zaloapp.com/qr/p/18e7cqn6owoo4" target="_blank" rel="noopener">Zalo</a><a class="pri" href="/Contact.dc.html">Đặt lịch</a></div>
+<div class="fab"><a class="btn btn-dark" href="/Contact.dc.html">Đặt lịch khám</a></div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":3400}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { faq: -1 };
+  }
+  renderVals() {
+    const qa = [["Hi\u1ec7u qu\u1ea3 c\u1ee7a Water-glow k\u00e9o d\u00e0i bao l\u00e2u?", "T\u00f9y \u0111\u1eb7c \u0111i\u1ec3m t\u1eebng ng\u01b0\u1eddi v\u00e0 v\u00f9ng th\u1ef1c hi\u1ec7n, nh\u01b0ng th\u00f4ng th\u01b0\u1eddng c\u00f3 th\u1ec3 th\u1ea5y hi\u1ec7u qu\u1ea3 sau 2 \u2013 3 ng\u00e0y, v\u00e0 t\u00f9y lo\u1ea1i thu\u1ed1c d\u00f9ng, hi\u1ec7u qu\u1ea3 c\u00f3 th\u1ec3 k\u00e9o d\u00e0i t\u1eeb 3 \u2013 4 tu\u1ea7n \u0111\u1ebfn h\u01a1n 6 th\u00e1ng."], ["C\u00f3 c\u1ea7n th\u1ef1c hi\u1ec7n Water-glow li\u00ean t\u1ee5c kh\u00f4ng?", "Hyaluronic acid, th\u00e0nh ph\u1ea7n ch\u00ednh c\u1ee7a Water-glow, kh\u00f4ng t\u1ed3n t\u1ea1i v\u0129nh vi\u1ec5n n\u00ean n\u1ebfu th\u1ef1c hi\u1ec7n \u0111\u1ecbnh k\u1ef3, b\u1ea1n c\u00f3 th\u1ec3 duy tr\u00ec hi\u1ec7u qu\u1ea3 l\u00e2u d\u00e0i."], ["C\u00f3 l\u01b0u \u00fd g\u00ec kh\u00f4ng?", "Water-glow l\u00e0 th\u1ee7 thu\u1eadt ti\u00eam nh\u1eb9, nh\u01b0ng trong 3 \u2013 7 ng\u00e0y sau th\u1ee7 thu\u1eadt n\u00ean tr\u00e1nh c\u00e1c ho\u1ea1t \u0111\u1ed9ng sinh nhi\u1ec7t cho c\u01a1 th\u1ec3 nh\u01b0 t\u1eadp luy\u1ec7n qu\u00e1 s\u1ee9c hay x\u00f4ng h\u01a1i."]];
+    return {
+      faqs: qa.map((x, i) => {
+        const isOpen = this.state.faq === i;
+        return { q: x[0], a: x[1], isOpen: isOpen, mark: isOpen ? "\u2212" : "+", toggle: () => this.setState({ faq: isOpen ? -1 : i }) };
+      })
+    };
+  }
+}
+</script>
+</body>
+</html>

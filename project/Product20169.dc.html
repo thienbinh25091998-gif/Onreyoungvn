@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Shrink Universe - Onre Young Clinic Cheonan</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Cormorant+Garamond:wght@600&amp;family=Noto+Sans+KR:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B1A17;--ink2:#4A463F;--mute:#5E5A52;--ivory:#FAF7F2;--sand:#F1EBE1;--line:#E2D9CA;--gold:#7A5A30}
+body{margin:0;font-family:"Be Vietnam Pro","Noto Sans KR",system-ui,sans-serif;color:var(--ink);background:var(--ivory);font-size:16px;line-height:1.7}
+*{box-sizing:border-box}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.sec{padding:clamp(48px,7vw,96px) 0}
+.sand{background:var(--sand)}
+.split{display:flex;flex-wrap:wrap;gap:40px 72px;align-items:flex-start}
+.split>*{flex:1 1 380px;min-width:0}
+.eyebrow{margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.h1,.h2{margin:0;font-family:"Cormorant Garamond","Be Vietnam Pro",serif;font-weight:600;color:var(--ink)}
+.h1{font-size:clamp(44px,6.4vw,76px);line-height:1.02;letter-spacing:-.01em}
+.h2{font-size:clamp(26px,3vw,34px);line-height:1.15}
+.lead{margin:0;font-size:clamp(17px,1.7vw,20px);line-height:1.65;color:var(--ink2)}
+.ko{margin:0;font-family:"Noto Sans KR","Be Vietnam Pro",sans-serif;font-size:13px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 30px;border:1px solid var(--ink);border-radius:2px;font:500 15px/1.2 "Be Vietnam Pro",sans-serif;letter-spacing:.03em;text-decoration:none;cursor:pointer}
+.btn-dark{background:var(--ink);color:var(--ivory)}
+.btn-dark:hover{background:#3A352E}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--ivory)}
+.btn-light{background:var(--ivory);border-color:var(--ivory);color:var(--ink)}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;background:#EBE3D6;box-shadow:inset 0 0 0 1px #D8CDBB;color:var(--mute);font-size:13px;letter-spacing:.04em}
+.crumb{display:flex;flex-wrap:wrap;gap:6px 10px;margin:0 0 28px;font-size:14px;color:var(--mute)}
+.crumb a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.crumb a:hover{text-decoration:underline}
+.opt{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.opt:first-child{border-top:1px solid var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:12px 64px;padding:40px 0;border-top:1px solid var(--line)}
+.row>h2{flex:0 0 220px}
+.row>div{flex:1 1 420px;min-width:0}
+.row p{margin:0;color:var(--ink2)}
+.list{margin:0;padding:0;list-style:none}
+.list li{position:relative;padding:10px 0 10px 22px;border-bottom:1px solid var(--line);color:var(--ink2)}
+.list li:before{content:"";position:absolute;left:0;top:21px;width:8px;height:1px;background:var(--gold)}
+.steps{display:grid;gap:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));counter-reset:s}
+.step{padding:20px 20px 20px 0;border-top:1px solid var(--ink)}
+.step b{display:block;font-family:"Cormorant Garamond",serif;font-size:34px;font-weight:600;line-height:1;color:#B89B6A}
+.step span{display:block;margin-top:8px;font-weight:500}
+.facts{display:grid;gap:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr))}
+.fact{padding:18px 16px 18px 0;border-top:1px solid var(--ink)}
+.fact span{display:block;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.fact b{display:block;margin-top:4px;font-size:18px;font-weight:600}
+.faqbtn{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:16px 0;min-height:56px;font:500 17px/1.4 "Be Vietnam Pro",sans-serif;color:var(--ink);cursor:pointer}
+.faqbtn i{font-style:normal;font-size:24px;color:var(--gold)}
+.note{margin:0 0 4px;padding:14px 18px;background:var(--sand);border-left:2px solid var(--gold);font-size:15px;color:var(--ink2)}
+.dark{background:var(--ink);color:var(--ivory)}
+.stk{position:sticky;bottom:0;height:0;z-index:30}
+.mbar{position:absolute;left:0;right:0;bottom:0;display:flex;background:var(--ink)}
+.mbar a{flex:1 1 0;display:flex;align-items:center;justify-content:center;min-height:56px;color:var(--ivory);font-size:15px;font-weight:500;text-decoration:none;border-right:1px solid #3A352E}
+.mbar a.pri{flex:1.4 1 0;background:var(--gold);border-right:0}
+.fab{display:none;position:absolute;right:24px;bottom:24px}
+@media(min-width:760px){.mbar{display:none}.fab{display:block}}
+</style>
+</helmet>
+<div style="width:100%;background:#FAF7F2;color:#1B1A17">
+
+<dc-import name="Header" active="products" hint-size="100%,77px"></dc-import>
+
+<main>
+
+<section class="sec" style="padding-top:clamp(24px,4vw,48px)">
+<div class="wrap">
+<nav class="crumb" aria-label="Đường dẫn"><a href="/Products.dc.html">Thủ thuật</a><span aria-hidden="true">/</span><span>Shrink Universe</span></nav>
+<div class="split">
+<img src="/_blob/9d85dfb173ec7cfe6cea190fb87606ad" alt="Shrink Universe" width="1080" height="1080" style="display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#EBE3D6">
+<div>
+<p class="eyebrow">Nâng cơ</p>
+<h1 class="h1">Shrink Universe</h1>
+<p class="ko" style="margin:8px 0 20px">슈링크유니버스</p>
+<p style="margin:0 0 4px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#7A5A30">Giá</p>
+<p style="margin:0 0 20px;font-size:28px;font-weight:600">Từ 28,000 won <span style="font-size:14px;font-weight:400;color:#5E5A52">(chưa gồm VAT)</span></p>
+<div style="margin-bottom:32px">
+<div class="opt"><span>[Giá trải nghiệm] Shrink Universe 100 shot<br><small style="color:#5E5A52">Lần đầu đến khám, trải nghiệm 1 lần</small></span><b style="white-space:nowrap">28,000 won</b></div>
+<div class="opt"><span>[Giá trải nghiệm] Shrink Universe 300 shot<br><small style="color:#5E5A52">Lần đầu đến khám, trải nghiệm 1 lần</small></span><b style="white-space:nowrap">84,000 won</b></div>
+<div class="opt"><span>[Giá trải nghiệm] Shrink Universe 600 shot<br><small style="color:#5E5A52">Lần đầu đến khám, trải nghiệm 1 lần</small></span><b style="white-space:nowrap">168,000 won</b></div>
+<div class="opt"><span>[Giá thường] Shrink Universe 100 shot, 1 lần</span><b style="white-space:nowrap">70,000 won</b></div>
+<div class="opt"><span>[Giá thường] Shrink Universe 300 shot, 1 lần</span><b style="white-space:nowrap">120,000 won</b></div>
+<div class="opt"><span>[Giá thường] Shrink Universe 600 shot, 1 lần</span><b style="white-space:nowrap">220,000 won</b></div>
+<div class="opt"><span>Gói Shrink quanh mắt, 1 lần<br><small style="color:#5E5A52">Eye Shrink 100 shot + Eye Rejuran 1cc, 1 lần</small></span><b style="white-space:nowrap">179,000 won</b></div>
+<div class="opt"><span>Gói Shrink nếp nhăn cổ, 1 lần<br><small style="color:#5E5A52">Eye Shrink 200 shot + Eye Rejuran 1cc, 1 lần</small></span><b style="white-space:nowrap">358,000 won</b></div>
+<div class="opt"><span>Eye Shrink 100 shot, 1 lần</span><b style="white-space:nowrap">80,000 won</b></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a class="btn btn-dark" href="/Contact.dc.html">Đặt lịch thủ thuật</a>
+<a class="btn btn-line" href="/Contact.dc.html">Tư vấn</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding-bottom:clamp(40px,6vw,80px)">
+<div class="wrap">
+<div class="facts"><div class="fact"><span>Thời gian</span><b>15 – 20 phút</b></div><div class="fact"><span>Chu kỳ</span><b>4 – 6 tuần</b></div><div class="fact"><span>Hồi phục</span><b>Trong ngày</b></div></div>
+</div>
+</section>
+
+<section style="padding:clamp(24px,4vw,48px) 0 clamp(56px,8vw,104px)">
+<div class="wrap">
+
+<div class="row">
+<h2 class="h2">Tóm tắt thủ thuật<br><span class="ko">시술요약</span></h2>
+<div><p style="margin:0 0 12px">Shrink Universe truyền siêu âm hội tụ cường độ cao (HIFU) theo từng lớp da một cách tinh tế, đưa năng lượng vào sâu trong da để nâng cơ vùng da chảy xệ, cải thiện độ đàn hồi và nếp nhăn một cách hiệu quả.</p></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Nguyên lý<br><span class="ko">시술원리</span></h2>
+<div><p style="margin:0 0 12px">Shrink đưa năng lượng siêu âm hội tụ cường độ cao (HIFU) vào độ sâu 1,5mm đến 4,5mm trong da, nơi các loại laser thông thường không tới được, tạo các điểm đông tụ nhiệt liên tục rất nhỏ và hỗ trợ quản lý collagen nhằm cải thiện độ đàn hồi của da.</p></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Đặc điểm<br><span class="ko">시술특징</span></h2>
+<div><ul class="list">
+<li>Thiết bị được Bộ An toàn Thực phẩm và Dược phẩm Hàn Quốc cấp phép cải thiện độ đàn hồi, đã được chứng minh về độ an toàn.</li>
+<li>Có 7 loại cartridge khác nhau để nâng cơ phù hợp với tình trạng và vùng da của từng người.</li>
+<li>Dùng đầu tay cầm dạng bút Ultra Booster để nâng cơ chính xác ở các vùng cong, quanh mắt.</li>
+<li>Phát năng lượng hai chiều, giúp nâng cơ bằng siêu âm một cách chính xác và hiệu quả.</li>
+<li>Công nghệ MPT riêng của Shrink Universe kết hợp 2 chế độ, giúp nâng cơ mạnh và kỹ lưỡng, không bỏ sót.</li>
+</ul></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Phù hợp với<br><span class="ko">추천대상</span></h2>
+<div><ul class="list">
+<li>Người muốn cải thiện làn da kém đàn hồi</li>
+<li>Người muốn cải thiện đường nét khuôn mặt gồ ghề</li>
+<li>Người muốn toàn bộ khuôn mặt săn chắc</li>
+<li>Người muốn nâng cơ tỉ mỉ ở vùng hẹp như quanh mắt, quanh miệng</li>
+<li>Người muốn nâng cơ V-line đơn giản, không ảnh hưởng sinh hoạt</li>
+<li>Người muốn nâng cơ dày và mạnh hơn Shrink thông thường</li>
+</ul></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Quy trình<br><span class="ko">시술과정</span></h2>
+<div><div class="steps"><div class="step"><b>01</b><span>Tư vấn</span></div><div class="step"><b>02</b><span>Thực hiện Shrink Universe</span></div><div class="step"><b>03</b><span>Chăm sóc làm dịu để hoàn tất</span></div></div></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Hiệu quả<br><span class="ko">시술효과</span></h2>
+<div><p style="margin:0 0 12px">Hai chế độ siêu âm mạnh giúp truyền năng lượng tinh tế hơn, tốc độ phát nhanh gấp 2,5 lần giúp rút ngắn thời gian thực hiện, ít đau hơn, nâng cơ nhanh, an toàn và hiệu quả. Quá trình này thúc đẩy tái tạo collagen và tác động trực tiếp vào vùng gây lão hóa, giúp da khỏe và săn chắc hơn.</p></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Câu hỏi thường gặp<br><span class="ko">FAQ</span></h2>
+<div><div style="border-top:1px solid var(--line)">
+<sc-for list="{{ faqs }}" as="f" hint-placeholder-count="7">
+<div>
+<button class="faqbtn" type="button" aria-expanded="{{ f.isOpen }}" onClick="{{ f.toggle }}"><span>{{ f.q }}</span><i aria-hidden="true">{{ f.mark }}</i></button>
+<sc-if value="{{ f.isOpen }}" hint-placeholder-val="{{ false }}">
+<p style="padding:14px 0 20px;border-bottom:1px solid var(--line);white-space:pre-line">{{ f.a }}</p>
+</sc-if>
+</div>
+</sc-for>
+</div></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Lưu ý sau thủ thuật<br><span class="ko">주의사항</span></h2>
+<div><ul class="list">
+<li>Có thể rửa mặt và trang điểm ngay sau thủ thuật; nên dùng sữa rửa mặt dịu nhẹ.</li>
+<li>Một tuần sau thủ thuật nên tránh tập luyện mạnh, rượu bia, xông hơi và phòng tắm hơi.</li>
+<li>Tùy từng người, da có thể tạm thời nhức nhẹ, sưng nhẹ, bầm hoặc đỏ.</li>
+<li>Để nhiệt siêu âm trong da được duy trì hiệu quả, nên rửa mặt bằng nước ấm trong 3 ngày sau thủ thuật.</li>
+<li>Nên dùng kem chống nắng, kem dưỡng ẩm và bổ sung chất chống oxy hóa như vitamin C.</li>
+</ul></div>
+</div>
+
+</div>
+</section>
+
+<section class="sec dark" style="padding:clamp(56px,8vw,96px) 0">
+<div class="wrap" style="text-align:center">
+<h2 class="h2" style="color:#FAF7F2;max-width:20ch;margin:0 auto 28px;font-size:clamp(30px,4vw,46px)">Bạn muốn biết Shrink Universe có phù hợp với làn da của mình không?</h2>
+<div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center">
+<a class="btn btn-light" href="/Contact.dc.html">Đặt lịch thủ thuật</a>
+<a class="btn btn-line" style="color:#FAF7F2;border-color:#FAF7F2" href="tel:010-6226-4998">Gọi 010-6226-4998</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<dc-import name="Footer" hint-size="100%,520px"></dc-import>
+
+<div class="stk">
+<div class="mbar" role="group" aria-label="Liên hệ nhanh"><a href="tel:010-6226-4998">Gọi</a><a href="https://open.kakao.com/o/speq0lZi" target="_blank" rel="noopener">KakaoTalk</a><a href="https://zaloapp.com/qr/p/18e7cqn6owoo4" target="_blank" rel="noopener">Zalo</a><a class="pri" href="/Contact.dc.html">Đặt lịch</a></div>
+<div class="fab"><a class="btn btn-dark" href="/Contact.dc.html">Đặt lịch khám</a></div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":3400}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { faq: -1 };
+  }
+  renderVals() {
+    const qa = [["Shrink v\u00e0 Inmode kh\u00e1c nhau th\u1ebf n\u00e0o?", "C\u1ea3 hai \u0111\u1ec1u l\u00e0 laser n\u00e2ng c\u01a1 b\u1eb1ng c\u00e1ch t\u1ea1o k\u00edch th\u00edch nhi\u1ec7t \u1edf l\u1edbp s\u00e2u c\u1ee7a da, nh\u01b0ng t\u1ea7ng n\u0103ng l\u01b0\u1ee3ng nhi\u1ec7t t\u1edbi kh\u00e1c nhau.\n\nShrink d\u00f9ng nhi\u1ec7t si\u00eau \u00e2m \u0111\u01b0a n\u0103ng l\u01b0\u1ee3ng t\u1edbi l\u1edbp m\u1ea1c s\u00e2u h\u01a1n l\u1edbp b\u00ec, gi\u00fap da s\u0103n l\u1ea1i t\u1eeb b\u00ean trong. Inmode d\u00f9ng nhi\u1ec7t cao t\u1ea7n, nhi\u1ec7t d\u1eebng l\u1ea1i \u1edf l\u1edbp b\u00ec, hi\u1ec7u qu\u1ea3 v\u1edbi n\u1ebfp nh\u0103n nh\u1ecf v\u00e0 l\u00e0m s\u0103n da t\u1ed5ng th\u1ec3. K\u1ebft h\u1ee3p c\u1ea3 hai c\u00f3 th\u1ec3 \u0111\u1ea1t hi\u1ec7u qu\u1ea3 n\u00e2ng c\u01a1 t\u1ed1i \u0111a."], ["Shrink v\u00e0 Ulthera kh\u00e1c nhau th\u1ebf n\u00e0o?", "Shrink v\u00e0 Ulthera c\u00f3 c\u00f9ng nguy\u00ean l\u00fd.\nUlthera l\u00e0 thi\u1ebft b\u1ecb \u0111\u01b0\u1ee3c FDA Hoa K\u1ef3 ch\u1ea5p thu\u1eadn, cho ph\u00e9p v\u1eeba nh\u00ecn l\u1edbp da tr\u00ean m\u00e0n h\u00ecnh v\u1eeba th\u1ef1c hi\u1ec7n n\u00ean ch\u00ednh x\u00e1c, tinh t\u1ebf v\u00e0 duy tr\u00ec l\u00e2u h\u01a1n Shrink. Shrink l\u00e0 thi\u1ebft b\u1ecb trong n\u01b0\u1edbc m\u00f4 ph\u1ecfng Ulthera, duy tr\u00ec ng\u1eafn h\u01a1n nh\u01b0ng \u00edt \u0111au h\u01a1n nhi\u1ec1u.\nN\u1ebfu b\u1ea1n kh\u00f3 \u0111\u1ebfn th\u01b0\u1eddng xuy\u00ean v\u00e0 mu\u1ed1n hi\u1ec7u qu\u1ea3 k\u00e9o d\u00e0i, n\u00ean ch\u1ecdn Ulthera; n\u1ebfu mu\u1ed1n n\u00e2ng c\u01a1 v\u1edbi chi ph\u00ed h\u1ee3p l\u00fd, n\u00ean ch\u1ecdn Shrink."], ["Shrink v\u00e0 Shrink Universe kh\u00e1c nhau th\u1ebf n\u00e0o?", "C\u1ea3 hai \u0111\u1ec1u l\u00e0 thi\u1ebft b\u1ecb HIFU c\u00f9ng nguy\u00ean l\u00fd. Tuy nhi\u00ean Shrink ch\u1ec9 th\u1ef1c hi\u1ec7n \u0111\u01b0\u1ee3c \u1edf ch\u1ebf \u0111\u1ed9 Normal, c\u00f2n Shrink Universe c\u00f3 th\u00eam ch\u1ebf \u0111\u1ed9 MP v\u00e0 \u0111\u1ea7u tay c\u1ea7m Ultra Booster n\u00ean n\u00e2ng c\u01a1 tinh t\u1ebf h\u01a1n."], ["\u0110\u1ea7u tay c\u1ea7m Ultra F v\u00e0 Ultra Booster l\u00e0 g\u00ec?", "Hai lo\u1ea1i kh\u00e1c nhau \u1edf c\u00e1ch ph\u00e1t n\u0103ng l\u01b0\u1ee3ng. Ultra F l\u00e0 cartridge d\u1ea1ng s\u00fang gi\u1ed1ng Shrink th\u00f4ng th\u01b0\u1eddng, n\u0103ng l\u01b0\u1ee3ng t\u1ea1o theo \u0111\u01b0\u1eddng th\u1eb3ng n\u00ean ti\u1ec7n cho v\u00f9ng r\u1ed9ng. \u0110\u1ea7u Booster ph\u00e1t n\u0103ng l\u01b0\u1ee3ng theo h\u00ecnh tr\u00f2n (O), gi\u00fap th\u1ef1c hi\u1ec7n k\u1ef9 h\u01a1n \u1edf v\u00f9ng cong, v\u00f9ng khu\u1ea5t c\u1ee7a khu\u00f4n m\u1eb7t."], ["Ch\u1ebf \u0111\u1ed9 MP c\u1ee7a Shrink Universe l\u00e0 g\u00ec?", "Ch\u1ebf \u0111\u1ed9 MP n\u00f3i \u0111\u1ebfn \u0111i\u1ec3m \u0111\u00f4ng t\u1ee5 nhi\u1ec7t (TCP). Shrink th\u00f4ng th\u01b0\u1eddng ch\u1ec9 t\u1ea1o \u0111i\u1ec3m \u0111\u00f4ng t\u1ee5 d\u1ea1ng ch\u1ea5m (DOT), c\u00f2n ch\u1ebf \u0111\u1ed9 MP c\u1ee7a Shrink Universe t\u1ea1o \u0111i\u1ec3m \u0111\u00f4ng t\u1ee5 d\u1ea1ng \u0111\u01b0\u1eddng (LINE). D\u00f9ng ch\u1ebf \u0111\u1ed9 MP gi\u00fap t\u1ed1c \u0111\u1ed9 th\u1ef1c hi\u1ec7n nhanh h\u01a1n v\u00e0 hi\u1ec7u qu\u1ea3 h\u01a1n trong t\u1ea1o \u0111\u01b0\u1eddng n\u00e9t (contouring), gi\u1ea3m m\u1ee1 v\u00e0 l\u00e0m s\u0103n da."], ["Eye Shrink l\u00e0 g\u00ec?", "D\u00f9ng \u0111\u1ea7u tip chuy\u00ean cho v\u00f9ng m\u1eaft 2,0mm, c\u00f3 th\u1ec3 th\u1ef1c hi\u1ec7n t\u1ec9 m\u1ec9 c\u1ea3 \u1edf v\u00f9ng da m\u1ecfng, quanh mi\u1ec7ng v\u00e0 quanh m\u1eaft, hi\u1ec7u qu\u1ea3 c\u1ea3i thi\u1ec7n v\u00f9ng m\u1eaft ch\u1ea3y x\u1ec7, k\u00e9m \u0111\u00e0n h\u1ed3i."], ["C\u1ea7n bao nhi\u00eau shot th\u00ec m\u1edbi c\u00f3 hi\u1ec7u qu\u1ea3?", "S\u1ed1 shot kh\u00e1c nhau t\u00f9y t\u00ecnh tr\u1ea1ng da v\u00e0 v\u00f9ng th\u1ef1c hi\u1ec7n c\u1ee7a t\u1eebng ng\u01b0\u1eddi n\u00ean c\u1ea7n \u0111\u01b0\u1ee3c t\u01b0 v\u1ea5n ch\u00ednh x\u00e1c. Th\u00f4ng th\u01b0\u1eddng ch\u00fang t\u00f4i khuy\u1ebfn ngh\u1ecb t\u1eeb 300 shot tr\u1edf l\u00ean cho m\u1ed7i l\u1ea7n."]];
+    return {
+      faqs: qa.map((x, i) => {
+        const isOpen = this.state.faq === i;
+        return { q: x[0], a: x[1], isOpen: isOpen, mark: isOpen ? "\u2212" : "+", toggle: () => this.setState({ faq: isOpen ? -1 : i }) };
+      })
+    };
+  }
+}
+</script>
+</body>
+</html>

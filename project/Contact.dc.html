@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Chăm sóc khách hàng - Onre Young Clinic Cheonan</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Cormorant+Garamond:wght@600&amp;family=Noto+Sans+KR:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B1A17;--ink2:#4A463F;--mute:#5E5A52;--ivory:#FAF7F2;--sand:#F1EBE1;--line:#E2D9CA;--gold:#7A5A30}
+body{margin:0;font-family:"Be Vietnam Pro","Noto Sans KR",system-ui,sans-serif;color:var(--ink);background:var(--ivory);font-size:16px;line-height:1.7}
+*{box-sizing:border-box}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.sec{padding:clamp(56px,8vw,104px) 0}
+.eyebrow{margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.h1,.h2{margin:0;font-family:"Cormorant Garamond","Be Vietnam Pro",serif;font-weight:600;color:var(--ink)}
+.h1{font-size:clamp(40px,6.4vw,76px);line-height:1.04;letter-spacing:-.01em}
+.h2{font-size:clamp(28px,3.4vw,38px);line-height:1.1}
+.ko{margin:0;font-family:"Noto Sans KR","Be Vietnam Pro",sans-serif;font-size:13px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 30px;border:1px solid var(--ink);border-radius:2px;font:500 15px/1.2 "Be Vietnam Pro",sans-serif;letter-spacing:.03em;text-decoration:none;cursor:pointer}
+.btn-sm{min-height:44px;padding:8px 18px;font-size:14px}
+.btn-dark{background:var(--ink);color:var(--ivory)}
+.btn-dark:hover{background:#3A352E}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--ivory)}
+.grid3{display:grid;gap:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));border-top:1px solid var(--ink)}
+.ch{padding:40px 32px 40px 0;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.ch p{margin:0;color:var(--ink2)}
+.tel{display:inline-flex;align-items:center;min-height:44px;font-family:"Cormorant Garamond",serif;font-size:40px;font-weight:600;line-height:1;color:var(--ink);text-decoration:none}
+.fld{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:500}
+.fld input,.fld select,.fld textarea{min-height:48px;padding:10px 14px;border:1px solid var(--line);border-radius:2px;background:#fff;color:var(--ink);font:400 16px/1.4 "Be Vietnam Pro",sans-serif}
+.fld input:focus,.fld select:focus,.fld textarea:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold)}
+.fgrid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.stk{position:sticky;bottom:0;height:0;z-index:30}
+.mbar{position:absolute;left:0;right:0;bottom:0;display:flex;background:var(--ink)}
+.mbar a{flex:1 1 0;display:flex;align-items:center;justify-content:center;min-height:56px;color:var(--ivory);font-size:15px;font-weight:500;text-decoration:none;border-right:1px solid #3A352E}
+.mbar a.pri{flex:1.4 1 0;background:var(--gold);border-right:0}
+.fab{display:none;position:absolute;right:24px;bottom:24px}
+@media(min-width:760px){.mbar{display:none}.fab{display:block}.ch{padding-right:40px}.ch+.ch{padding-left:40px;border-left:1px solid var(--line)}}
+</style>
+</helmet>
+<div style="width:100%;background:#FAF7F2;color:#1B1A17">
+
+<dc-import name="Header" active="contact" hint-size="100%,77px"></dc-import>
+
+<main>
+
+<section class="sec" style="padding-bottom:clamp(32px,5vw,56px)">
+<div class="wrap">
+<p class="eyebrow">Chăm sóc khách hàng</p>
+<h1 class="h1" style="max-width:14ch">Chúng tôi luôn sẵn sàng hỗ trợ bạn</h1>
+</div>
+</section>
+
+<section style="padding-bottom:clamp(48px,7vw,88px)">
+<div class="wrap">
+<div style="max-width:820px;border-top:1px solid var(--ink);padding-top:32px">
+<h2 class="h2" style="margin-bottom:8px">Đặt lịch nhanh</h2>
+<p style="margin:0 0 28px;color:#4A463F">Điền thông tin, chúng tôi soạn sẵn tin nhắn để bạn gửi qua KakaoTalk, Zalo hoặc sao chép. Phòng khám sẽ xác nhận lịch với bạn qua điện thoại hoặc tin nhắn.</p>
+<div class="fgrid">
+<label class="fld">Họ và tên (viết bằng tiếng Hàn)<input type="text" autocomplete="name" onInput="{{ setName }}"></label>
+<label class="fld">Số điện thoại<input type="tel" autocomplete="tel" inputmode="tel" onInput="{{ setPhone }}"></label>
+<label class="fld">Thủ thuật quan tâm<select onChange="{{ setSvc }}"><option>Chưa biết, cần tư vấn</option><option>Nâng cơ (Ulthera, Shrink, Onda...)</option><option>Skin booster (Re2O, Juvelook...)</option><option>Filler / Botox</option><option>Điều trị nám, sẹo rỗ, lỗ chân lông</option><option>Triệt lông</option><option>Truyền vitamin</option><option>Quản lý da</option></select></label>
+<label class="fld">Ngày mong muốn<input type="date" onChange="{{ setDate }}"></label>
+<label class="fld">Khung giờ<select onChange="{{ setTime }}"><option>Sáng (10:00 - 12:00)</option><option>Chiều (12:00 - 16:00)</option><option>Tối (16:00 - 20:00, ngày thường)</option></select></label>
+<label class="fld">Ghi chú (không bắt buộc)<input type="text" onInput="{{ setNote }}"></label>
+</div>
+<label class="fld" style="margin-top:20px">Tin nhắn đặt lịch<textarea id="msg" rows="6" readonly style="resize:vertical">{{ message }}</textarea></label>
+<div style="margin-top:20px;display:flex;flex-wrap:wrap;gap:12px">
+<button class="btn btn-dark" type="button" onClick="{{ copy }}">{{ copyLabel }}</button>
+<a class="btn btn-line" href="https://open.kakao.com/o/speq0lZi" target="_blank" rel="noopener" style="gap:10px"><img src="/_blob/a11a2915d2e6841f5f9ab77c30f3f535" alt="" width="26" height="26" style="width:26px;height:26px;object-fit:cover;border-radius:6px;flex:none">Mở KakaoTalk để gửi</a>
+<a class="btn btn-line" href="https://zaloapp.com/qr/p/18e7cqn6owoo4" target="_blank" rel="noopener" style="gap:10px"><img src="/_blob/a5f0425b79bdbfa07101b97183799414" alt="" width="26" height="26" style="width:26px;height:26px;object-fit:cover;border-radius:6px;flex:none">Mở Zalo để gửi</a>
+<a class="btn btn-line" href="tel:010-6226-4998">Hoặc gọi 010-6226-4998</a>
+</div>
+<p style="margin:16px 0 0;font-size:14px;color:#5E5A52">Lưu ý: biểu mẫu này không tự gửi đi. Bạn cần gửi tin nhắn qua KakaoTalk, Zalo hoặc gọi điện để hoàn tất đặt lịch.</p>
+</div>
+</div>
+</section>
+
+<section style="padding-bottom:clamp(64px,9vw,120px)">
+<div class="wrap">
+<div class="grid3">
+<div class="ch">
+<h2 class="h2">Tư vấn qua điện thoại</h2>
+<p class="ko">전화상담</p>
+<a class="tel" href="tel:010-6226-4998">010-6226-4998</a>
+<p>Ngày thường 10:00 – 20:00 · Thứ Bảy, Chủ nhật 10:00 – 16:00</p>
+</div>
+<div class="ch">
+<h2 class="h2">Đặt lịch tư vấn trực tiếp</h2>
+<p class="ko">방문 상담예약</p>
+<p>Chọn thời gian phù hợp và đến phòng khám để được tư vấn trực tiếp.</p>
+<div style="margin-top:auto;padding-top:8px"><a class="btn btn-dark" href="tel:010-6226-4998">Gọi đặt lịch ngay</a></div>
+</div>
+<div class="ch">
+<h2 class="h2">Chat KakaoTalk, Zalo, Facebook</h2>
+<p class="ko">카카오톡 오픈채팅 · Zalo · Facebook</p>
+<p>Nhắn KakaoTalk hoặc Zalo để được tư vấn, theo dõi Facebook để nhận tin tức sự kiện.</p>
+<div style="margin-top:auto;padding-top:8px;display:flex;flex-wrap:wrap;gap:10px"><a class="btn btn-line" href="https://open.kakao.com/o/speq0lZi" target="_blank" rel="noopener" style="gap:10px"><img src="/_blob/a11a2915d2e6841f5f9ab77c30f3f535" alt="" width="26" height="26" style="width:26px;height:26px;object-fit:cover;border-radius:6px;flex:none">Chat KakaoTalk</a> <a class="btn btn-line" href="https://www.facebook.com/OnReYoungClinic" target="_blank" rel="noopener" style="gap:10px"><img src="/_blob/e7fd57e4dbb6f6503a98b6b874efca9a" alt="" width="26" height="26" style="width:26px;height:26px;object-fit:cover;border-radius:6px;flex:none">Facebook</a> <a class="btn btn-line" href="https://zaloapp.com/qr/p/18e7cqn6owoo4" target="_blank" rel="noopener" style="gap:10px"><img src="/_blob/a5f0425b79bdbfa07101b97183799414" alt="" width="26" height="26" style="width:26px;height:26px;object-fit:cover;border-radius:6px;flex:none">Zalo</a></div>
+</div>
+</div>
+<div style="margin-top:48px;display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px">
+<span style="font-weight:500">Cần xem thông tin khác?</span>
+<a class="btn btn-line btn-sm" href="/Notice.dc.html">Thông báo</a>
+<a class="btn btn-line btn-sm" href="/Schedule.dc.html">Giờ khám và đường đi</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<dc-import name="Footer" hint-size="100%,520px"></dc-import>
+
+<div class="stk">
+<div class="mbar" role="group" aria-label="Liên hệ nhanh"><a href="tel:010-6226-4998">Gọi</a><a href="https://open.kakao.com/o/speq0lZi" target="_blank" rel="noopener">KakaoTalk</a><a href="https://zaloapp.com/qr/p/18e7cqn6owoo4" target="_blank" rel="noopener">Zalo</a><a class="pri" href="/Contact.dc.html">Đặt lịch</a></div>
+<div class="fab"><a class="btn btn-dark" href="/Contact.dc.html">Đặt lịch khám</a></div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2200}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { name: "", phone: "", svc: "Chưa biết, cần tư vấn", date: "", time: "Sáng (10:00 - 12:00)", note: "", copied: false };
+  }
+  renderVals() {
+    const s = this.state;
+    const ev = (e) => (e && e.target ? e.target.value : "");
+    const msg = "Xin chào Onre Young Clinic Cheonan, tôi muốn đặt lịch.\n" +
+      "Họ tên: " + (s.name || "...") + "\n" +
+      "Số điện thoại: " + (s.phone || "...") + "\n" +
+      "Thủ thuật: " + s.svc + "\n" +
+      "Ngày mong muốn: " + (s.date || "...") + "\n" +
+      "Khung giờ: " + s.time + (s.note ? "\nGhi chú: " + s.note : "");
+    return {
+      message: msg,
+      copyLabel: s.copied ? "Đã sao chép" : "Sao chép tin nhắn",
+      setName: (e) => this.setState({ name: ev(e) }),
+      setPhone: (e) => this.setState({ phone: ev(e) }),
+      setSvc: (e) => this.setState({ svc: ev(e) }),
+      setDate: (e) => this.setState({ date: ev(e) }),
+      setTime: (e) => this.setState({ time: ev(e) }),
+      setNote: (e) => this.setState({ note: ev(e) }),
+      copy: () => {
+        try { navigator.clipboard.writeText(msg); } catch (x) {
+          try { const t = document.getElementById("msg"); t.select(); document.execCommand("copy"); } catch (y) {}
+        }
+        this.setState({ copied: true });
+      }
+    };
+  }
+}
+</script>
+</body>
+</html>

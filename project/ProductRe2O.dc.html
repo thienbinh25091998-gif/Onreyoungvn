@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Elravie Re2O - Onre Young Clinic Cheonan</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Cormorant+Garamond:wght@600&amp;family=Noto+Sans+KR:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B1A17;--ink2:#4A463F;--mute:#5E5A52;--ivory:#FAF7F2;--sand:#F1EBE1;--line:#E2D9CA;--gold:#7A5A30}
+body{margin:0;font-family:"Be Vietnam Pro","Noto Sans KR",system-ui,sans-serif;color:var(--ink);background:var(--ivory);font-size:16px;line-height:1.7}
+*{box-sizing:border-box}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.sec{padding:clamp(48px,7vw,96px) 0}
+.sand{background:var(--sand)}
+.split{display:flex;flex-wrap:wrap;gap:40px 72px;align-items:flex-start}
+.split>*{flex:1 1 380px;min-width:0}
+.eyebrow{margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.h1,.h2{margin:0;font-family:"Cormorant Garamond","Be Vietnam Pro",serif;font-weight:600;color:var(--ink)}
+.h1{font-size:clamp(44px,6.4vw,76px);line-height:1.02;letter-spacing:-.01em}
+.h2{font-size:clamp(26px,3vw,34px);line-height:1.15}
+.lead{margin:0;font-size:clamp(17px,1.7vw,20px);line-height:1.65;color:var(--ink2)}
+.ko{margin:0;font-family:"Noto Sans KR","Be Vietnam Pro",sans-serif;font-size:13px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 30px;border:1px solid var(--ink);border-radius:2px;font:500 15px/1.2 "Be Vietnam Pro",sans-serif;letter-spacing:.03em;text-decoration:none;cursor:pointer}
+.btn-dark{background:var(--ink);color:var(--ivory)}
+.btn-dark:hover{background:#3A352E}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--ivory)}
+.btn-light{background:var(--ivory);border-color:var(--ivory);color:var(--ink)}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;background:#EBE3D6;box-shadow:inset 0 0 0 1px #D8CDBB;color:var(--mute);font-size:13px;letter-spacing:.04em}
+.crumb{display:flex;flex-wrap:wrap;gap:6px 10px;margin:0 0 28px;font-size:14px;color:var(--mute)}
+.crumb a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.crumb a:hover{text-decoration:underline}
+.opt{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.opt:first-child{border-top:1px solid var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:12px 64px;padding:40px 0;border-top:1px solid var(--line)}
+.row>h2{flex:0 0 220px}
+.row>div{flex:1 1 420px;min-width:0}
+.row p{margin:0;color:var(--ink2)}
+.list{margin:0;padding:0;list-style:none}
+.list li{position:relative;padding:10px 0 10px 22px;border-bottom:1px solid var(--line);color:var(--ink2)}
+.list li:before{content:"";position:absolute;left:0;top:21px;width:8px;height:1px;background:var(--gold)}
+.steps{display:grid;gap:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));counter-reset:s}
+.step{padding:20px 20px 20px 0;border-top:1px solid var(--ink)}
+.step b{display:block;font-family:"Cormorant Garamond",serif;font-size:34px;font-weight:600;line-height:1;color:#B89B6A}
+.step span{display:block;margin-top:8px;font-weight:500}
+.facts{display:grid;gap:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr))}
+.fact{padding:18px 16px 18px 0;border-top:1px solid var(--ink)}
+.fact span{display:block;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.fact b{display:block;margin-top:4px;font-size:18px;font-weight:600}
+.faqbtn{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:16px 0;min-height:56px;font:500 17px/1.4 "Be Vietnam Pro",sans-serif;color:var(--ink);cursor:pointer}
+.faqbtn i{font-style:normal;font-size:24px;color:var(--gold)}
+.note{margin:0 0 4px;padding:14px 18px;background:var(--sand);border-left:2px solid var(--gold);font-size:15px;color:var(--ink2)}
+.dark{background:var(--ink);color:var(--ivory)}
+.stk{position:sticky;bottom:0;height:0;z-index:30}
+.mbar{position:absolute;left:0;right:0;bottom:0;display:flex;background:var(--ink)}
+.mbar a{flex:1 1 0;display:flex;align-items:center;justify-content:center;min-height:56px;color:var(--ivory);font-size:15px;font-weight:500;text-decoration:none;border-right:1px solid #3A352E}
+.mbar a.pri{flex:1.4 1 0;background:var(--gold);border-right:0}
+.fab{display:none;position:absolute;right:24px;bottom:24px}
+@media(min-width:760px){.mbar{display:none}.fab{display:block}}
+</style>
+</helmet>
+<div style="width:100%;background:#FAF7F2;color:#1B1A17">
+
+<dc-import name="Header" active="products" hint-size="100%,77px"></dc-import>
+
+<main>
+
+<section class="sec" style="padding-top:clamp(24px,4vw,48px)">
+<div class="wrap">
+<nav class="crumb" aria-label="Đường dẫn"><a href="/Products.dc.html">Thủ thuật</a><span aria-hidden="true">/</span><span>Elravie Re2O</span></nav>
+<div class="split">
+<img src="/_blob/d3b60859d4fd831f76170cce330aa273" alt="Elravie Re2O" width="768" height="768" style="display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#EBE3D6">
+<div>
+<p class="eyebrow">Skin booster</p>
+<h1 class="h1">Elravie Re2O</h1>
+<p class="ko" style="margin:8px 0 20px">엘라비에 리투오</p>
+<p class="lead" style="margin-bottom:28px">Skin booster thế hệ 5 chứa 89% collagen</p>
+<p style="margin:0 0 4px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#7A5A30">Giá</p>
+<p style="margin:0 0 20px;font-size:28px;font-weight:600">Từ 550,000 won <span style="font-size:14px;font-weight:400;color:#5E5A52">(chưa gồm VAT)</span></p>
+<div style="margin-bottom:32px">
+<div class="opt"><span>1 lần</span><b>550,000 won</b></div>
+<div class="opt"><span>3 lần</span><b>1,450,000 won</b></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a class="btn btn-dark" href="/Contact.dc.html">Đặt lịch thủ thuật</a>
+<a class="btn btn-line" href="/Contact.dc.html">Tư vấn</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding-bottom:clamp(48px,7vw,96px)">
+<div class="wrap">
+<div class="facts">
+<div class="fact"><span>Thời gian</span><b>Khoảng 30 phút</b></div>
+<div class="fact"><span>Chu kỳ</span><b>3 – 4 tuần / lần</b></div>
+<div class="fact"><span>Hồi phục</span><b>1 – 2 ngày</b></div>
+</div>
+</div>
+</section>
+
+<section style="padding:clamp(24px,4vw,48px) 0 clamp(56px,8vw,104px)">
+<div class="wrap">
+
+<div class="row">
+<h2 class="h2">Tóm tắt thủ thuật<br><span class="ko">시술요약</span></h2>
+<div><p>Skin booster tái tạo da sử dụng chất nền da người không tế bào (hADM) để bổ sung chất nền ngoại bào (ECM), giúp da đàn hồi và dày chắc hơn.</p></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Nguyên lý<br><span class="ko">시술원리</span></h2>
+<div><p>Đưa hADM vào các lớp da sâu hơn nhằm kích thích sản sinh collagen mới và tái cấu trúc da. Có thể áp dụng cả với những vùng da mỏng manh như quanh mắt và đường hàm.</p></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Đặc điểm<br><span class="ko">시술특징</span></h2>
+<div>
+<ul class="list">
+<li>Cải thiện nếp nhăn, kích thước lỗ chân lông và bề mặt da</li>
+<li>Không xâm lấn</li>
+<li>Bổ sung ECM mà không tạo thể tích nhân tạo</li>
+<li>Da được tái tạo dần theo thời gian</li>
+</ul>
+</div>
+</div>
+
+<div class="row">
+<h2 class="h2">Phù hợp với<br><span class="ko">추천대상</span></h2>
+<div>
+<ul class="list">
+<li>Người muốn cải thiện lỗ chân lông và bề mặt da</li>
+<li>Người da kém đàn hồi hoặc có nếp nhăn nhỏ</li>
+<li>Người muốn thời gian hồi phục ngắn</li>
+<li>Người da xỉn màu</li>
+<li>Người muốn tái tạo da lâu dài</li>
+<li>Người muốn nâng cơ tự nhiên mà không cần phẫu thuật</li>
+</ul>
+</div>
+</div>
+
+<div class="row">
+<h2 class="h2">Thời gian, chu kỳ, hồi phục<br><span class="ko">시술시간/주기/회복</span></h2>
+<div>
+<ul class="list">
+<li>Thời gian thực hiện: khoảng 30 phút</li>
+<li>Chu kỳ: 3 – 4 tuần một lần</li>
+<li>Hồi phục: 1 – 2 ngày</li>
+</ul>
+</div>
+</div>
+
+<div class="row">
+<h2 class="h2">Quy trình<br><span class="ko">시술과정</span></h2>
+<div>
+<div class="steps">
+<div class="step"><b>01</b><span>Tư vấn</span></div>
+<div class="step"><b>02</b><span>Gây tê</span></div>
+<div class="step"><b>03</b><span>Thực hiện</span></div>
+<div class="step"><b>04</b><span>Hoàn tất</span></div>
+</div>
+</div>
+</div>
+
+<div class="row">
+<h2 class="h2">Hiệu quả<br><span class="ko">시술효과</span></h2>
+<div>
+<ul class="list">
+<li>Tăng độ đàn hồi cho da</li>
+<li>Giảm nếp nhăn</li>
+<li>Cải thiện bề mặt da</li>
+<li>Thu nhỏ lỗ chân lông</li>
+<li>Làm dịu sắc tố và vết thâm</li>
+</ul>
+</div>
+</div>
+
+<div class="row">
+<h2 class="h2">Câu hỏi thường gặp<br><span class="ko">FAQ</span></h2>
+<div><div style="border-top:1px solid var(--line)">
+<sc-for list="{{ faqs }}" as="f" hint-placeholder-count="4">
+<div>
+<button class="faqbtn" type="button" aria-expanded="{{ f.isOpen }}" onClick="{{ f.toggle }}"><span>{{ f.q }}</span><i aria-hidden="true">{{ f.mark }}</i></button>
+<sc-if value="{{ f.isOpen }}" hint-placeholder-val="{{ false }}">
+<p style="padding:14px 0 20px;border-bottom:1px solid var(--line);white-space:pre-line">{{ f.a }}</p>
+</sc-if>
+</div>
+</sc-for>
+</div></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Lưu ý sau thủ thuật<br><span class="ko">주의사항</span></h2>
+<div>
+<ul class="list">
+<li>Tránh chà xát hoặc tác động trực tiếp lên vùng vừa thực hiện.</li>
+<li>Thường xuyên dùng kem tái tạo hoặc kem dưỡng ẩm, và dùng kem chống nắng khi ra ngoài.</li>
+<li>Trong một tuần, tránh rượu bia, thuốc lá, xông hơi, tắm nước nóng và tập luyện cường độ cao.</li>
+<li>Nếu bạn đang bị nhiễm trùng da, đang mang thai hoặc cho con bú, hãy tham khảo ý kiến bác sĩ chuyên khoa trước.</li>
+<li>Có thể xuất hiện các nốt nổi, bầm tím, sưng, đau nhẹ và đỏ da, thường tự hết sau vài ngày.</li>
+<li>Từ ngày hôm sau có thể rửa mặt nhẹ nhàng và trang điểm, nhưng tránh tẩy tế bào chết và lột da.</li>
+</ul>
+</div>
+</div>
+
+</div>
+</section>
+
+<section class="sec dark" style="padding:clamp(56px,8vw,96px) 0">
+<div class="wrap" style="text-align:center">
+<h2 class="h2" style="color:#FAF7F2;max-width:20ch;margin:0 auto 28px;font-size:clamp(30px,4vw,46px)">Bạn muốn biết Re2O có phù hợp với làn da của mình không?</h2>
+<div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center">
+<a class="btn btn-light" href="/Contact.dc.html">Đặt lịch thủ thuật</a>
+<a class="btn btn-line" style="color:#FAF7F2;border-color:#FAF7F2" href="tel:010-6226-4998">Gọi 010-6226-4998</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<dc-import name="Footer" hint-size="100%,520px"></dc-import>
+
+<div class="stk">
+<div class="mbar" role="group" aria-label="Liên hệ nhanh"><a href="tel:010-6226-4998">Gọi</a><a href="https://open.kakao.com/o/speq0lZi" target="_blank" rel="noopener">KakaoTalk</a><a href="https://zaloapp.com/qr/p/18e7cqn6owoo4" target="_blank" rel="noopener">Zalo</a><a class="pri" href="/Contact.dc.html">Đặt lịch</a></div>
+<div class="fab"><a class="btn btn-dark" href="/Contact.dc.html">Đặt lịch khám</a></div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":3000}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { faq: -1 };
+  }
+  renderVals() {
+    const qa = [["Th\u1ee7 thu\u1eadt Re2O c\u00f3 \u0111au kh\u00f4ng?", "Tr\u01b0\u1edbc th\u1ee7 thu\u1eadt c\u00f3 thoa kem t\u00ea n\u00ean b\u1ea1n c\u00f3 th\u1ec3 th\u1ef1c hi\u1ec7n tho\u1ea3i m\u00e1i, ch\u1ec9 c\u00f3 c\u1ea3m gi\u00e1c ch\u00e2m ch\u00edch nh\u1eb9, kh\u00f4ng qu\u00e1 kh\u00f3 ch\u1ecbu."], ["C\u1ea7n th\u1ef1c hi\u1ec7n Re2O bao nhi\u00eau l\u1ea7n m\u1edbi hi\u1ec7u qu\u1ea3?", "T\u00f9y t\u00ecnh tr\u1ea1ng da t\u1eebng ng\u01b0\u1eddi, nh\u01b0ng khuy\u1ebfn ngh\u1ecb th\u1ef1c hi\u1ec7n t\u1eeb 3 l\u1ea7n tr\u1edf l\u00ean, m\u1ed7i l\u1ea7n c\u00e1ch 3 \u2013 4 tu\u1ea7n. Nh\u1edd th\u1ef1c hi\u1ec7n \u0111\u1ec1u \u0111\u1eb7n, b\u1ea1n c\u00f3 th\u1ec3 duy tr\u00ec l\u00e0n da kh\u1ecfe v\u00e0 s\u0103n ch\u1eafc h\u01a1n."], ["Re2O ph\u00f9 h\u1ee3p v\u1edbi lo\u1ea1i da n\u00e0o?", "Re2O \u0111\u01b0\u1ee3c khuy\u1ebfn ngh\u1ecb cho da kh\u00f4 v\u00e0 k\u00e9m \u0111\u00e0n h\u1ed3i, da c\u1ea7n c\u1ea3i thi\u1ec7n n\u1ebfp nh\u0103n, da c\u00f3 b\u0103n kho\u0103n v\u1ec1 l\u1ed7 ch\u00e2n l\u00f4ng v\u00e0 k\u1ebft c\u1ea5u da. N\u1ebfu b\u1ea1n mu\u1ed1n c\u1ea3i thi\u1ec7n \u0111\u1ed9 \u0111\u00e0n h\u1ed3i t\u1eeb b\u00ean trong da, \u0111\u00e2y c\u00f3 th\u1ec3 l\u00e0 l\u1ef1a ch\u1ecdn hi\u1ec7u qu\u1ea3."], ["\u01afu \u0111i\u1ec3m l\u1edbn nh\u1ea5t c\u1ee7a Re2O sau th\u1ee7 thu\u1eadt l\u00e0 g\u00ec?", "C\u00f3 th\u1ec3 c\u1ea3i thi\u1ec7n m\u1eadt \u0111\u1ed9 v\u00e0 \u0111\u1ed9 \u0111\u00e0n h\u1ed3i c\u1ee7a da m\u1ed9t c\u00e1ch t\u1ef1 nhi\u00ean, kh\u00f4ng l\u00e0m t\u1ed5n th\u01b0\u01a1ng b\u1ec1 m\u1eb7t da n\u00ean h\u1ed3i ph\u1ee5c nhanh v\u00e0 quay l\u1ea1i sinh ho\u1ea1t kh\u00f4ng g\u00e1nh n\u1eb7ng. Ngo\u00e0i ra c\u00f2n c\u00f3 th\u1ec3 \u00e1p d\u1ee5ng cho v\u00f9ng tinh t\u1ebf nh\u01b0 quanh m\u1eaft, \u0111\u01b0\u1eddng h\u00e0m n\u00ean c\u00f3 th\u1ec3 ch\u0103m s\u00f3c ri\u00eang theo t\u1eebng ng\u01b0\u1eddi."]];
+    return {
+      faqs: qa.map((x, i) => {
+        const isOpen = this.state.faq === i;
+        return { q: x[0], a: x[1], isOpen: isOpen, mark: isOpen ? "\u2212" : "+", toggle: () => this.setState({ faq: isOpen ? -1 : i }) };
+      })
+    };
+  }
+}
+</script>
+</body>
+</html>

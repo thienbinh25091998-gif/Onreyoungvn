@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Triệt lông mặt (nam) - Onre Young Clinic Cheonan</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Cormorant+Garamond:wght@600&amp;family=Noto+Sans+KR:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B1A17;--ink2:#4A463F;--mute:#5E5A52;--ivory:#FAF7F2;--sand:#F1EBE1;--line:#E2D9CA;--gold:#7A5A30}
+body{margin:0;font-family:"Be Vietnam Pro","Noto Sans KR",system-ui,sans-serif;color:var(--ink);background:var(--ivory);font-size:16px;line-height:1.7}
+*{box-sizing:border-box}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.sec{padding:clamp(48px,7vw,96px) 0}
+.sand{background:var(--sand)}
+.split{display:flex;flex-wrap:wrap;gap:40px 72px;align-items:flex-start}
+.split>*{flex:1 1 380px;min-width:0}
+.eyebrow{margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.h1,.h2{margin:0;font-family:"Cormorant Garamond","Be Vietnam Pro",serif;font-weight:600;color:var(--ink)}
+.h1{font-size:clamp(44px,6.4vw,76px);line-height:1.02;letter-spacing:-.01em}
+.h2{font-size:clamp(26px,3vw,34px);line-height:1.15}
+.lead{margin:0;font-size:clamp(17px,1.7vw,20px);line-height:1.65;color:var(--ink2)}
+.ko{margin:0;font-family:"Noto Sans KR","Be Vietnam Pro",sans-serif;font-size:13px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 30px;border:1px solid var(--ink);border-radius:2px;font:500 15px/1.2 "Be Vietnam Pro",sans-serif;letter-spacing:.03em;text-decoration:none;cursor:pointer}
+.btn-dark{background:var(--ink);color:var(--ivory)}
+.btn-dark:hover{background:#3A352E}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--ivory)}
+.btn-light{background:var(--ivory);border-color:var(--ivory);color:var(--ink)}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;background:#EBE3D6;box-shadow:inset 0 0 0 1px #D8CDBB;color:var(--mute);font-size:13px;letter-spacing:.04em}
+.crumb{display:flex;flex-wrap:wrap;gap:6px 10px;margin:0 0 28px;font-size:14px;color:var(--mute)}
+.crumb a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.crumb a:hover{text-decoration:underline}
+.opt{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.opt:first-child{border-top:1px solid var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:12px 64px;padding:40px 0;border-top:1px solid var(--line)}
+.row>h2{flex:0 0 220px}
+.row>div{flex:1 1 420px;min-width:0}
+.row p{margin:0;color:var(--ink2)}
+.list{margin:0;padding:0;list-style:none}
+.list li{position:relative;padding:10px 0 10px 22px;border-bottom:1px solid var(--line);color:var(--ink2)}
+.list li:before{content:"";position:absolute;left:0;top:21px;width:8px;height:1px;background:var(--gold)}
+.steps{display:grid;gap:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));counter-reset:s}
+.step{padding:20px 20px 20px 0;border-top:1px solid var(--ink)}
+.step b{display:block;font-family:"Cormorant Garamond",serif;font-size:34px;font-weight:600;line-height:1;color:#B89B6A}
+.step span{display:block;margin-top:8px;font-weight:500}
+.facts{display:grid;gap:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr))}
+.fact{padding:18px 16px 18px 0;border-top:1px solid var(--ink)}
+.fact span{display:block;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.fact b{display:block;margin-top:4px;font-size:18px;font-weight:600}
+.faqbtn{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:16px 0;min-height:56px;font:500 17px/1.4 "Be Vietnam Pro",sans-serif;color:var(--ink);cursor:pointer}
+.faqbtn i{font-style:normal;font-size:24px;color:var(--gold)}
+.note{margin:0 0 4px;padding:14px 18px;background:var(--sand);border-left:2px solid var(--gold);font-size:15px;color:var(--ink2)}
+.dark{background:var(--ink);color:var(--ivory)}
+.stk{position:sticky;bottom:0;height:0;z-index:30}
+.mbar{position:absolute;left:0;right:0;bottom:0;display:flex;background:var(--ink)}
+.mbar a{flex:1 1 0;display:flex;align-items:center;justify-content:center;min-height:56px;color:var(--ivory);font-size:15px;font-weight:500;text-decoration:none;border-right:1px solid #3A352E}
+.mbar a.pri{flex:1.4 1 0;background:var(--gold);border-right:0}
+.fab{display:none;position:absolute;right:24px;bottom:24px}
+@media(min-width:760px){.mbar{display:none}.fab{display:block}}
+</style>
+</helmet>
+<div style="width:100%;background:#FAF7F2;color:#1B1A17">
+
+<dc-import name="Header" active="products" hint-size="100%,77px"></dc-import>
+
+<main>
+
+<section class="sec" style="padding-top:clamp(24px,4vw,48px)">
+<div class="wrap">
+<nav class="crumb" aria-label="Đường dẫn"><a href="/Products.dc.html">Thủ thuật</a><span aria-hidden="true">/</span><span>Triệt lông mặt (nam)</span></nav>
+<div class="split">
+<img src="/_blob/51120f7e61e87e25bc8feac93bc599fb" alt="Triệt lông mặt (nam)" width="768" height="768" style="display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#EBE3D6">
+<div>
+<p class="eyebrow">Triệt lông &amp; Truyền dịch</p>
+<h1 class="h1">Triệt lông mặt (nam)</h1>
+<p class="ko" style="margin:8px 0 20px">남성 얼굴제모</p>
+<p style="margin:0 0 4px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#7A5A30">Giá</p>
+<p style="margin:0 0 20px;font-size:28px;font-weight:600">Từ 20,000 won <span style="font-size:14px;font-weight:400;color:#5E5A52">(chưa gồm VAT)</span></p>
+<div style="margin-bottom:32px">
+<div class="opt"><span>Nam – môi trên/cằm/giữa chân mày 1 lần<br><small style="color:#5E5A52">Gồm kem tái tạo, chọn 1 trong: môi trên/cằm/giữa chân mày</small></span><b style="white-space:nowrap">20,000 won</b></div>
+<div class="opt"><span>Nam – toàn mặt 1 lần<br><small style="color:#5E5A52">Trán, giữa chân mày, chân mày, hai má, môi trên, cằm, tóc mai, cằm đôi + kem tái tạo</small></span><b style="white-space:nowrap">100,000 won</b></div>
+<div class="opt"><span>Nam – toàn mặt 5 lần<br><small style="color:#5E5A52">Các vùng như trên + Quản lý làm dịu da</small></span><b style="white-space:nowrap">390,000 won</b></div>
+<div class="opt"><span>Nam – toàn mặt 10 lần<br><small style="color:#5E5A52">Các vùng như trên + Quản lý làm dịu da</small></span><b style="white-space:nowrap">600,000 won</b></div>
+<div class="opt"><span>Nam – triệt viền (đường nét) 1 lần<br><small style="color:#5E5A52">Chọn 1: cổ trước/cổ sau/đường chân tóc/cằm đôi/tóc mai</small></span><b style="white-space:nowrap">30,000 won</b></div>
+<div class="opt"><span>Nam – triệt viền (đường nét) 5 lần<br><small style="color:#5E5A52">Chọn 1: cổ trước/cổ sau/đường chân tóc/cằm đôi/tóc mai</small></span><b style="white-space:nowrap">130,000 won</b></div>
+<div class="opt"><span>Nam – triệt viền (đường nét) 10 lần<br><small style="color:#5E5A52">Chọn 1: cổ trước/cổ sau/đường chân tóc/cằm đôi/tóc mai</small></span><b style="white-space:nowrap">200,000 won</b></div>
+<div class="opt"><span>Nam – chân mày trên/dưới 1 lần<br><small style="color:#5E5A52">Gồm kem tái tạo</small></span><b style="white-space:nowrap">30,000 won</b></div>
+<div class="opt"><span>Nam – chân mày trên/dưới 5 lần<br><small style="color:#5E5A52">Gồm kem tái tạo</small></span><b style="white-space:nowrap">90,000 won</b></div>
+<div class="opt"><span>Nam – chân mày trên/dưới 10 lần<br><small style="color:#5E5A52">Gồm kem tái tạo</small></span><b style="white-space:nowrap">150,000 won</b></div>
+<div class="opt"><span>Nam – hai má 1 lần<br><small style="color:#5E5A52">Gồm kem tái tạo</small></span><b style="white-space:nowrap">20,000 won</b></div>
+<div class="opt"><span>Nam – hai má 5 lần<br><small style="color:#5E5A52">Gồm kem tái tạo</small></span><b style="white-space:nowrap">70,000 won</b></div>
+<div class="opt"><span>Nam – hai má 10 lần<br><small style="color:#5E5A52">Gồm kem tái tạo</small></span><b style="white-space:nowrap">100,000 won</b></div>
+<div class="opt"><span>Nam – môi trên/cằm 5 lần<br><small style="color:#5E5A52">Gồm kem tái tạo, chọn 1: môi trên/cằm</small></span><b style="white-space:nowrap">70,000 won</b></div>
+<div class="opt"><span>Nam – môi trên/cằm 10 lần<br><small style="color:#5E5A52">Gồm kem tái tạo, chọn 1: môi trên/cằm</small></span><b style="white-space:nowrap">90,000 won</b></div>
+<div class="opt"><span>Nam – môi trên + cằm 1 lần<br><small style="color:#5E5A52">Gồm kem tái tạo</small></span><b style="white-space:nowrap">30,000 won</b></div>
+<div class="opt"><span>Nam – môi trên + cằm 5 lần<br><small style="color:#5E5A52">Tặng mặt nạ giấy</small></span><b style="white-space:nowrap">80,000 won</b></div>
+<div class="opt"><span>Nam – môi trên + cằm 10 lần<br><small style="color:#5E5A52">Tặng mặt nạ giấy</small></span><b style="white-space:nowrap">120,000 won</b></div>
+<div class="opt"><span>Nam – toàn vùng hàm dưới 1 lần<br><small style="color:#5E5A52">Môi trên, cằm, dưới môi, đường hàm, cằm đôi, tóc mai/vùng U + kem tái tạo</small></span><b style="white-space:nowrap">80,000 won</b></div>
+<div class="opt"><span>Nam – toàn vùng hàm dưới 5 lần<br><small style="color:#5E5A52">Các vùng như trên + Quản lý làm dịu da</small></span><b style="white-space:nowrap">270,000 won</b></div>
+<div class="opt"><span>Nam – toàn vùng hàm dưới 10 lần<br><small style="color:#5E5A52">Các vùng như trên + Quản lý làm dịu da</small></span><b style="white-space:nowrap">450,000 won</b></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a class="btn btn-dark" href="/Contact.dc.html">Đặt lịch thủ thuật</a>
+<a class="btn btn-line" href="/Contact.dc.html">Tư vấn</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding-bottom:clamp(40px,6vw,80px)">
+<div class="wrap">
+<div class="facts"><div class="fact"><span>Thời gian</span><b>5 – 10 phút</b></div><div class="fact"><span>Chu kỳ</span><b>4 – 6 tuần</b></div><div class="fact"><span>Hồi phục</span><b>Trong ngày</b></div></div>
+</div>
+</section>
+
+<section style="padding:clamp(24px,4vw,48px) 0 clamp(56px,8vw,104px)">
+<div class="wrap">
+
+<div class="row">
+<h2 class="h2">Tóm tắt thủ thuật<br><span class="ko">시술요약</span></h2>
+<div><p style="margin:0 0 12px">Triệt lông laser là thủ thuật dùng laser loại bỏ lông ở vùng da mong muốn. Laser được sắc tố trong lông hấp thụ và chuyển thành nhiệt năng, nhiệt này làm tổn thương nang lông để ngăn lông mọc lại.</p></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Nguyên lý<br><span class="ko">시술원리</span></h2>
+<div><p style="margin:0 0 12px">Nguyên lý là laser được hấp thụ chọn lọc bởi sắc tố melanin đen trong nang lông, chuyển thành nhiệt năng và phá hủy nang lông đang phát triển. Vì laser tác động chọn lọc lên màu đen nên hầu như không ảnh hưởng đến da, tuyến mồ hôi và tuyến bã nhờn, mà chỉ phá hủy chân lông và nang lông, ít kích ứng da và an toàn.</p></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Đặc điểm<br><span class="ko">시술특징</span></h2>
+<div><ul class="list">
+<li>Sau thủ thuật lỗ chân lông se khít nên da mềm mại.</li>
+<li>Hiệu ứng làm lạnh mạnh nên gần như không đau khi thực hiện.</li>
+<li>Thủ thuật an toàn được FDA Hoa Kỳ phê duyệt và MFDS Hàn Quốc cấp phép.</li>
+<li>Chỉ phá hủy chọn lọc nang lông nên ít tổn thương da xung quanh.</li>
+</ul></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Phù hợp với<br><span class="ko">추천대상</span></h2>
+<div><ul class="list">
+<li>Người có râu mọc rộng đến má, cổ</li>
+<li>Người muốn chăm sóc lông gọn gàng, sạch sẽ</li>
+<li>Người cạo xong vẫn còn vệt râu xanh</li>
+<li>Người sáng cạo râu nhưng chiều đã mọc</li>
+<li>Người phiền vì vết thương và viêm da do cạo râu</li>
+</ul></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Quy trình<br><span class="ko">시술과정</span></h2>
+<div><div class="steps"><div class="step"><b>01</b><span>Tư vấn</span></div><div class="step"><b>02</b><span>Thoa kem tê</span></div><div class="step"><b>03</b><span>Thực hiện triệt lông mặt nam</span></div><div class="step"><b>04</b><span>Hoàn tất</span></div></div></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Hiệu quả<br><span class="ko">시술효과</span></h2>
+<div><p style="margin:0 0 12px">Có thể thực hiện ở mọi vùng mặt, cổ mà bạn muốn triệt lông sạch gọn, thời gian ngắn, ít đau nên thuận tiện.</p></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Câu hỏi thường gặp<br><span class="ko">FAQ</span></h2>
+<div><div style="border-top:1px solid var(--line)">
+<sc-for list="{{ faqs }}" as="f" hint-placeholder-count="2">
+<div>
+<button class="faqbtn" type="button" aria-expanded="{{ f.isOpen }}" onClick="{{ f.toggle }}"><span>{{ f.q }}</span><i aria-hidden="true">{{ f.mark }}</i></button>
+<sc-if value="{{ f.isOpen }}" hint-placeholder-val="{{ false }}">
+<p style="padding:14px 0 20px;border-bottom:1px solid var(--line);white-space:pre-line">{{ f.a }}</p>
+</sc-if>
+</div>
+</sc-for>
+</div></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Lưu ý sau thủ thuật<br><span class="ko">주의사항</span></h2>
+<div><ul class="list">
+<li>Tắm nắng làm da sạm đen có thể giảm hiệu quả triệt lông.</li>
+<li>Sau thủ thuật, lông đã bị đốt sẽ tự rụng dần trong 1 – 2 tuần.</li>
+<li>Da trở nên nhạy cảm sau thủ thuật nên hãy thoa kem chống nắng kỹ.</li>
+<li>Khoảng một tuần sau thủ thuật tránh những kích thích như nhổ lông bằng nhíp.</li>
+<li>Sau thủ thuật có thể châm chích 4 – 6 giờ, chườm đá sẽ dịu dần.</li>
+</ul></div>
+</div>
+
+</div>
+</section>
+
+<section class="sec dark" style="padding:clamp(56px,8vw,96px) 0">
+<div class="wrap" style="text-align:center">
+<h2 class="h2" style="color:#FAF7F2;max-width:20ch;margin:0 auto 28px;font-size:clamp(30px,4vw,46px)">Bạn muốn biết Triệt lông mặt (nam) có phù hợp với làn da của mình không?</h2>
+<div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center">
+<a class="btn btn-light" href="/Contact.dc.html">Đặt lịch thủ thuật</a>
+<a class="btn btn-line" style="color:#FAF7F2;border-color:#FAF7F2" href="tel:010-6226-4998">Gọi 010-6226-4998</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<dc-import name="Footer" hint-size="100%,520px"></dc-import>
+
+<div class="stk">
+<div class="mbar" role="group" aria-label="Liên hệ nhanh"><a href="tel:010-6226-4998">Gọi</a><a href="https://open.kakao.com/o/speq0lZi" target="_blank" rel="noopener">KakaoTalk</a><a href="https://zaloapp.com/qr/p/18e7cqn6owoo4" target="_blank" rel="noopener">Zalo</a><a class="pri" href="/Contact.dc.html">Đặt lịch</a></div>
+<div class="fab"><a class="btn btn-dark" href="/Contact.dc.html">Đặt lịch khám</a></div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":3400}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { faq: -1 };
+  }
+  renderVals() {
+    const qa = [["C\u00f3 ph\u1ea3i c\u1ea1o l\u00f4ng tr\u01b0\u1edbc th\u1ee7 thu\u1eadt kh\u00f4ng?", "N\u1ebfu l\u00f4ng d\u00e0i, n\u00ean c\u1ea1o l\u00f4ng 1 \u2013 2 ng\u00e0y tr\u01b0\u1edbc \u0111\u1ec3 th\u1ef1c hi\u1ec7n thu\u1eadn ti\u1ec7n v\u00e0 nhanh h\u01a1n."], ["L\u00e0m laser t\u1eeb 5 l\u1ea7n th\u00ec c\u00f3 ph\u1ea3i tri\u1ec7t l\u00f4ng v\u0129nh vi\u1ec5n?", "Khi th\u1ef1c hi\u1ec7n t\u1eeb 5 l\u1ea7n tr\u1edf l\u00ean, l\u00f4ng m\u1ea3nh \u0111i b\u00e1n v\u0129nh vi\u1ec5n v\u00e0 chu k\u1ef3 m\u1ecdc l\u1ea1i gi\u1ea3m. Kh\u00f4ng ph\u1ea3i l\u00f4ng s\u1ebd v\u0129nh vi\u1ec5n kh\u00f4ng m\u1ecdc l\u1ea1i."]];
+    return {
+      faqs: qa.map((x, i) => {
+        const isOpen = this.state.faq === i;
+        return { q: x[0], a: x[1], isOpen: isOpen, mark: isOpen ? "\u2212" : "+", toggle: () => this.setState({ faq: isOpen ? -1 : i }) };
+      })
+    };
+  }
+}
+</script>
+</body>
+</html>

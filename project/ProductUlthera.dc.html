@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Ulthera Prime - Onre Young Clinic Cheonan</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Cormorant+Garamond:wght@600&amp;family=Noto+Sans+KR:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B1A17;--ink2:#4A463F;--mute:#5E5A52;--ivory:#FAF7F2;--sand:#F1EBE1;--line:#E2D9CA;--gold:#7A5A30}
+body{margin:0;font-family:"Be Vietnam Pro","Noto Sans KR",system-ui,sans-serif;color:var(--ink);background:var(--ivory);font-size:16px;line-height:1.7}
+*{box-sizing:border-box}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.sec{padding:clamp(48px,7vw,96px) 0}
+.sand{background:var(--sand)}
+.split{display:flex;flex-wrap:wrap;gap:40px 72px;align-items:flex-start}
+.split>*{flex:1 1 380px;min-width:0}
+.eyebrow{margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.h1,.h2{margin:0;font-family:"Cormorant Garamond","Be Vietnam Pro",serif;font-weight:600;color:var(--ink)}
+.h1{font-size:clamp(44px,6.4vw,76px);line-height:1.02;letter-spacing:-.01em}
+.h2{font-size:clamp(26px,3vw,34px);line-height:1.15}
+.lead{margin:0;font-size:clamp(17px,1.7vw,20px);line-height:1.65;color:var(--ink2)}
+.ko{margin:0;font-family:"Noto Sans KR","Be Vietnam Pro",sans-serif;font-size:13px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 30px;border:1px solid var(--ink);border-radius:2px;font:500 15px/1.2 "Be Vietnam Pro",sans-serif;letter-spacing:.03em;text-decoration:none;cursor:pointer}
+.btn-dark{background:var(--ink);color:var(--ivory)}
+.btn-dark:hover{background:#3A352E}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--ivory)}
+.btn-light{background:var(--ivory);border-color:var(--ivory);color:var(--ink)}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;background:#EBE3D6;box-shadow:inset 0 0 0 1px #D8CDBB;color:var(--mute);font-size:13px;letter-spacing:.04em}
+.crumb{display:flex;flex-wrap:wrap;gap:6px 10px;margin:0 0 28px;font-size:14px;color:var(--mute)}
+.crumb a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.crumb a:hover{text-decoration:underline}
+.opt{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.opt:first-child{border-top:1px solid var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:12px 64px;padding:40px 0;border-top:1px solid var(--line)}
+.row>h2{flex:0 0 220px}
+.row>div{flex:1 1 420px;min-width:0}
+.row p{margin:0;color:var(--ink2)}
+.list{margin:0;padding:0;list-style:none}
+.list li{position:relative;padding:10px 0 10px 22px;border-bottom:1px solid var(--line);color:var(--ink2)}
+.list li:before{content:"";position:absolute;left:0;top:21px;width:8px;height:1px;background:var(--gold)}
+.steps{display:grid;gap:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));counter-reset:s}
+.step{padding:20px 20px 20px 0;border-top:1px solid var(--ink)}
+.step b{display:block;font-family:"Cormorant Garamond",serif;font-size:34px;font-weight:600;line-height:1;color:#B89B6A}
+.step span{display:block;margin-top:8px;font-weight:500}
+.facts{display:grid;gap:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr))}
+.fact{padding:18px 16px 18px 0;border-top:1px solid var(--ink)}
+.fact span{display:block;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.fact b{display:block;margin-top:4px;font-size:18px;font-weight:600}
+.faqbtn{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:16px 0;min-height:56px;font:500 17px/1.4 "Be Vietnam Pro",sans-serif;color:var(--ink);cursor:pointer}
+.faqbtn i{font-style:normal;font-size:24px;color:var(--gold)}
+.note{margin:0 0 4px;padding:14px 18px;background:var(--sand);border-left:2px solid var(--gold);font-size:15px;color:var(--ink2)}
+.dark{background:var(--ink);color:var(--ivory)}
+.stk{position:sticky;bottom:0;height:0;z-index:30}
+.mbar{position:absolute;left:0;right:0;bottom:0;display:flex;background:var(--ink)}
+.mbar a{flex:1 1 0;display:flex;align-items:center;justify-content:center;min-height:56px;color:var(--ivory);font-size:15px;font-weight:500;text-decoration:none;border-right:1px solid #3A352E}
+.mbar a.pri{flex:1.4 1 0;background:var(--gold);border-right:0}
+.fab{display:none;position:absolute;right:24px;bottom:24px}
+@media(min-width:760px){.mbar{display:none}.fab{display:block}}
+</style>
+</helmet>
+<div style="width:100%;background:#FAF7F2;color:#1B1A17">
+
+<dc-import name="Header" active="products" hint-size="100%,77px"></dc-import>
+
+<main>
+
+<section class="sec" style="padding-top:clamp(24px,4vw,48px)">
+<div class="wrap">
+<nav class="crumb" aria-label="Đường dẫn"><a href="/Products.dc.html">Thủ thuật</a><span aria-hidden="true">/</span><span>Ulthera Prime</span></nav>
+<div class="split">
+<img src="/_blob/5f26167e1922bd5141337d5ac0c0fddf" alt="Ulthera Prime" width="1080" height="1080" style="display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#EBE3D6">
+<div>
+<p class="eyebrow">Nâng cơ · Dùng đầu tip chính hãng</p>
+<h1 class="h1">Ulthera Prime</h1>
+<p class="ko" style="margin:8px 0 20px">울쎄라피 프라임</p>
+<p class="lead" style="margin-bottom:28px">Gương mặt thanh thoát hơn, thon gọn hơn</p>
+<p style="margin:0 0 4px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#7A5A30">Giá</p>
+<p style="margin:0 0 20px;font-size:28px;font-weight:600">Từ 900,000 won <span style="font-size:14px;font-weight:400;color:#5E5A52">(chưa gồm VAT)</span></p>
+<div style="margin-bottom:32px">
+<div class="opt"><span>Ulthera Prime 300 shot (giá trải nghiệm 1 lần)</span><b style="white-space:nowrap">900.000 won</b></div>
+<div class="opt"><span>Ulthera Prime 300 shot</span><b style="white-space:nowrap">1.400.000 won</b></div>
+<div class="opt"><span>Ulthera Prime 600 shot</span><b style="white-space:nowrap">2.300.000 won</b></div>
+<div class="opt"><span>Ulthera Prime thêm mỗi 100 shot</span><b style="white-space:nowrap">400.000 won</b></div>
+<div class="opt"><span>300 shot + Coolfase 300 shot</span><b style="white-space:nowrap">1.600.000 won</b></div>
+<div class="opt"><span>600 shot + Coolfase 300 shot</span><b style="white-space:nowrap">2.600.000 won</b></div>
+<div class="opt"><span>300 shot + Liftera 2 5000 shot + LDM 6'</span><b style="white-space:nowrap">1.500.000 won</b></div>
+<div class="opt"><span>600 shot + Liftera 2 5000 shot + LDM 6'</span><b style="white-space:nowrap">2.400.000 won</b></div>
+<div class="opt"><span>300 shot + Onda 30KJ + LDM 6'</span><b style="white-space:nowrap">1.600.000 won</b></div>
+<div class="opt"><span>600 shot + Onda 30KJ + LDM 6'</span><b style="white-space:nowrap">2.500.000 won</b></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a class="btn btn-dark" href="/Contact.dc.html">Đặt lịch thủ thuật</a>
+<a class="btn btn-line" href="/Contact.dc.html">Tư vấn</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding-bottom:clamp(48px,7vw,96px)">
+<div class="wrap">
+<div class="facts">
+<div class="fact"><span>Thời gian</span><b>30 – 90 phút</b></div>
+<div class="fact"><span>Chu kỳ</span><b>6 – 12 tháng</b></div>
+<div class="fact"><span>Hồi phục</span><b>Trong ngày</b></div>
+</div>
+</div>
+</section>
+
+<section style="padding:clamp(24px,4vw,48px) 0 clamp(56px,8vw,104px)">
+<div class="wrap">
+
+<div class="row">
+<h2 class="h2">Tóm tắt thủ thuật<br><span class="ko">시술요약</span></h2>
+<div><p>Thiết bị HIFU (siêu âm hội tụ cường độ cao) đưa năng lượng vào các lớp da để tăng độ đàn hồi và nâng cơ. Hình ảnh siêu âm được nâng cấp giúp điều chỉnh năng lượng theo từng độ dày da và từng vùng.</p></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Nguyên lý<br><span class="ko">시술원리</span></h2>
+<div><ul class="list">
+<li>Tập trung năng lượng siêu âm vào lớp SMAS, làm mô đông tụ và co lại.</li>
+<li>Nhiệt khoảng 60 – 70°C tạo các điểm đông tụ, kích hoạt quá trình hồi phục: collagen già được tái tạo và collagen mới được sinh ra.</li>
+<li>Độ sâu đầu tip chọn theo vùng: 1,5 – 3mm cho vùng da mỏng (như quanh mắt), 3 – 4,5mm cho vùng da dày, nhiều mỡ (như má, dưới cằm).</li>
+</ul></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Đặc điểm<br><span class="ko">시술특징</span></h2>
+<div><ul class="list">
+<li>Tác động vào lớp hạ bì và SMAS để cải thiện độ đàn hồi và nâng cơ.</li>
+<li>Hình ảnh siêu âm cho phép thực hiện riêng theo độ dày và cấu trúc da của từng người.</li>
+<li>Hiệu quả nâng cơ tăng dần và duy trì tùy tình trạng da và cách chăm sóc.</li>
+<li>Thúc đẩy tái tạo collagen, sợi đàn hồi và độ đàn hồi của hạ bì.</li>
+<li>Có thể sinh hoạt bình thường ngay sau thủ thuật.</li>
+<li>Hiệu quả đạt đỉnh khoảng 90 ngày sau thủ thuật.</li>
+</ul></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Phù hợp với<br><span class="ko">추천대상</span></h2>
+<div><ul class="list">
+<li>Người bị chảy xệ má sâu (má bulldog)</li>
+<li>Người có cằm đôi dày hoặc đường hàm chảy xệ</li>
+<li>Người sợ đau khi nâng cơ</li>
+<li>Người có nếp nhăn sâu và nhăn nhỏ</li>
+<li>Người muốn cải thiện đồng thời đường V-line, nếp nhăn và độ đàn hồi</li>
+<li>Người muốn cải thiện khóe miệng chảy xuống</li>
+<li>Người muốn nâng cơ không phẫu thuật, không cần nghỉ dưỡng</li>
+</ul></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Thời gian, chu kỳ, hồi phục<br><span class="ko">시술시간/주기/회복</span></h2>
+<div><ul class="list">
+<li>Thời gian thực hiện: 30 – 90 phút</li>
+<li>Chu kỳ: 6 – 12 tháng</li>
+<li>Hồi phục: trong ngày</li>
+</ul></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Quy trình<br><span class="ko">시술과정</span></h2>
+<div><div class="steps">
+<div class="step"><b>01</b><span>Tư vấn</span></div>
+<div class="step"><b>02</b><span>Gây tê</span></div>
+<div class="step"><b>03</b><span>Thực hiện Ulthera Prime</span></div>
+<div class="step"><b>04</b><span>Hoàn tất</span></div>
+</div></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Hiệu quả<br><span class="ko">시술효과</span></h2>
+<div><ul class="list">
+<li>Nâng cơ không xâm lấn, cải thiện chảy xệ từ bên trong.</li>
+<li>Đường nét khuôn mặt và đường hàm rõ hơn, hiệu quả xuất hiện từ khoảng 3 tháng.</li>
+<li>Collagen và elastin săn chắc hơn, nếp nhăn mờ đi.</li>
+<li>Hiệu quả cao nhất khoảng 90 ngày, vì collagen cần 2 – 3 tháng để tái tạo.</li>
+</ul></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Câu hỏi thường gặp<br><span class="ko">FAQ</span></h2>
+<div><div style="border-top:1px solid var(--line)">
+<sc-for list="{{ faqs }}" as="f" hint-placeholder-count="7">
+<div>
+<button class="faqbtn" type="button" aria-expanded="{{ f.isOpen }}" onClick="{{ f.toggle }}"><span>{{ f.q }}</span><i aria-hidden="true">{{ f.mark }}</i></button>
+<sc-if value="{{ f.isOpen }}" hint-placeholder-val="{{ false }}">
+<p style="padding:14px 0 20px;border-bottom:1px solid var(--line);white-space:pre-line">{{ f.a }}</p>
+</sc-if>
+</div>
+</sc-for>
+</div></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Lưu ý sau thủ thuật<br><span class="ko">주의사항</span></h2>
+<div><ul class="list">
+<li>Nên bổ sung vitamin C và các chất chống oxy hóa sau thủ thuật.</li>
+<li>Một tuần đầu tránh lột da (peel) và sản phẩm tẩy tế bào chết.</li>
+<li>Có thể rửa mặt nhẹ nhàng và trang điểm; dùng sữa rửa mặt dịu nhẹ.</li>
+<li>Nếu bị châm chích kéo dài hoặc nổi bọng nước, hãy liên hệ phòng khám.</li>
+<li>Dùng kem dưỡng ẩm và kem chống nắng để tránh sạm da.</li>
+<li>Trong 7 ngày, tránh rượu bia, thuốc lá, xông hơi, tắm nước nóng và tập luyện cường độ cao.</li>
+<li>Trong 3 ngày đầu, rửa mặt bằng nước ấm.</li>
+<li>Có thể bị đau nhói nhẹ, sưng, bầm tím hoặc đỏ da.</li>
+<li>Vệt trắng (white stripe) rất hiếm gặp; nếu xuất hiện, hãy liên hệ phòng khám.</li>
+</ul></div>
+</div>
+
+</div>
+</section>
+
+<section class="sec dark" style="padding:clamp(56px,8vw,96px) 0">
+<div class="wrap" style="text-align:center">
+<h2 class="h2" style="color:#FAF7F2;max-width:20ch;margin:0 auto 28px;font-size:clamp(30px,4vw,46px)">Bạn muốn biết Ulthera Prime có phù hợp với làn da của mình không?</h2>
+<div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center">
+<a class="btn btn-light" href="/Contact.dc.html">Đặt lịch thủ thuật</a>
+<a class="btn btn-line" style="color:#FAF7F2;border-color:#FAF7F2" href="tel:010-6226-4998">Gọi 010-6226-4998</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<dc-import name="Footer" hint-size="100%,520px"></dc-import>
+
+<div class="stk">
+<div class="mbar" role="group" aria-label="Liên hệ nhanh"><a href="tel:010-6226-4998">Gọi</a><a href="https://open.kakao.com/o/speq0lZi" target="_blank" rel="noopener">KakaoTalk</a><a href="https://zaloapp.com/qr/p/18e7cqn6owoo4" target="_blank" rel="noopener">Zalo</a><a class="pri" href="/Contact.dc.html">Đặt lịch</a></div>
+<div class="fab"><a class="btn btn-dark" href="/Contact.dc.html">Đặt lịch khám</a></div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":3000}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { faq: -1 };
+  }
+  renderVals() {
+    const qa = [["Kh\u00e1c g\u00ec so v\u1edbi Ulthera tr\u01b0\u1edbc \u0111\u00e2y?", "Ulthera Prime d\u1ef1a tr\u00ean th\u1ebf m\u1ea1nh c\u1ee7a Ulthera tr\u01b0\u1edbc \u0111\u00e2y, k\u1ebft h\u1ee3p h\u00ecnh \u1ea3nh si\u00eau \u00e2m v\u00e0 c\u00f4ng ngh\u1ec7 \u0111i\u1ec1u khi\u1ec3n n\u0103ng l\u01b0\u1ee3ng m\u1edbi nh\u1ea5t, l\u00e0 thi\u1ebft b\u1ecb n\u00e2ng c\u01a1 th\u1ebf h\u1ec7 ti\u1ebfp theo. V\u1edbi m\u00e0n h\u00ecnh r\u00f5 n\u00e9t h\u01a1n, c\u00f3 th\u1ec3 x\u00e1c \u0111\u1ecbnh l\u1edbp da m\u1ee5c ti\u00eau \u0111\u1ec3 ph\u00e1t n\u0103ng l\u01b0\u1ee3ng n\u00ean th\u1ef1c hi\u1ec7n ch\u00ednh x\u00e1c v\u00e0 an to\u00e0n h\u01a1n."], ["Ulthera Prime v\u00e0 Thermage kh\u00e1c nhau th\u1ebf n\u00e0o?", "C\u1ea3 hai \u0111\u1ec1u l\u00e0 th\u1ee7 thu\u1eadt ch\u1ed1ng l\u00e3o h\u00f3a kh\u00f4ng ph\u1eabu thu\u1eadt nh\u01b0ng kh\u00e1c nhau v\u1ec1 m\u1ee5c ti\u00eau v\u00e0 nguy\u00ean l\u00fd.\n\nUlthera Prime ch\u1ee7 y\u1ebfu nh\u1eafm t\u1edbi l\u1edbp m\u1ea1c (SMAS), k\u1ef3 v\u1ecdng hi\u1ec7u qu\u1ea3 n\u00e2ng c\u01a1 nh\u1edd si\u00eau \u00e2m.\n\nThermage FLX t\u00e1c \u0111\u1ed9ng v\u00e0o l\u1edbp b\u00ec, ph\u00e1t cao t\u1ea7n tinh t\u1ebf \u0111\u1ec3 l\u00e0m s\u0103n da v\u00e0 c\u1ea3i thi\u1ec7n n\u1ebfp nh\u0103n.\n\nHai th\u1ee7 thu\u1eadt c\u00f3 th\u1ec3 th\u1ef1c hi\u1ec7n c\u00f9ng l\u00fac, v\u00e0 khi k\u1ebft h\u1ee3p c\u00f3 th\u1ec3 k\u1ef3 v\u1ecdng hi\u1ec7u qu\u1ea3 ch\u1ed1ng l\u00e3o h\u00f3a v\u01b0\u1ee3t tr\u1ed9i."], ["Ulthera v\u00e0 Shrink kh\u00e1c nhau th\u1ebf n\u00e0o?", "Ulthera v\u00e0 Shrink c\u00f3 c\u00f9ng nguy\u00ean l\u00fd.\n\nUlthera Prime l\u00e0 thi\u1ebft b\u1ecb \u0111\u01b0\u1ee3c FDA Hoa K\u1ef3 ch\u1ea5p thu\u1eadn, c\u00f3 th\u1ec3 v\u1eeba nh\u00ecn l\u1edbp da tr\u00ean m\u00e0n h\u00ecnh v\u1eeba th\u1ef1c hi\u1ec7n, th\u1eddi gian duy tr\u00ec d\u00e0i h\u01a1n Shrink nh\u01b0ng \u0111au h\u01a1n m\u1ed9t ch\u00fat n\u00ean d\u00f9ng kem t\u00ea v\u00e0 thu\u1ed1c gi\u1ea3m \u0111au.\n\nShrink l\u00e0 thi\u1ebft b\u1ecb trong n\u01b0\u1edbc m\u00f4 ph\u1ecfng Ulthera, duy tr\u00ec ng\u1eafn h\u01a1n v\u00e0 \u00edt \u0111au \u0111\u1ebfn m\u1ee9c kh\u00f4ng c\u1ea7n kem t\u00ea. N\u1ebfu kh\u00f3 \u0111\u1ebfn th\u01b0\u1eddng xuy\u00ean, ch\u00fang t\u00f4i \u0111\u1ec1 xu\u1ea5t Ulthera; n\u1ebfu c\u00f3 th\u1ec3 \u0111\u1ebfn th\u01b0\u1eddng xuy\u00ean v\u00e0 lo ng\u1ea1i \u0111au, ch\u00fang t\u00f4i \u0111\u1ec1 xu\u1ea5t Shrink."], ["Khi n\u00e0o Ulthera Prime c\u00f3 hi\u1ec7u qu\u1ea3?", "T\u00f9y t\u1eebng ng\u01b0\u1eddi, nh\u01b0ng hi\u1ec7u qu\u1ea3 xu\u1ea5t hi\u1ec7n d\u1ea7n t\u1eeb sau 3 \u2013 4 tu\u1ea7n v\u00e0 c\u00f3 th\u1ec3 k\u00e9o d\u00e0i t\u1edbi kho\u1ea3ng 1 n\u0103m. N\u1ebfu t\u00f9y t\u00ecnh tr\u1ea1ng da m\u00e0 1 l\u1ea7n ch\u01b0a \u0111\u1ee7 hi\u1ec7u qu\u1ea3, ch\u00fang t\u00f4i khuy\u1ebfn ngh\u1ecb l\u00e0m l\u1eb7p l\u1ea1i t\u1eeb 3 l\u1ea7n tr\u1edf l\u00ean, m\u1ed7i l\u1ea7n c\u00e1ch 3 \u2013 6 th\u00e1ng."], ["Ulthera Prime kh\u00e1c c\u00e1c lo\u1ea1i laser si\u00eau \u00e2m kh\u00e1c th\u1ebf n\u00e0o?", "Shrink, Shrink Universe, Liftera, Ulthera Prime... v\u1ec1 c\u01a1 b\u1ea3n \u0111\u1ec1u l\u00e0 laser si\u00eau \u00e2m. Ulthera Prime c\u00f3 \u01b0u \u0111i\u1ec3m l\u00e0 nh\u1eafm ch\u00ednh x\u00e1c l\u1edbp m\u1ea1c theo t\u00ecnh tr\u1ea1ng da t\u1eebng ng\u01b0\u1eddi, truy\u1ec1n nhi\u1ec7t \u0111\u1ec1u v\u00e0 m\u1ea1nh h\u01a1n n\u00ean hi\u1ec7u qu\u1ea3 cao h\u01a1n v\u00e0 duy tr\u00ec l\u00e2u h\u01a1n, nh\u01b0ng c\u00f3 th\u1ec3 \u0111au h\u01a1n c\u00e1c thi\u1ebft b\u1ecb si\u00eau \u00e2m kh\u00e1c. C\u00e1c thi\u1ebft b\u1ecb si\u00eau \u00e2m kh\u00e1c th\u00ec hi\u1ec7u qu\u1ea3 v\u00e0 th\u1eddi gian duy tr\u00ec t\u01b0\u01a1ng \u0111\u1ed1i k\u00e9m h\u01a1n nh\u01b0ng gi\u00e1 h\u1ee3p l\u00fd h\u01a1n n\u00ean \u00edt g\u00e1nh n\u1eb7ng khi l\u00e0m l\u1eb7p l\u1ea1i \u0111\u1ec1u \u0111\u1eb7n."], ["Sau Ulthera Prime c\u00f3 th\u1ec3 xu\u1ea5t hi\u1ec7n tri\u1ec7u ch\u1ee9ng g\u00ec?", "\u1ede c\u00e1c v\u00f9ng cong nh\u01b0 c\u1ed5, \u0111\u01b0\u1eddng h\u00e0m c\u00f3 th\u1ec3 xu\u1ea5t hi\u1ec7n tri\u1ec7u ch\u1ee9ng s\u01b0ng \u0111\u1ecf g\u1ecdi l\u00e0 welts (w\u0435lts), gi\u1ed1ng nh\u01b0 v\u1ebft h\u1eb1n. Khi b\u1ea1n c\u1eed \u0111\u1ed9ng ho\u1eb7c \u00e1p l\u1ef1c ph\u00e1t kh\u00f4ng \u0111\u1ec1u trong l\u00fac th\u1ef1c hi\u1ec7n, b\u1ec1 m\u1eb7t c\u00f3 th\u1ec3 n\u1ed5i \u0111\u1ecf. Th\u01b0\u1eddng t\u1ef1 h\u1ebft sau 1 \u2013 2 ng\u00e0y, l\u00e2u nh\u1ea5t trong m\u1ed9t tu\u1ea7n n\u00ean b\u1ea1n kh\u00f4ng c\u1ea7n lo l\u1eafng."], ["S\u1ed1 shot khuy\u1ebfn ngh\u1ecb v\u00e0 th\u1eddi gian duy tr\u00ec l\u00e0 bao nhi\u00eau?", "Ulthera Prime th\u01b0\u1eddng \u0111\u01b0\u1ee3c khuy\u1ebfn ngh\u1ecb 300 shot. V\u1edbi Eye Ulthera th\u01b0\u1eddng khuy\u1ebfn ngh\u1ecb 100 shot. Th\u1eddi gian duy tr\u00ec t\u00f9y t\u00ecnh tr\u1ea1ng da nh\u01b0ng th\u01b0\u1eddng l\u00e0 3 \u2013 6 th\u00e1ng. N\u1ebfu l\u00e0m \u0111\u1ec1u \u0111\u1eb7n 300 shot m\u1ed7i 3 \u2013 6 th\u00e1ng, b\u1ea1n c\u00f3 th\u1ec3 duy tr\u00ec t\u1eeb 1 n\u0103m \u0111\u1ebfn 1 n\u0103m r\u01b0\u1ee1i tr\u1edf l\u00ean."]];
+    return {
+      faqs: qa.map((x, i) => {
+        const isOpen = this.state.faq === i;
+        return { q: x[0], a: x[1], isOpen: isOpen, mark: isOpen ? "\u2212" : "+", toggle: () => this.setState({ faq: isOpen ? -1 : i }) };
+      })
+    };
+  }
+}
+</script>
+</body>
+</html>

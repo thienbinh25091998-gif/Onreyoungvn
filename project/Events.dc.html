@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Sự kiện - Onre Young Clinic Cheonan</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Cormorant+Garamond:wght@600&amp;family=Noto+Sans+KR:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B1A17;--ink2:#4A463F;--mute:#5E5A52;--ivory:#FAF7F2;--sand:#F1EBE1;--line:#E2D9CA;--gold:#7A5A30}
+body{margin:0;font-family:"Be Vietnam Pro","Noto Sans KR",system-ui,sans-serif;color:var(--ink);background:var(--ivory);font-size:16px;line-height:1.7}
+*{box-sizing:border-box}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.sec{padding:clamp(56px,8vw,104px) 0}
+.eyebrow{margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.h1{margin:0;font-family:"Cormorant Garamond","Be Vietnam Pro",serif;font-weight:600;color:var(--ink);font-size:clamp(40px,6.4vw,76px);line-height:1.04;letter-spacing:-.01em}
+.lead{margin:0;font-size:clamp(17px,1.7vw,20px);line-height:1.65;color:var(--ink2);max-width:58ch}
+.ko{margin:0;font-family:"Noto Sans KR","Be Vietnam Pro",sans-serif;font-size:13px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 30px;border:1px solid var(--ink);border-radius:2px;font:500 15px/1.2 "Be Vietnam Pro",sans-serif;letter-spacing:.03em;text-decoration:none;cursor:pointer}
+.btn-dark{background:var(--ink);color:var(--ivory)}
+.btn-dark:hover{background:#3A352E}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;background:#EBE3D6;box-shadow:inset 0 0 0 1px #D8CDBB;color:var(--mute);font-size:13px;letter-spacing:.04em}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}
+.chip{min-height:44px;padding:8px 22px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);font:500 14px/1.2 "Be Vietnam Pro",sans-serif;cursor:pointer;white-space:nowrap}
+.chip:hover{border-color:var(--ink)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
+.grid{display:grid;gap:40px 28px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+.evt{display:block;text-decoration:none;color:inherit}
+.evt h2{margin:16px 0 4px;font-size:18px;font-weight:600;line-height:1.4}
+.evt:hover h2{text-decoration:underline;text-underline-offset:4px}
+.when{margin:10px 0 0;padding-top:10px;border-top:1px solid var(--line);font-size:13px;font-weight:500;color:var(--gold)}
+.stk{position:sticky;bottom:0;height:0;z-index:30}
+.mbar{position:absolute;left:0;right:0;bottom:0;display:flex;background:var(--ink)}
+.mbar a{flex:1 1 0;display:flex;align-items:center;justify-content:center;min-height:56px;color:var(--ivory);font-size:15px;font-weight:500;text-decoration:none;border-right:1px solid #3A352E}
+.mbar a.pri{flex:1.4 1 0;background:var(--gold);border-right:0}
+.fab{display:none;position:absolute;right:24px;bottom:24px}
+@media(min-width:760px){.mbar{display:none}.fab{display:block}}
+</style>
+</helmet>
+<div style="width:100%;background:#FAF7F2;color:#1B1A17">
+
+<dc-import name="Header" active="events" hint-size="100%,77px"></dc-import>
+
+<main>
+
+<section class="sec" style="padding-bottom:clamp(32px,5vw,56px)">
+<div class="wrap">
+<p class="eyebrow">Sự kiện</p>
+<h1 class="h1" style="max-width:12ch;margin-bottom:24px">Gói ưu đãi</h1>
+<p class="lead">Trải nghiệm các thủ thuật cao cấp của Onre Young với mức giá hợp lý.</p>
+</div>
+</section>
+
+<section style="padding-bottom:clamp(64px,9vw,120px)">
+<div class="wrap">
+<div class="tabs" role="group" aria-label="Lọc sự kiện" style="margin-bottom:40px">
+<sc-for list="{{ tabs }}" as="t" hint-placeholder-count="3">
+<button class="chip {{ t.cls }}" type="button" aria-pressed="{{ t.on }}" onClick="{{ t.pick }}">{{ t.label }}</button>
+</sc-for>
+</div>
+<div class="grid">
+<sc-for list="{{ items }}" as="e" hint-placeholder-count="15">
+<a class="evt" href="{{ e.url }}" >
+<img src="{{ e.img }}" alt="{{ e.title }}" style="display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;background:#EBE3D6">
+<h2>{{ e.title }}</h2>
+<p class="ko">{{ e.ko }}</p>
+<p class="when">{{ e.when }}</p>
+</a>
+</sc-for>
+</div>
+<p style="margin:40px 0 0;font-size:14px;color:#5E5A52">Bấm vào từng sự kiện để xem chi tiết bảng giá. Cập nhật theo website gốc ngày 30/11/2026. Giá chưa gồm VAT 10%.</p>
+</div>
+</section>
+
+</main>
+
+<dc-import name="Footer" hint-size="100%,520px"></dc-import>
+
+<div class="stk">
+<div class="mbar" role="group" aria-label="Liên hệ nhanh"><a href="tel:010-6226-4998">Gọi</a><a href="https://open.kakao.com/o/speq0lZi" target="_blank" rel="noopener">KakaoTalk</a><a href="https://zaloapp.com/qr/p/18e7cqn6owoo4" target="_blank" rel="noopener">Zalo</a><a class="pri" href="/Contact.dc.html">Đặt lịch</a></div>
+<div class="fab"><a class="btn btn-dark" href="/Contact.dc.html">Đặt lịch khám</a></div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":3200}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { tab: "all" };
+  }
+  renderVals() {
+    const tab = this.state.tab;
+    const B = "https://onreyoung.com/exhibitions/";
+    const ALWAYS = "Chương trình diễn ra thường xuyên";
+    const E = [
+      { id: "end", title: "Event cuối năm", ko: "연말 이벤트", when: "01/12/2026 ~ 31/12/2026", always: false, img: "/_blob/0114ea1575b5b3bece7d6a9b03c6b447", local: "/EventEnd.dc.html" },
+      { id: "dec", title: "Event tháng 12 - Chăm da đón Tết", ko: "12월 이벤트 · 설날 맞이 피부관리", when: "01/12/2026 ~ 31/12/2026", always: false, img: "/_blob/b7c2c6dad2d3cdfb451ef7b78b208b65", local: "/EventDec.dc.html" },
+      { id: "3345", title: "Sự kiện Suneung (kỳ thi đại học) của Onre Young", ko: "온리영 수능 EVENT", when: "09/11/2026 ~ 31/12/2026", always: false, img: "/_blob/978211fa77289373bfaaaccba28c782c", local: "/Event3345.dc.html" },
+      { id: "3210", title: "Chuẩn bị da cho mùa đông! Trải nghiệm 1 lần tại Onre Young tháng 11", ko: "겨울 피부 준비! 11월 온리영 1회 체험", when: "01/11/2026 ~ 30/11/2026", always: false, img: "/_blob/7827bf48c73649ba807355b0363d2ea1", local: "/Event3210.dc.html" },
+      { id: "3211", title: "Chăm da trước các buổi họp mặt cuối năm – Khuyến mãi độc quyền tháng 11", ko: "연말 모임 전, 피부관리 11월 단독 프로모션", when: "01/11/2026 ~ 30/11/2026", always: false, img: "/_blob/a025334e92181f31e05a22adc1031d0b", local: "/Event3211.dc.html" },
+      { id: "3076", title: "Ưu đãi tăng! Độ đàn hồi tăng! Nâng cơ theo ý bạn", ko: "혜택 UP! 탄력 UP!, 내 맘대로 리프팅", when: "01/10/2026 ~ 31/12/2026", always: false, img: "/_blob/96130ae5eb9cdd5441f9ae91e776399a", local: "/Event3076.dc.html" },
+      { id: "3212", title: "Gói chăm sóc da all-in-one dành cho người mới bắt đầu", ko: "입문자를 위한, 피부관리 올인원 패키지", when: "01/11/2026 ~ 31/12/2026", always: false, img: "/_blob/f8f69dee9316562745dd109b1a1d2246", local: "/Event3212.dc.html" },
+      { id: "3213", title: "Gói đàn hồi + đầy đặn, chuẩn bị từ sớm", ko: "미리 준비하는 탄력+볼륨 패키지", when: "01/11/2026 ~ 31/12/2026", always: false, img: "/_blob/7d6afaff42d933829c3a25187deb7da3", local: "/Event3213.dc.html" },
+      { id: "2940", title: "Sự kiện bí mật Radiesse", ko: "레디어스 시크릿 이벤트", when: "01/09/2026 ~ 31/12/2026", always: false, img: "/_blob/cde1bd8f1dbf1060d1b4f07b15091ff9", local: "/Event2940.dc.html" },
+      { id: "2833", title: "Sự kiện ra mắt Elravie Re2o & Balance", ko: "엘라비에 리투오 & 밸런스 런칭이벤트", when: "01/08/2026 ~ 31/12/2026", always: false, img: "/_blob/a316c510936266f9d2c772d27602e56c", local: "/Event2833.dc.html" },
+      { id: "3079", title: "Nạp lại năng lượng cho những ngày mệt mỏi! Chăm sóc dinh dưỡng theo nhu cầu", ko: "지친 일상 활력 충전! 맞춤 영양 케어", when: "01/10/2026 ~ 31/12/2026", always: false, img: "/_blob/9c3d47835ce361d611a1f25460a7314e", local: "/Event3079.dc.html" },
+      { id: "1151", title: "Sự kiện ra mắt filler tai elf (엘프귀)", ko: "엘프귀 필러! 런칭 EVENT", when: ALWAYS, always: true, img: "/_blob/0e63df991add35d6c742e8fbc30185bf", local: "/Event1151.dc.html" },
+      { id: "172", title: "Filler signature của Onre Young giá đặc biệt", ko: "온리영 시그니처 필러 특가", when: ALWAYS, always: true, img: "/_blob/5dc008dac4e4a909e8fad104afe224d0", local: "/Event172.dc.html" },
+      { id: "428", title: "Sự kiện ra mắt căng chỉ nâng trán", ko: "이마거상 실리프팅 런칭 이벤트", when: ALWAYS, always: true, img: "/_blob/594a6091cc668140abf02c7c655bae4f", local: "/Event428.dc.html" },
+      { id: "153", title: "Sự kiện ra mắt Onda Lifting", ko: "온다리프팅 런칭 이벤트", when: ALWAYS, always: true, img: "/_blob/a281273bcf791740f6623cf3272028bc", local: "/Event153.dc.html" },
+      { id: "379", title: "Sự kiện ra mắt căng chỉ Tesslift", ko: "테스리프트 실리프팅 런칭 EVENT", when: ALWAYS, always: true, img: "/_blob/f81a89d7dcd6f14b9b60ce537d0b7c0d", local: "/Event379.dc.html" },
+      { id: "91", title: "Chương trình VIP của Onre Young", ko: "온리영 VIP 프로그램", when: ALWAYS, always: true, img: "/_blob/2b0e970a9c14477f0013d6c6b407eb84", local: "/EventVip.dc.html" }
+    ];
+    const tabs = [["all", "Tất cả"], ["timed", "Có thời hạn"], ["always", "Diễn ra thường xuyên"]];
+    const list = E.filter((e) => tab === "all" || (tab === "always" ? e.always : !e.always))
+      .map((e) => ({ title: e.title, ko: e.ko, when: e.when, url: e.local || (B + e.id), img: e.img }));
+    return {
+      tabs: tabs.map((t) => ({
+        label: t[1],
+        cls: tab === t[0] ? "on" : "",
+        on: tab === t[0],
+        pick: () => this.setState({ tab: t[0] })
+      })),
+      items: list
+    };
+  }
+}
+</script>
+</body>
+</html>

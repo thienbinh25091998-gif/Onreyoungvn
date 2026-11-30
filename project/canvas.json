@@ -1,0 +1,1086 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "Contact.dc.html": {
+      "expand": "fill",
+      "h": 1500,
+      "is_interactive": true,
+      "title": "Chăm sóc khách hàng",
+      "w": 1280,
+      "x": 0,
+      "y": 6940
+    },
+    "Event1151.dc.html": {
+      "expand": "fill",
+      "h": 2200,
+      "is_interactive": true,
+      "title": "Sự kiện 1151",
+      "w": 1280,
+      "x": 2720,
+      "y": 13360
+    },
+    "Event153.dc.html": {
+      "expand": "fill",
+      "h": 2200,
+      "is_interactive": true,
+      "title": "Sự kiện 153",
+      "w": 1280,
+      "x": 1360,
+      "y": 15760
+    },
+    "Event172.dc.html": {
+      "expand": "fill",
+      "h": 2200,
+      "is_interactive": true,
+      "title": "Sự kiện 172",
+      "w": 1280,
+      "x": 9520,
+      "y": 13360
+    },
+    "Event2833.dc.html": {
+      "expand": "fill",
+      "h": 2200,
+      "is_interactive": true,
+      "title": "Sự kiện 2833",
+      "w": 1280,
+      "x": 0,
+      "y": 13360
+    },
+    "Event2940.dc.html": {
+      "expand": "fill",
+      "h": 2200,
+      "is_interactive": true,
+      "title": "Sự kiện 2940",
+      "w": 1280,
+      "x": 9520,
+      "y": 10960
+    },
+    "Event3076.dc.html": {
+      "expand": "fill",
+      "h": 2200,
+      "is_interactive": true,
+      "title": "Sự kiện 3076",
+      "w": 1280,
+      "x": 0,
+      "y": 10960
+    },
+    "Event3079.dc.html": {
+      "expand": "fill",
+      "h": 2200,
+      "is_interactive": true,
+      "title": "Sự kiện 3079",
+      "w": 1280,
+      "x": 1360,
+      "y": 13360
+    },
+    "Event3210.dc.html": {
+      "expand": "fill",
+      "h": 2200,
+      "is_interactive": true,
+      "title": "Sự kiện 3210",
+      "w": 1280,
+      "x": 2720,
+      "y": 8560
+    },
+    "Event3211.dc.html": {
+      "expand": "fill",
+      "h": 2200,
+      "is_interactive": true,
+      "title": "Sự kiện 3211",
+      "w": 1280,
+      "x": 9520,
+      "y": 8560
+    },
+    "Event3212.dc.html": {
+      "expand": "fill",
+      "h": 2200,
+      "is_interactive": true,
+      "title": "Sự kiện 3212",
+      "w": 1280,
+      "x": 1360,
+      "y": 10960
+    },
+    "Event3213.dc.html": {
+      "expand": "fill",
+      "h": 2200,
+      "is_interactive": true,
+      "title": "Sự kiện 3213",
+      "w": 1280,
+      "x": 2720,
+      "y": 10960
+    },
+    "Event3345.dc.html": {
+      "expand": "fill",
+      "h": 2200,
+      "is_interactive": true,
+      "title": "Sự kiện 3345",
+      "w": 1280,
+      "x": 1360,
+      "y": 8560
+    },
+    "Event379.dc.html": {
+      "expand": "fill",
+      "h": 2200,
+      "is_interactive": true,
+      "title": "Sự kiện 379",
+      "w": 1280,
+      "x": 2720,
+      "y": 15760
+    },
+    "Event428.dc.html": {
+      "expand": "fill",
+      "h": 2200,
+      "is_interactive": true,
+      "title": "Sự kiện 428",
+      "w": 1280,
+      "x": 0,
+      "y": 15760
+    },
+    "EventVip.dc.html": {
+      "expand": "fill",
+      "h": 2200,
+      "is_interactive": true,
+      "title": "Chương trình VIP",
+      "w": 1280,
+      "x": 0,
+      "y": 8560
+    },
+    "Events.dc.html": {
+      "expand": "fill",
+      "h": 3300,
+      "is_interactive": true,
+      "title": "Sự kiện",
+      "w": 1280,
+      "x": 2720,
+      "y": 3520
+    },
+    "Footer.dc.html": {
+      "h": 480,
+      "title": "Chân trang (dùng chung)",
+      "w": 1280,
+      "x": 2720,
+      "y": 7200
+    },
+    "Header.dc.html": {
+      "h": 140,
+      "title": "Thanh menu (dùng chung)",
+      "w": 1280,
+      "x": 2720,
+      "y": 6940
+    },
+    "Introduce.dc.html": {
+      "expand": "fill",
+      "h": 2900,
+      "is_interactive": true,
+      "title": "Giới thiệu",
+      "w": 1280,
+      "x": 1360,
+      "y": 0
+    },
+    "Main.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Trang chủ",
+      "w": 1280,
+      "x": 0,
+      "y": 0
+    },
+    "Notice.dc.html": {
+      "expand": "fill",
+      "h": 1300,
+      "is_interactive": true,
+      "title": "Thông báo",
+      "w": 1280,
+      "x": 1360,
+      "y": 6940
+    },
+    "Product20169.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Shrink Universe",
+      "w": 1280,
+      "x": 6800,
+      "y": 0
+    },
+    "Product20170.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Dia Lifting",
+      "w": 1280,
+      "x": 8160,
+      "y": 0
+    },
+    "Product20172.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Botox Liztox",
+      "w": 1280,
+      "x": 4080,
+      "y": 3600
+    },
+    "Product20173.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Botox Coretox",
+      "w": 1280,
+      "x": 5440,
+      "y": 3600
+    },
+    "Product20174.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Botox Xeomin",
+      "w": 1280,
+      "x": 6800,
+      "y": 3600
+    },
+    "Product20175.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Botox Dysport",
+      "w": 1280,
+      "x": 8160,
+      "y": 3600
+    },
+    "Product20176.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Skin Botox",
+      "w": 1280,
+      "x": 4080,
+      "y": 7200
+    },
+    "Product20178.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Botox Body",
+      "w": 1280,
+      "x": 5440,
+      "y": 7200
+    },
+    "Product20195.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Face Onre Fat (tiêm mỡ mặt)",
+      "w": 1280,
+      "x": 6800,
+      "y": 7200
+    },
+    "Product20196.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Tiêm thon cổ (Slim Neck)",
+      "w": 1280,
+      "x": 8160,
+      "y": 7200
+    },
+    "Product20197.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Body Onre Fat",
+      "w": 1280,
+      "x": 4080,
+      "y": 10800
+    },
+    "Product20198.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Gói Onre Fat 5 tuần",
+      "w": 1280,
+      "x": 5440,
+      "y": 10800
+    },
+    "Product20205.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Filler môi Signature",
+      "w": 1280,
+      "x": 6800,
+      "y": 10800
+    },
+    "Product20208.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Triệt lông mặt (nam)",
+      "w": 1280,
+      "x": 8160,
+      "y": 10800
+    },
+    "Product20209.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Triệt lông thân trên (nam)",
+      "w": 1280,
+      "x": 4080,
+      "y": 14400
+    },
+    "Product20210.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Triệt lông thân dưới (nam)",
+      "w": 1280,
+      "x": 5440,
+      "y": 14400
+    },
+    "Product20211.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Triệt lông mặt (nữ)",
+      "w": 1280,
+      "x": 6800,
+      "y": 14400
+    },
+    "Product20212.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Triệt lông thân trên (nữ)",
+      "w": 1280,
+      "x": 8160,
+      "y": 14400
+    },
+    "Product20213.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Triệt lông thân dưới (nữ)",
+      "w": 1280,
+      "x": 4080,
+      "y": 18000
+    },
+    "Product20241.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Inmode",
+      "w": 1280,
+      "x": 5440,
+      "y": 18000
+    },
+    "Product20242.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Căng chỉ Mint",
+      "w": 1280,
+      "x": 6800,
+      "y": 18000
+    },
+    "Product20243.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Căng chỉ mũi",
+      "w": 1280,
+      "x": 8160,
+      "y": 18000
+    },
+    "Product20246.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Rejuran",
+      "w": 1280,
+      "x": 4080,
+      "y": 21600
+    },
+    "Product20250.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Tiêm Water-glow",
+      "w": 1280,
+      "x": 5440,
+      "y": 21600
+    },
+    "Product20254.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Gói Potenza + Skin booster",
+      "w": 1280,
+      "x": 6800,
+      "y": 21600
+    },
+    "Product20255.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Tiêm đường nét mặt",
+      "w": 1280,
+      "x": 8160,
+      "y": 21600
+    },
+    "Product20256.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Truyền dịch trị liệu",
+      "w": 1280,
+      "x": 4080,
+      "y": 25200
+    },
+    "Product20257.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Truyền dịch theo nhu cầu",
+      "w": 1280,
+      "x": 5440,
+      "y": 25200
+    },
+    "Product20259.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Laser Toning",
+      "w": 1280,
+      "x": 6800,
+      "y": 25200
+    },
+    "Product20260.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Pico Toning",
+      "w": 1280,
+      "x": 8160,
+      "y": 25200
+    },
+    "Product20261.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Ethosome PTT",
+      "w": 1280,
+      "x": 4080,
+      "y": 28800
+    },
+    "Product20262.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Signature Potenza",
+      "w": 1280,
+      "x": 5440,
+      "y": 28800
+    },
+    "Product20264.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Laser 532",
+      "w": 1280,
+      "x": 6800,
+      "y": 28800
+    },
+    "Product20266.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Toning vùng đặc biệt",
+      "w": 1280,
+      "x": 8160,
+      "y": 28800
+    },
+    "Product20268.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Xóa xăm nhiều màu",
+      "w": 1280,
+      "x": 4080,
+      "y": 32400
+    },
+    "Product20269.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Xóa xăm bán vĩnh viễn",
+      "w": 1280,
+      "x": 5440,
+      "y": 32400
+    },
+    "Product20272.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Peel da",
+      "w": 1280,
+      "x": 6800,
+      "y": 32400
+    },
+    "Product20273.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "O2derm (chăm sóc oxy)",
+      "w": 1280,
+      "x": 8160,
+      "y": 32400
+    },
+    "Product20274.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Chăm sóc mụn đầu đen",
+      "w": 1280,
+      "x": 4080,
+      "y": 36000
+    },
+    "Product20275.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Chăm sóc LDM",
+      "w": 1280,
+      "x": 5440,
+      "y": 36000
+    },
+    "Product20276.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Nặn mụn",
+      "w": 1280,
+      "x": 6800,
+      "y": 36000
+    },
+    "Product20277.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Tiêm sẹo lồi (keloid scar)",
+      "w": 1280,
+      "x": 8160,
+      "y": 36000
+    },
+    "Product20278.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Tiêm giảm viêm mụn",
+      "w": 1280,
+      "x": 4080,
+      "y": 39600
+    },
+    "Product20282.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Kê đơn thuốc",
+      "w": 1280,
+      "x": 5440,
+      "y": 39600
+    },
+    "Product20289.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Chăm sóc da tùy chọn Signature",
+      "w": 1280,
+      "x": 6800,
+      "y": 39600
+    },
+    "Product20301.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Cấp giấy tờ y tế",
+      "w": 1280,
+      "x": 8160,
+      "y": 39600
+    },
+    "Product20314.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Chăm sóc da tùy chọn",
+      "w": 1280,
+      "x": 4080,
+      "y": 43200
+    },
+    "Product20315.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Pico Fraxel",
+      "w": 1280,
+      "x": 5440,
+      "y": 43200
+    },
+    "Product20325.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Xóa xăm một màu",
+      "w": 1280,
+      "x": 6800,
+      "y": 43200
+    },
+    "Product20941.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "One-day Skin Booster",
+      "w": 1280,
+      "x": 8160,
+      "y": 43200
+    },
+    "Product21700.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Onda Lifting",
+      "w": 1280,
+      "x": 4080,
+      "y": 46800
+    },
+    "Product24063.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Căng chỉ Tesslift",
+      "w": 1280,
+      "x": 5440,
+      "y": 46800
+    },
+    "Product24733.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Filorga 135",
+      "w": 1280,
+      "x": 6800,
+      "y": 46800
+    },
+    "Product25673.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Căng chỉ nâng trán",
+      "w": 1280,
+      "x": 8160,
+      "y": 46800
+    },
+    "Product25675.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Byryzn",
+      "w": 1280,
+      "x": 4080,
+      "y": 50400
+    },
+    "Product26452.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Laser CO2",
+      "w": 1280,
+      "x": 5440,
+      "y": 50400
+    },
+    "Product26470.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Liftera 2",
+      "w": 1280,
+      "x": 6800,
+      "y": 50400
+    },
+    "Product26471.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Coolfase",
+      "w": 1280,
+      "x": 8160,
+      "y": 50400
+    },
+    "Product31666.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Juvelook Volume",
+      "w": 1280,
+      "x": 4080,
+      "y": 54000
+    },
+    "Product31667.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Juvelook Skin",
+      "w": 1280,
+      "x": 5440,
+      "y": 54000
+    },
+    "Product31668.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Latigen",
+      "w": 1280,
+      "x": 6800,
+      "y": 54000
+    },
+    "Product31669.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Ultracol",
+      "w": 1280,
+      "x": 8160,
+      "y": 54000
+    },
+    "Product31674.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Cellexosome",
+      "w": 1280,
+      "x": 4080,
+      "y": 57600
+    },
+    "Product32551.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Onre Young Signature Skin Booster",
+      "w": 1280,
+      "x": 5440,
+      "y": 57600
+    },
+    "Product33371.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Sculptra",
+      "w": 1280,
+      "x": 6800,
+      "y": 57600
+    },
+    "Product35343.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Restylane Vital Light",
+      "w": 1280,
+      "x": 8160,
+      "y": 57600
+    },
+    "Product35357.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Filler tai tiên (Elf)",
+      "w": 1280,
+      "x": 4080,
+      "y": 61200
+    },
+    "Product39312.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Genesis Toning",
+      "w": 1280,
+      "x": 5440,
+      "y": 61200
+    },
+    "Product39810.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Filler Rejuviel (nội địa)",
+      "w": 1280,
+      "x": 6800,
+      "y": 61200
+    },
+    "Product39811.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Filler Restylane",
+      "w": 1280,
+      "x": 8160,
+      "y": 61200
+    },
+    "Product39812.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Filler Juvéderm",
+      "w": 1280,
+      "x": 4080,
+      "y": 64800
+    },
+    "Product39813.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Filler Amalian",
+      "w": 1280,
+      "x": 5440,
+      "y": 64800
+    },
+    "Product41206.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Coolsoniq",
+      "w": 1280,
+      "x": 6800,
+      "y": 64800
+    },
+    "Product42713.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Restylane Eyelight",
+      "w": 1280,
+      "x": 8160,
+      "y": 64800
+    },
+    "Product43744.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Radiesse",
+      "w": 1280,
+      "x": 4080,
+      "y": 68400
+    },
+    "Product45477.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Regevan",
+      "w": 1280,
+      "x": 5440,
+      "y": 68400
+    },
+    "Product45585.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Belotero Revive",
+      "w": 1280,
+      "x": 6800,
+      "y": 68400
+    },
+    "Product47561.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "GLA Ampoule",
+      "w": 1280,
+      "x": 8160,
+      "y": 68400
+    },
+    "ProductRe2O.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Elravie Re2O",
+      "w": 1280,
+      "x": 5440,
+      "y": 0
+    },
+    "ProductUlthera.dc.html": {
+      "expand": "fill",
+      "h": 3400,
+      "is_interactive": true,
+      "title": "Ulthera Prime",
+      "w": 1280,
+      "x": 4080,
+      "y": 0
+    },
+    "Products.dc.html": {
+      "expand": "fill",
+      "h": 3300,
+      "is_interactive": true,
+      "title": "Thủ thuật",
+      "w": 1280,
+      "x": 1360,
+      "y": 3520
+    },
+    "Schedule.dc.html": {
+      "expand": "fill",
+      "h": 2300,
+      "is_interactive": true,
+      "title": "Giờ khám",
+      "w": 1280,
+      "x": 0,
+      "y": 3520
+    },
+    "Staff.dc.html": {
+      "expand": "fill",
+      "h": 1700,
+      "is_interactive": true,
+      "title": "Đội ngũ y bác sĩ",
+      "w": 1280,
+      "x": 2720,
+      "y": 0
+    },
+    "EventDec.dc.html": {
+      "expand": "fill",
+      "h": 1800,
+      "is_interactive": true,
+      "title": "Event tháng 12",
+      "w": 1280,
+      "x": 2720,
+      "y": 70800
+    },
+    "EventEnd.dc.html": {
+      "expand": "fill",
+      "h": 1800,
+      "is_interactive": true,
+      "title": "Event cuối năm",
+      "w": 1280,
+      "x": 2720,
+      "y": 73200
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-11-29T03:45:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "file": "Main.dc.html",
+    "view": "focused"
+  },
+  "notes": {},
+  "order": [
+    "Main.dc.html",
+    "Introduce.dc.html",
+    "Staff.dc.html",
+    "Schedule.dc.html",
+    "Products.dc.html",
+    "ProductRe2O.dc.html",
+    "ProductUlthera.dc.html",
+    "Events.dc.html",
+    "Contact.dc.html",
+    "Notice.dc.html",
+    "Header.dc.html",
+    "Footer.dc.html",
+    "Product20169.dc.html",
+    "Product20170.dc.html",
+    "Product20241.dc.html",
+    "Product20242.dc.html",
+    "Product20243.dc.html",
+    "Product21700.dc.html",
+    "Product24063.dc.html",
+    "Product25673.dc.html",
+    "Product26470.dc.html",
+    "Product26471.dc.html",
+    "Product41206.dc.html",
+    "Product20172.dc.html",
+    "Product20173.dc.html",
+    "Product20174.dc.html",
+    "Product20175.dc.html",
+    "Product20176.dc.html",
+    "Product20178.dc.html",
+    "Product20195.dc.html",
+    "Product20196.dc.html",
+    "Product20197.dc.html",
+    "Product20198.dc.html",
+    "Product20205.dc.html",
+    "Product20208.dc.html",
+    "Product20209.dc.html",
+    "Product20210.dc.html",
+    "Product20211.dc.html",
+    "Product20212.dc.html",
+    "Product20213.dc.html",
+    "Product20246.dc.html",
+    "Product20250.dc.html",
+    "Product20254.dc.html",
+    "Product20255.dc.html",
+    "Product20256.dc.html",
+    "Product20257.dc.html",
+    "Product20259.dc.html",
+    "Product20260.dc.html",
+    "Product20261.dc.html",
+    "Product20262.dc.html",
+    "Product20264.dc.html",
+    "Product20266.dc.html",
+    "Product20268.dc.html",
+    "Product20269.dc.html",
+    "Product20272.dc.html",
+    "Product20273.dc.html",
+    "Product20274.dc.html",
+    "Product20275.dc.html",
+    "Product20276.dc.html",
+    "Product20277.dc.html",
+    "Product20278.dc.html",
+    "Product20282.dc.html",
+    "Product20289.dc.html",
+    "Product20301.dc.html",
+    "Product20314.dc.html",
+    "Product20315.dc.html",
+    "Product20325.dc.html",
+    "Product20941.dc.html",
+    "Product24733.dc.html",
+    "Product25675.dc.html",
+    "Product26452.dc.html",
+    "Product31666.dc.html",
+    "Product31667.dc.html",
+    "Product31668.dc.html",
+    "Product31669.dc.html",
+    "Product31674.dc.html",
+    "Product32551.dc.html",
+    "Product33371.dc.html",
+    "Product35343.dc.html",
+    "Product35357.dc.html",
+    "Product39312.dc.html",
+    "Product39810.dc.html",
+    "Product39811.dc.html",
+    "Product39812.dc.html",
+    "Product39813.dc.html",
+    "Product42713.dc.html",
+    "Product43744.dc.html",
+    "Product45477.dc.html",
+    "Product45585.dc.html",
+    "Product47561.dc.html",
+    "EventVip.dc.html",
+    "Event3345.dc.html",
+    "Event3210.dc.html",
+    "Event3211.dc.html",
+    "Event3076.dc.html",
+    "Event3212.dc.html",
+    "Event3213.dc.html",
+    "Event2940.dc.html",
+    "Event2833.dc.html",
+    "Event3079.dc.html",
+    "Event1151.dc.html",
+    "Event172.dc.html",
+    "Event428.dc.html",
+    "Event153.dc.html",
+    "Event379.dc.html",
+    "EventDec.dc.html",
+    "EventEnd.dc.html"
+  ],
+  "pages": [],
+  "title": "Onre Young Clinic - Bản tiếng Việt"
+}

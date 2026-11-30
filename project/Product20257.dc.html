@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Truyền dịch theo nhu cầu - Onre Young Clinic Cheonan</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Cormorant+Garamond:wght@600&amp;family=Noto+Sans+KR:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B1A17;--ink2:#4A463F;--mute:#5E5A52;--ivory:#FAF7F2;--sand:#F1EBE1;--line:#E2D9CA;--gold:#7A5A30}
+body{margin:0;font-family:"Be Vietnam Pro","Noto Sans KR",system-ui,sans-serif;color:var(--ink);background:var(--ivory);font-size:16px;line-height:1.7}
+*{box-sizing:border-box}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.sec{padding:clamp(48px,7vw,96px) 0}
+.sand{background:var(--sand)}
+.split{display:flex;flex-wrap:wrap;gap:40px 72px;align-items:flex-start}
+.split>*{flex:1 1 380px;min-width:0}
+.eyebrow{margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.h1,.h2{margin:0;font-family:"Cormorant Garamond","Be Vietnam Pro",serif;font-weight:600;color:var(--ink)}
+.h1{font-size:clamp(44px,6.4vw,76px);line-height:1.02;letter-spacing:-.01em}
+.h2{font-size:clamp(26px,3vw,34px);line-height:1.15}
+.lead{margin:0;font-size:clamp(17px,1.7vw,20px);line-height:1.65;color:var(--ink2)}
+.ko{margin:0;font-family:"Noto Sans KR","Be Vietnam Pro",sans-serif;font-size:13px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 30px;border:1px solid var(--ink);border-radius:2px;font:500 15px/1.2 "Be Vietnam Pro",sans-serif;letter-spacing:.03em;text-decoration:none;cursor:pointer}
+.btn-dark{background:var(--ink);color:var(--ivory)}
+.btn-dark:hover{background:#3A352E}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--ivory)}
+.btn-light{background:var(--ivory);border-color:var(--ivory);color:var(--ink)}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;background:#EBE3D6;box-shadow:inset 0 0 0 1px #D8CDBB;color:var(--mute);font-size:13px;letter-spacing:.04em}
+.crumb{display:flex;flex-wrap:wrap;gap:6px 10px;margin:0 0 28px;font-size:14px;color:var(--mute)}
+.crumb a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+.crumb a:hover{text-decoration:underline}
+.opt{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.opt:first-child{border-top:1px solid var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:12px 64px;padding:40px 0;border-top:1px solid var(--line)}
+.row>h2{flex:0 0 220px}
+.row>div{flex:1 1 420px;min-width:0}
+.row p{margin:0;color:var(--ink2)}
+.list{margin:0;padding:0;list-style:none}
+.list li{position:relative;padding:10px 0 10px 22px;border-bottom:1px solid var(--line);color:var(--ink2)}
+.list li:before{content:"";position:absolute;left:0;top:21px;width:8px;height:1px;background:var(--gold)}
+.steps{display:grid;gap:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));counter-reset:s}
+.step{padding:20px 20px 20px 0;border-top:1px solid var(--ink)}
+.step b{display:block;font-family:"Cormorant Garamond",serif;font-size:34px;font-weight:600;line-height:1;color:#B89B6A}
+.step span{display:block;margin-top:8px;font-weight:500}
+.facts{display:grid;gap:0;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr))}
+.fact{padding:18px 16px 18px 0;border-top:1px solid var(--ink)}
+.fact span{display:block;font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.fact b{display:block;margin-top:4px;font-size:18px;font-weight:600}
+.faqbtn{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;text-align:left;background:none;border:0;border-bottom:1px solid var(--line);padding:16px 0;min-height:56px;font:500 17px/1.4 "Be Vietnam Pro",sans-serif;color:var(--ink);cursor:pointer}
+.faqbtn i{font-style:normal;font-size:24px;color:var(--gold)}
+.note{margin:0 0 4px;padding:14px 18px;background:var(--sand);border-left:2px solid var(--gold);font-size:15px;color:var(--ink2)}
+.dark{background:var(--ink);color:var(--ivory)}
+.stk{position:sticky;bottom:0;height:0;z-index:30}
+.mbar{position:absolute;left:0;right:0;bottom:0;display:flex;background:var(--ink)}
+.mbar a{flex:1 1 0;display:flex;align-items:center;justify-content:center;min-height:56px;color:var(--ivory);font-size:15px;font-weight:500;text-decoration:none;border-right:1px solid #3A352E}
+.mbar a.pri{flex:1.4 1 0;background:var(--gold);border-right:0}
+.fab{display:none;position:absolute;right:24px;bottom:24px}
+@media(min-width:760px){.mbar{display:none}.fab{display:block}}
+</style>
+</helmet>
+<div style="width:100%;background:#FAF7F2;color:#1B1A17">
+
+<dc-import name="Header" active="products" hint-size="100%,77px"></dc-import>
+
+<main>
+
+<section class="sec" style="padding-top:clamp(24px,4vw,48px)">
+<div class="wrap">
+<nav class="crumb" aria-label="Đường dẫn"><a href="/Products.dc.html">Thủ thuật</a><span aria-hidden="true">/</span><span>Truyền dịch theo nhu cầu</span></nav>
+<div class="split">
+<img src="/_blob/e84fc479e1671257e945ea15654814ef" alt="Truyền dịch theo nhu cầu" width="768" height="768" style="display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;background:#EBE3D6">
+<div>
+<p class="eyebrow">Triệt lông &amp; Truyền dịch</p>
+<h1 class="h1">Truyền dịch theo nhu cầu</h1>
+<p class="ko" style="margin:8px 0 20px">맞춤별 수액</p>
+<p style="margin:0 0 4px;font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#7A5A30">Giá</p>
+<p style="margin:0 0 20px;font-size:28px;font-weight:600">Từ 30,000 won <span style="font-size:14px;font-weight:400;color:#5E5A52">(chưa gồm VAT)</span></p>
+<div style="margin-bottom:32px">
+<div class="opt"><span>Dịch Điều hòa thể trạng<br><small style="color:#5E5A52">Chăm sóc thể trạng nhẹ nhàng hằng ngày</small></span><b style="white-space:nowrap">30,000 won</b></div>
+<div class="opt"><span>Dịch Rạng rỡ<br><small style="color:#5E5A52">Chăm sóc tình trạng da và độ rạng rỡ</small></span><b style="white-space:nowrap">50,000 won</b></div>
+<div class="opt"><span>Dịch Detox<br><small style="color:#5E5A52">Giải rượu/phục hồi chức năng gan sau uống nhiều</small></span><b style="white-space:nowrap">60,000 won</b></div>
+<div class="opt"><span>Dịch Gangnam<br><small style="color:#5E5A52">Chăm sóc căng thẳng, miễn dịch, chống oxy hóa</small></span><b style="white-space:nowrap">90,000 won</b></div>
+<div class="opt"><span>Dịch Ốm đau cơ thể<br><small style="color:#5E5A52">Hồi phục sức lực, bù nước, giảm đau</small></span><b style="white-space:nowrap">90,000 won</b></div>
+<div class="opt"><span>Dịch Miễn dịch<br><small style="color:#5E5A52">Bổ sung dinh dưỡng toàn diện, nạp năng lượng</small></span><b style="white-space:nowrap">150,000 won</b></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a class="btn btn-dark" href="/Contact.dc.html">Đặt lịch thủ thuật</a>
+<a class="btn btn-line" href="/Contact.dc.html">Tư vấn</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding-bottom:clamp(40px,6vw,80px)">
+<div class="wrap">
+<div class="facts"><div class="fact"><span>Thời gian</span><b>30 phút</b></div><div class="fact"><span>Chu kỳ</span><b>1 tuần</b></div><div class="fact"><span>Hồi phục</span><b>Trong ngày</b></div></div>
+</div>
+</section>
+
+<section style="padding:clamp(24px,4vw,48px) 0 clamp(56px,8vw,104px)">
+<div class="wrap">
+
+<div class="row">
+<h2 class="h2">Tóm tắt thủ thuật<br><span class="ko">시술요약</span></h2>
+<div><p style="margin:0 0 12px">Là thủ thuật truyền dịch theo nhu cầu, kết hợp các thành phần dịch truyền chủ chốt như tỏi, Cinderella, Bạch ngọc, rượu vang, vitamin, cam thảo để chăm sóc cùng lúc hồi phục mệt mỏi mạn tính, làm trắng và chống oxy hóa mạnh, tăng cường miễn dịch. Giúp đào thải gốc tự do và độc tố trong cơ thể để nạp năng lượng và hỗ trợ quản lý mỡ, đồng thời ức chế melanin và làm dịu da để cải thiện tông da và độ đàn hồi.</p></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Nguyên lý<br><span class="ko">시술원리</span></h2>
+<div><p style="margin:0 0 12px">Các hoạt chất chính của dịch truyền như alpha lipoic acid, glutathione, allicin, vitamin tác động trực tiếp lên cơ thể. Thúc đẩy tiêu hao năng lượng để hỗ trợ quản lý mỡ, loại bỏ gốc tự do có hại đồng thời ức chế tạo melanin. Ngoài ra hoạt hóa đào thải độc tố gan và chuyển hóa để chống oxy hóa mạnh, hồi phục mệt mỏi và làm trắng da.</p></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Đặc điểm<br><span class="ko">시술특징</span></h2>
+<div><ul class="list">
+<li>Quy trình rất đơn giản nên có thể sinh hoạt ngay.</li>
+<li>Có thể điều chỉnh tỷ lệ thành phần theo từng loại và tình trạng da nên thực hiện theo nhu cầu.</li>
+<li>Kết hợp nhiều hoạt chất như tỏi, Cinderella, Bạch ngọc, rượu vang, vitamin, cam thảo hiệu quả cho hồi phục mệt mỏi, làm trắng và chăm sóc miễn dịch.</li>
+</ul></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Phù hợp với<br><span class="ko">추천대상</span></h2>
+<div><ul class="list">
+<li>Người mệt mỏi mạn tính hoặc cần nạp năng lượng nhanh</li>
+<li>Người muốn làm sáng tông da xỉn và chăm sóc làm trắng, chống oxy hóa mạnh</li>
+<li>Người miễn dịch kém cần hồi phục thể trạng và làm dịu da</li>
+<li>Người muốn quản lý mỡ đồng thời duy trì độ đàn hồi, ngừa lão hóa</li>
+<li>Người hay thức khuya, uống rượu, căng thẳng cần giải độc</li>
+</ul></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Quy trình<br><span class="ko">시술과정</span></h2>
+<div><div class="steps"><div class="step"><b>01</b><span>Tư vấn</span></div><div class="step"><b>02</b><span>Truyền dịch theo nhu cầu</span></div><div class="step"><b>03</b><span>Hoàn tất</span></div></div></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Hiệu quả<br><span class="ko">시술효과</span></h2>
+<div><p style="margin:0 0 12px">Ngoài hồi phục mệt mỏi mạn tính và nạp năng lượng, tác dụng chống oxy hóa mạnh giúp loại bỏ gốc tự do trong cơ thể và thúc đẩy chuyển hóa để hỗ trợ quản lý mỡ. Ức chế tạo melanin mang lại hiệu quả làm trắng, đàn hồi cho làn da trong trẻo, đồng thời đào thải độc tố và tăng cường miễn dịch giúp hồi phục mệt mỏi và làm dịu da.</p></div>
+</div>
+
+<div class="row">
+<h2 class="h2">Lưu ý sau thủ thuật<br><span class="ko">주의사항</span></h2>
+<div><ul class="list">
+<li>2 – 3 ngày sau thủ thuật hãy tránh rượu bia và thuốc lá.</li>
+<li>Tránh kích thích hoặc ấn vào vùng tiêm.</li>
+<li>Nên nghỉ ngơi đầy đủ trong ngày thực hiện.</li>
+<li>3 – 4 ngày sau thủ thuật tránh xông hơi, phòng tắm hơi, tắm nước nóng.</li>
+<li>Có thể xuất hiện đau đầu, buồn nôn nhưng sẽ hồi phục trong vài giờ.</li>
+<li>Do là thủ thuật tiêm nên đôi khi vị trí kim bị bầm hoặc cảm giác căng.</li>
+</ul></div>
+</div>
+
+</div>
+</section>
+
+<section class="sec dark" style="padding:clamp(56px,8vw,96px) 0">
+<div class="wrap" style="text-align:center">
+<h2 class="h2" style="color:#FAF7F2;max-width:20ch;margin:0 auto 28px;font-size:clamp(30px,4vw,46px)">Bạn muốn biết Truyền dịch theo nhu cầu có phù hợp với làn da của mình không?</h2>
+<div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center">
+<a class="btn btn-light" href="/Contact.dc.html">Đặt lịch thủ thuật</a>
+<a class="btn btn-line" style="color:#FAF7F2;border-color:#FAF7F2" href="tel:010-6226-4998">Gọi 010-6226-4998</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<dc-import name="Footer" hint-size="100%,520px"></dc-import>
+
+<div class="stk">
+<div class="mbar" role="group" aria-label="Liên hệ nhanh"><a href="tel:010-6226-4998">Gọi</a><a href="https://open.kakao.com/o/speq0lZi" target="_blank" rel="noopener">KakaoTalk</a><a href="https://zaloapp.com/qr/p/18e7cqn6owoo4" target="_blank" rel="noopener">Zalo</a><a class="pri" href="/Contact.dc.html">Đặt lịch</a></div>
+<div class="fab"><a class="btn btn-dark" href="/Contact.dc.html">Đặt lịch khám</a></div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":3400}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

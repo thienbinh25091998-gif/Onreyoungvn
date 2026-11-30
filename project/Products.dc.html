@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Danh sách thủ thuật - Onre Young Clinic Cheonan</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&amp;family=Cormorant+Garamond:wght@600&amp;family=Noto+Sans+KR:wght@400;500&amp;display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B1A17;--ink2:#4A463F;--mute:#5E5A52;--ivory:#FAF7F2;--sand:#F1EBE1;--line:#E2D9CA;--gold:#7A5A30}
+body{margin:0;font-family:"Be Vietnam Pro","Noto Sans KR",system-ui,sans-serif;color:var(--ink);background:var(--ivory);font-size:16px;line-height:1.7}
+*{box-sizing:border-box}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.sec{padding:clamp(56px,8vw,104px) 0}
+.eyebrow{margin:0 0 16px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.h1,.h2{margin:0;font-family:"Cormorant Garamond","Be Vietnam Pro",serif;font-weight:600;color:var(--ink)}
+.h1{font-size:clamp(40px,6.4vw,76px);line-height:1.04;letter-spacing:-.01em}
+.h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1}
+.h3{margin:0;font-size:17px;font-weight:600;line-height:1.35}
+.lead{margin:0;font-size:clamp(17px,1.7vw,20px);line-height:1.65;color:var(--ink2);max-width:58ch}
+.ko{margin:0;font-family:"Noto Sans KR","Be Vietnam Pro",sans-serif;font-size:13px;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 30px;border:1px solid var(--ink);border-radius:2px;font:500 15px/1.2 "Be Vietnam Pro",sans-serif;letter-spacing:.03em;text-decoration:none;cursor:pointer}
+.btn-dark{background:var(--ink);color:var(--ivory)}
+.btn-dark:hover{background:#3A352E}
+.btn-line{background:transparent;color:var(--ink)}
+.btn-line:hover{background:var(--ink);color:var(--ivory)}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;background:#EBE3D6;box-shadow:inset 0 0 0 1px #D8CDBB;color:var(--mute);font-size:13px;letter-spacing:.04em}
+.tabs{display:flex;gap:8px;overflow-x:auto;margin:0 -24px;padding:0 24px 8px;scrollbar-width:thin}
+.chip{flex:none;min-height:44px;padding:8px 20px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);font:500 14px/1.2 "Be Vietnam Pro",sans-serif;cursor:pointer;white-space:nowrap}
+.chip:hover{border-color:var(--ink)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--ivory)}
+.srch{width:100%;max-width:520px;min-height:48px;padding:10px 16px;border:1px solid var(--line);border-radius:2px;background:#fff;color:var(--ink);font:400 16px/1.4 "Be Vietnam Pro","Noto Sans KR",sans-serif}
+.srch:focus{outline:2px solid var(--gold);outline-offset:2px;border-color:var(--gold)}
+.grid{display:grid;gap:32px 24px;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}
+.badge{display:inline-block;margin:0 0 8px;padding:2px 10px;background:#F1EBE1;color:var(--gold);font-size:12px;font-weight:600;letter-spacing:.04em}
+.price{margin:0;font-size:18px;font-weight:600;color:var(--ink)}
+.old{margin:0;font-size:13px;color:var(--mute);text-decoration:line-through}
+.stk{position:sticky;bottom:0;height:0;z-index:30}
+.mbar{position:absolute;left:0;right:0;bottom:0;display:flex;background:var(--ink)}
+.mbar a{flex:1 1 0;display:flex;align-items:center;justify-content:center;min-height:56px;color:var(--ivory);font-size:15px;font-weight:500;text-decoration:none;border-right:1px solid #3A352E}
+.mbar a.pri{flex:1.4 1 0;background:var(--gold);border-right:0}
+.fab{display:none;position:absolute;right:24px;bottom:24px}
+@media(min-width:900px){.tabs{flex-wrap:wrap;overflow:visible;margin:0;padding:0}}
+@media(min-width:760px){.mbar{display:none}.fab{display:block}}
+</style>
+</helmet>
+<div style="width:100%;background:#FAF7F2;color:#1B1A17">
+
+<dc-import name="Header" active="products" hint-size="100%,77px"></dc-import>
+
+<main>
+
+<section class="sec" style="padding-bottom:clamp(32px,5vw,56px)">
+<div class="wrap">
+<p class="eyebrow">Thủ thuật</p>
+<h1 class="h1" style="max-width:14ch">Danh sách thủ thuật</h1>
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px;margin-top:40px;padding:28px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)">
+<div>
+<p class="h3" style="font-size:20px">Gói ưu đãi Onre Young</p>
+<p style="margin:4px 0 0;color:#4A463F">Trải nghiệm các thủ thuật cao cấp của Onre Young với mức giá hợp lý.</p>
+</div>
+<a class="btn btn-dark" href="/Events.dc.html">Xem chi tiết</a>
+</div>
+</div>
+</section>
+
+<section style="padding-bottom:clamp(64px,9vw,120px)">
+<div class="wrap">
+<h2 class="h2" style="margin-bottom:24px">Thủ thuật và giá</h2>
+<label style="display:block;margin:0 0 20px"><span style="display:block;margin:0 0 6px;font-size:13px;font-weight:600;color:#5E5A52">Tìm kiếm thủ thuật</span><input type="search" class="srch" placeholder="Nhập tên thủ thuật, ví dụ: Ulthera, Botox, Rejuran..." autocomplete="off" value="{{ qval }}" onInput="{{ setQ }}"></label>
+<div class="tabs" role="group" aria-label="Lọc theo nhóm thủ thuật">
+<sc-for list="{{ filters }}" as="f" hint-placeholder-count="15">
+<button class="chip {{ f.cls }}" type="button" aria-pressed="{{ f.on }}" onClick="{{ f.pick }}">{{ f.label }}</button>
+</sc-for>
+</div>
+<p style="margin:16px 0 36px;font-size:14px;color:#5E5A52">Hiển thị {{ shown }} thủ thuật. {{ hint }}</p>
+<div class="grid">
+<sc-for list="{{ items }}" as="p" hint-placeholder-count="15">
+<article>
+<sc-if value="{{ p.hasImg }}" hint-placeholder-val="{{ false }}">
+<img src="{{ p.img }}" alt="{{ p.name }}" width="400" height="500" style="display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;background:#EBE3D6">
+</sc-if>
+<sc-if value="{{ p.noImg }}" hint-placeholder-val="{{ true }}">
+<div class="ph" style="aspect-ratio:4/5">Ảnh thủ thuật</div>
+</sc-if>
+<div style="padding-top:16px">
+<sc-if value="{{ p.hasBadge }}" hint-placeholder-val="{{ false }}">
+<p class="badge">{{ p.badge }}</p>
+</sc-if>
+<h3 class="h3">{{ p.name }}</h3>
+<p class="ko" style="margin-bottom:6px">{{ p.ko }}</p>
+<sc-if value="{{ p.hasDesc }}" hint-placeholder-val="{{ false }}">
+<p style="margin:0 0 6px;font-size:14px;color:#4A463F">{{ p.desc }}</p>
+</sc-if>
+<sc-if value="{{ p.hasOld }}" hint-placeholder-val="{{ false }}">
+<p class="old">{{ p.old }}</p>
+</sc-if>
+<p class="price">{{ p.price }}</p>
+<sc-if value="{{ p.hasLink }}" hint-placeholder-val="{{ false }}">
+<a href="{{ p.href }}" style="display:inline-flex;align-items:center;min-height:44px;font-size:14px;font-weight:500;color:#7A5A30">Xem chi tiết →</a>
+</sc-if>
+</div>
+</article>
+</sc-for>
+</div>
+<div style="margin-top:56px;text-align:center">
+<a class="btn btn-dark" href="/Contact.dc.html">Đặt lịch tư vấn</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<dc-import name="Footer" hint-size="100%,520px"></dc-import>
+
+<div class="stk">
+<div class="mbar" role="group" aria-label="Liên hệ nhanh"><a href="tel:010-6226-4998">Gọi</a><a href="https://open.kakao.com/o/speq0lZi" target="_blank" rel="noopener">KakaoTalk</a><a href="https://zaloapp.com/qr/p/18e7cqn6owoo4" target="_blank" rel="noopener">Zalo</a><a class="pri" href="/Contact.dc.html">Đặt lịch</a></div>
+<div class="fab"><a class="btn btn-dark" href="/Contact.dc.html">Đặt lịch khám</a></div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":3200}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { cat: "all", q: "" };
+  }
+  renderVals() {
+    const q = (this.state.q || "").trim();
+    const norm = (t) => String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/đ/g, "d").replace(/Đ/g, "D").toLowerCase();
+    const nq = norm(q);
+    const cat = q ? "all" : this.state.cat;
+    const ev = (e) => (e && e.target ? e.target.value : "");
+    const cats = [
+      ["all", "Tất cả"],
+      ["rec", "Thủ thuật đề xuất"],
+      ["event", "Sự kiện"],
+      ["lift", "Nâng cơ"],
+      ["collagen", "Collagen booster"],
+      ["acne", "Mụn / Lỗ chân lông / Sắc tố"],
+      ["tattoo", "Xóa xăm"],
+      ["booster", "Skin booster"],
+      ["contour", "Đường nét / Cơ thể"],
+      ["botox", "Botox"],
+      ["filler", "Filler"],
+      ["hair", "Triệt lông"],
+      ["iv", "Truyền dịch"],
+      ["skin", "Chăm sóc da"],
+      ["nonins", "Hạng mục không bảo hiểm"]
+    ];
+    const P = [
+      { name: "Ulthera Prime", ko: "울쎄라피 프라임", badge: "Dùng đầu tip chính hãng", href: "/ProductUlthera.dc.html", img: "/_blob/5f26167e1922bd5141337d5ac0c0fddf", price: "Báo giá khi tư vấn", c: ["rec", "lift"] },
+      { name: "Onda Lifting", ko: "온다리프팅", badge: "Được Ki Doctor chọn", href: "/Product21700.dc.html", img: "/_blob/fc2aa88984e316d69ec72ab388819b55", price: "Từ 500,000 won", c: ["rec", "lift"] },
+      { name: "Coolsoniq", ko: "쿨소닉", badge: "Sự kiện ra mắt", href: "/Product41206.dc.html", img: "/_blob/0ec42d453a58fe6c9c15154c61227238", price: "Báo giá khi tư vấn", c: ["rec", "event", "lift"] },
+      { name: "Shrink Universe", ko: "슈링크 유니버스", href: "/Product20169.dc.html", img: "/_blob/9d85dfb173ec7cfe6cea190fb87606ad", price: "Từ 28,000 won", c: ["rec", "lift"] },
+      { name: "Inmode", ko: "인모드", href: "/Product20241.dc.html", img: "/_blob/0591f8e0700d4aa37207ae29afca0403", price: "Từ 29,000 won", c: ["rec", "lift", "contour"] },
+      { name: "Dia Lifting", ko: "다이아리프팅", href: "/Product20170.dc.html", img: "/_blob/527ea4f8406c9720c34323086bef7bce", price: "Từ 129,000 won", c: ["lift"] },
+      { name: "Căng chỉ Mint", ko: "민트실리프팅", href: "/Product20242.dc.html", img: "/_blob/3b0909da5724985fc6541f14141466a1", price: "Từ 80,000 won", c: ["lift"] },
+      { name: "Căng chỉ mũi", ko: "코실리프팅", href: "/Product20243.dc.html", img: "/_blob/a2d56939b8a122399630bcdade459c0b", price: "Từ 70,000 won", c: ["lift", "contour"] },
+      { name: "Căng chỉ Tesslift", ko: "테스리프트실리프팅", href: "/Product24063.dc.html", img: "/_blob/b46a3ad53100e17cdc9847988d0d1379", price: "Từ 150,000 won", c: ["lift"] },
+      { name: "Căng chỉ nâng trán", ko: "이마거상 실리프팅", href: "/Product25673.dc.html", img: "/_blob/a3bd7c9ce8580a52df21445ea0fda2a1", price: "Từ 100,000 won", c: ["lift", "contour"] },
+      { name: "Liftera 2", ko: "리프테라2", badge: "NEW! Dòng sản phẩm mới", href: "/Product26470.dc.html", img: "/_blob/51a80631dfe417d1c5d5c5883d8dc62b", price: "Từ 57,000 won", c: ["lift"] },
+      { name: "Coolfase", ko: "쿨페이즈", badge: "NEW! Tăng đàn hồi", old: "800,000 won", href: "/Product26471.dc.html", img: "/_blob/eca82d29f55475a12cceda13c1c9f18a", price: "Từ 500,000 won", c: ["lift", "event"] },
+      { name: "Elravie Re2o", ko: "엘라비에 리투오", desc: "Skin booster thế hệ 5 chứa 89% collagen", href: "/ProductRe2O.dc.html", img: "/_blob/d3b60859d4fd831f76170cce330aa273", price: "Từ 550,000 won", c: ["collagen", "booster"] },
+      { name: "Radiesse", ko: "레디어스", href: "/Product43744.dc.html", img: "/_blob/ff575db3e77e7e853d2cdfb97b961857", price: "Từ 800,000 won", c: ["collagen", "filler"] },
+      { name: "Juvelook Volume", ko: "쥬베룩볼륨", desc: "Cải thiện vùng da bị hõm, thiếu thể tích", href: "/Product31666.dc.html", img: "/_blob/ba718e784e953e28535245a0043e2ea8", price: "Từ 700,000 won", c: ["collagen", "filler"] },
+      { name: "Juvelook Skin", ko: "쥬베룩스킨", href: "/Product31667.dc.html", img: "/_blob/826766ac71ef24bda3598fcdff5ba428", price: "Từ 89,000 won", c: ["collagen"] },
+      { name: "Latigen", ko: "레티젠", href: "/Product31668.dc.html", img: "/_blob/a6e0184b4a1de6b3ffda6c41d191a825", price: "Từ 390,000 won", c: ["collagen"] },
+      { name: "Ultracol", ko: "울트라콜", href: "/Product31669.dc.html", img: "/_blob/34e53133f3c48d910a1e978798124446", price: "Từ 150,000 won", c: ["collagen"] },
+      { name: "Sculptra", ko: "스컬트라", href: "/Product33371.dc.html", img: "/_blob/e48200de80e38ddd705ad00dd0769351", price: "Từ 590,000 won", c: ["collagen"] },
+      { name: "Laser Toning", ko: "레이저토닝", href: "/Product20259.dc.html", img: "/_blob/915d6bcaab17476f6b8920246866df0c", price: "Từ 29,000 won", c: ["acne"] },
+      { name: "Pico Toning", ko: "피코토닝", href: "/Product20260.dc.html", img: "/_blob/4516d4ec55f54984211e3a7116deba87", price: "Từ 29,000 won", c: ["acne"] },
+      { name: "Genesis Toning", ko: "제네시스토닝", href: "/Product39312.dc.html", img: "/_blob/8ae700c32fa60c6a79a387335ddb3325", price: "Từ 29,000 won", c: ["acne"] },
+      { name: "GLA Ampoule", ko: "GLA 앰플", href: "/Product47561.dc.html", img: "/_blob/4b22641d118841e93ef5d319aecf0d9b", price: "Từ 33,000 won", c: ["acne"] },
+      { name: "Ethosome PTT", ko: "에토좀 PTT", href: "/Product20261.dc.html", img: "/_blob/ca27aa94593cfa7b8b75c000e319290a", price: "Từ 30,000 won", c: ["acne"] },
+      { name: "Signature Potenza", ko: "시그니처 포텐자", href: "/Product20262.dc.html", img: "/_blob/b1d9d35ea8619fe3bb26df5e512b6fbe", price: "Từ 99,000 won", c: ["acne"] },
+      { name: "Laser 532", ko: "532레이저", href: "/Product20264.dc.html", img: "/_blob/7c940a68c008bad525f748aba589d007", price: "Từ 80,000 won", c: ["acne"] },
+      { name: "Pico Fraxel", ko: "피코프락셀", href: "/Product20315.dc.html", img: "/_blob/16eb3154f02c8f7bd4ba9f393ecd68b1", price: "Từ 99,000 won", c: ["acne"] },
+      { name: "Toning vùng đặc biệt", ko: "특수부위 토닝", href: "/Product20266.dc.html", img: "/_blob/75b05a22eecec26488bec0047ae0f11d", price: "Từ 20,000 won", c: ["acne"] },
+      { name: "Laser CO2", ko: "CO2레이저", href: "/Product26452.dc.html", img: "/_blob/42b408ab6558a6cf5f6c4433effc9881", price: "Từ 10,000 won", c: ["acne"] },
+      { name: "Xóa xăm một màu", ko: "단색문신제거", href: "/Product20325.dc.html", img: "/_blob/36bf86d80a448e778821e60911760ddd", price: "Từ 50,000 won", c: ["tattoo"] },
+      { name: "Xóa xăm nhiều màu", ko: "컬러문신제거", href: "/Product20268.dc.html", img: "/_blob/6315bf0972bade58320ca50f95e57eee", price: "Từ 90,000 won", c: ["tattoo"] },
+      { name: "Xóa xăm bán vĩnh viễn", ko: "반영구문신제거", href: "/Product20269.dc.html", img: "/_blob/b32fa85ff3df453d298c0f1213b52db0", price: "Từ 70,000 won", c: ["tattoo"] },
+      { name: "One-day Skin Booster", ko: "원데이 스킨부스터", href: "/Product20941.dc.html", img: "/_blob/f3e70adca34c22e6c82324b5dcd51b98", price: "Từ 250,000 won", c: ["booster"] },
+      { name: "Rejuran", ko: "리쥬란", href: "/Product20246.dc.html", img: "/_blob/8be63da25f0621d981a42c43d776755a", price: "Từ 140,000 won", c: ["booster"] },
+      { name: "Tiêm Water-glow", ko: "물광주사", href: "/Product20250.dc.html", img: "/_blob/5359b1ebd8cb3938a11a6faf9585fea5", price: "Từ 69,000 won", c: ["booster"] },
+      { name: "Filorga 135", ko: "필로르가135", href: "/Product24733.dc.html", img: "/_blob/38a059907b13391ce3a54273b6653040", price: "Từ 170,000 won", c: ["booster"] },
+      { name: "Gói Potenza + Skin booster", ko: "포텐자 스킨부스터 패키지", href: "/Product20254.dc.html", img: "/_blob/6c26a3abcb5ecc3716153dddb4593922", price: "Từ 199,000 won", c: ["booster"] },
+      { name: "Byryzn", ko: "바이리즌", href: "/Product25675.dc.html", img: "/_blob/a74bd05826f79ffb6fb30739fcae1828", price: "Từ 200,000 won", c: ["booster"] },
+      { name: "Cellexosome", ko: "엑소좀", href: "/Product31674.dc.html", img: "/_blob/b0e40ec7efb1618a5cc1b8fd71b273a3", price: "Từ 150,000 won", c: ["booster"] },
+      { name: "Onre Young Signature Skin Booster", ko: "온리영 시그니처 스킨부스터", href: "/Product32551.dc.html", img: "/_blob/257efb02dd32c741596daf097b944929", price: "Từ 190,000 won", c: ["booster"] },
+      { name: "Restylane Vital Light", ko: "레스틸렌 비탈라이트", href: "/Product35343.dc.html", img: "/_blob/8a8186b721cecabacdea2c094e959a4d", price: "Từ 290,000 won", c: ["booster"] },
+      { name: "Regevan", ko: "리제반", href: "/Product45477.dc.html", img: "/_blob/83f1e8b51cc49e833e61229c64638339", price: "Từ 150,000 won", c: ["booster"] },
+      { name: "Belotero Revive", ko: "벨로테로 리바이브", href: "/Product45585.dc.html", img: "/_blob/a3c0184c0ac5f2c42eab337ef9746873", price: "Từ 350,000 won", c: ["booster"] },
+      { name: "Face Onre Fat (tiêm mỡ mặt)", ko: "얼굴온리팻", href: "/Product20195.dc.html", img: "/_blob/859fd364ef77a10ebb4ae492937d05ed", price: "Từ 50,000 won", c: ["contour"] },
+      { name: "Tiêm thon cổ (Slim Neck)", ko: "슬림넥주사", href: "/Product20196.dc.html", img: "/_blob/08c61543e36bd6c4751a3392431f3dd6", price: "Từ 99,000 won", c: ["contour"] },
+      { name: "Body Onre Fat", ko: "바디온리팻", href: "/Product20197.dc.html", img: "/_blob/ada4efa66f9e80575339bc91cedeb3e6", price: "Từ 300,000 won", c: ["contour"] },
+      { name: "Gói Onre Fat 5 tuần", ko: "온리팻 5주 패키지", href: "/Product20198.dc.html", img: "/_blob/aa1d4483535696ac0aa495e9e637bda0", price: "Từ 1,000,000 won", c: ["contour"] },
+      { name: "Tiêm đường nét mặt", ko: "윤곽주사", href: "/Product20255.dc.html", img: "/_blob/cfbbbbea33dad643f537eacec8e35ca7", price: "Từ 30,000 won", c: ["contour"] },
+      { name: "Botox Liztox", ko: "리즈톡스", href: "/Product20172.dc.html", img: "/_blob/f0a947cc3f37de076c88d3a392f8f0ca", price: "Từ 22,000 won", c: ["botox"] },
+      { name: "Botox Coretox", ko: "코어톡스", href: "/Product20173.dc.html", img: "/_blob/a3e8d833614243ddc8d300b03951ef55", price: "Từ 33,000 won", c: ["botox"] },
+      { name: "Botox Xeomin", ko: "제오민", href: "/Product20174.dc.html", img: "/_blob/e046f73e851d33bed87d90c4e02f4101", price: "Từ 60,000 won", c: ["botox"] },
+      { name: "Botox Dysport", ko: "디스포트", href: "/Product20175.dc.html", img: "/_blob/cfcbcd7eddca26c056b7af8f623c75bf", price: "Từ 70,000 won", c: ["botox"] },
+      { name: "Skin Botox", ko: "스킨보톡스", href: "/Product20176.dc.html", img: "/_blob/26c54c6c041ff178427f66c8f798f7d9", price: "Từ 60,000 won", c: ["botox"] },
+      { name: "Botox Body", ko: "바디보톡스", href: "/Product20178.dc.html", img: "/_blob/3e8576b8908d829cc910e3f5eb405dca", price: "Từ 50,000 won", c: ["botox"] },
+      { name: "Filler Rejuviel (nội địa)", ko: "리쥬비엘 필러", href: "/Product39810.dc.html", img: "/_blob/61aa70f9b94e421ed053e4912a755a66", price: "Từ 120,000 won", c: ["filler"] },
+      { name: "Filler Restylane", ko: "레스틸렌 필러", href: "/Product39811.dc.html", img: "/_blob/821896b5c38ba19001e56741b5943132", price: "Từ 290,000 won", c: ["filler"] },
+      { name: "Restylane Eyelight", ko: "레스틸렌 아이라이트", href: "/Product42713.dc.html", img: "/_blob/01cfd67f563c97741fe8433eb10354d6", price: "Từ 320,000 won", c: ["filler"] },
+      { name: "Filler Juvéderm", ko: "쥬비덤 필러", href: "/Product39812.dc.html", img: "/_blob/6f7fcbba688464b848a63f5a3108ad9c", price: "Từ 280,000 won", c: ["filler"] },
+      { name: "Filler môi Signature", ko: "시그니처 입술필러", href: "/Product20205.dc.html", img: "/_blob/ee77f5847d16605cd0dd4a8a9d0efcc7", price: "Từ 330,000 won", c: ["filler"] },
+      { name: "Filler tai tiên (Elf)", ko: "엘프귀필러", href: "/Product35357.dc.html", img: "/_blob/ac3689a5f891902606363791e48a6b22", price: "Từ 990,000 won", c: ["filler"] },
+      { name: "Filler Amalian", ko: "아말리안 필러", href: "/Product39813.dc.html", img: "/_blob/f3554c916e9e2681a747182995e45117", price: "Từ 190,000 won", c: ["filler"] },
+      { name: "Triệt lông mặt (nam)", ko: "남성 얼굴제모", href: "/Product20208.dc.html", img: "/_blob/51120f7e61e87e25bc8feac93bc599fb", price: "Từ 20,000 won", c: ["hair"] },
+      { name: "Triệt lông thân trên (nam)", ko: "남성 상체제모", href: "/Product20209.dc.html", img: "/_blob/34c0e9a02473cdbfdaae1d68e4150e2f", price: "Từ 20,000 won", c: ["hair"] },
+      { name: "Triệt lông thân dưới (nam)", ko: "남성 하체제모", href: "/Product20210.dc.html", img: "/_blob/54f2caf0d942754e07abf40f13962fb7", price: "Từ 30,000 won", c: ["hair"] },
+      { name: "Triệt lông mặt (nữ)", ko: "여성 얼굴제모", href: "/Product20211.dc.html", img: "/_blob/2bb98dfef876aad80932e53451d508d1", price: "Từ 10,000 won", c: ["hair"] },
+      { name: "Triệt lông thân trên (nữ)", ko: "여성 상체제모", href: "/Product20212.dc.html", img: "/_blob/8620210523b331cc180a66b606e976f5", price: "Từ 10,000 won", c: ["hair"] },
+      { name: "Triệt lông thân dưới (nữ)", ko: "여성 하체제모", href: "/Product20213.dc.html", img: "/_blob/5ff746ceb57788c9bf2bbcf516031a8a", price: "Từ 20,000 won", c: ["hair"] },
+      { name: "Truyền dịch trị liệu", ko: "수액 치료", href: "/Product20256.dc.html", img: "/_blob/4f79dc8aac08cb6abb96e11a09e9f850", price: "Từ 30,000 won", c: ["iv"] },
+      { name: "Truyền dịch theo nhu cầu", ko: "맞춤별 수액", href: "/Product20257.dc.html", img: "/_blob/e84fc479e1671257e945ea15654814ef", price: "Từ 30,000 won", c: ["iv"] },
+      { name: "Chăm sóc da tùy chọn", ko: "내맘대로 피부관리", href: "/Product20314.dc.html", img: "/_blob/8f5c69394347f872ca5878e4e72ccbed", price: "Từ 45,000 won", c: ["skin"] },
+      { name: "Chăm sóc da tùy chọn Signature", ko: "시그니처 내맘대로 피부관리", href: "/Product20289.dc.html", img: "/_blob/8754c0a2a49fb6bf8c90359d2a56440c", price: "Từ 300,000 won", c: ["skin"] },
+      { name: "Peel da", ko: "필링", href: "/Product20272.dc.html", img: "/_blob/f723b4807480185a9411373c0f02df7c", price: "Từ 80,000 won", c: ["skin"] },
+      { name: "O2derm (chăm sóc oxy)", ko: "오투덤", href: "/Product20273.dc.html", img: "/_blob/90c35cb9fafe20d214fcd94425aab474", price: "Từ 60,000 won", c: ["skin"] },
+      { name: "Chăm sóc mụn đầu đen", ko: "블랙헤드 관리", href: "/Product20274.dc.html", img: "/_blob/7c6f76867c1981add90e93b3db8c049c", price: "Từ 20,000 won", c: ["skin"] },
+      { name: "Chăm sóc LDM", ko: "LDM 관리", href: "/Product20275.dc.html", img: "/_blob/2668224f104f02305179d7df02eaf883", price: "Từ 33,000 won", c: ["skin"] },
+      { name: "Nặn mụn", ko: "압출", href: "/Product20276.dc.html", img: "/_blob/f1608e2c056693430fcd41121068a22d", price: "Từ 11,000 won", c: ["skin"] },
+      { name: "Tiêm sẹo lồi (keloid scar)", ko: "켈로이드주사", href: "/Product20277.dc.html", img: "/_blob/250c3a8587f18696d00270343ae1befc", price: "Từ 20,000 won", c: ["skin"] },
+      { name: "Tiêm giảm viêm mụn", ko: "염증주사", href: "/Product20278.dc.html", img: "/_blob/41701a0e5098285b54030379ec294c28", price: "Từ 5,000 won", c: ["skin"] },
+      { name: "Kê đơn thuốc", ko: "약처방", href: "/Product20282.dc.html", img: "/_blob/c45dec911bab3b2e3a12a9d4959a4337", price: "Từ 15,000 won", c: ["skin"] },
+      { name: "Cấp giấy tờ y tế", ko: "진료확인서 등 서류 발급", href: "/Product20301.dc.html", img: "/_blob/db685f991c35154f890a9d5602f23635", price: "Từ 1,000 won", c: ["skin"] }
+    ];
+    const list = P.filter((p) => (cat === "all" || p.c.indexOf(cat) >= 0) && (!nq || norm(p.name + " " + p.ko).indexOf(nq) >= 0)).map((p) => ({
+      name: p.name, ko: p.ko, price: p.price,
+      hasBadge: !!p.badge, badge: p.badge || "",
+      hasDesc: !!p.desc, desc: p.desc || "",
+      hasOld: !!p.old, old: p.old || "",
+      hasLink: !!p.href, hasImg: !!p.img, noImg: !p.img, img: p.img || "", href: p.href || "#"
+    }));
+    return {
+      filters: cats.map((c) => ({
+        label: c[1],
+        cls: cat === c[0] ? "on" : "",
+        on: cat === c[0],
+        pick: () => this.setState({ cat: c[0], q: "" })
+      })),
+      qval: this.state.q || "",
+      setQ: (e) => this.setState({ q: ev(e) }),
+      items: list,
+      shown: String(list.length),
+      hint: list.length ? "Nhấn \"Xem chi tiết\" để xem nội dung từng thủ thuật." : "Không tìm thấy kết quả. Hãy thử từ khóa khác hoặc gọi 010-6226-4998 để được tư vấn."
+    };
+  }
+}
+</script>
+</body>
+</html>
